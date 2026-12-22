@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Belajar Jepang N5–N4</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+  <h1>日本語 Belajar Jepang <small>N5–N4 · JLPT / JFT-Basic · Tokutei Ginou</small></h1>
+  <nav>
+    <button id="nav-beranda" onclick="buka('beranda')">Beranda</button>
+    <button id="nav-kanji" onclick="buka('kanji')">Kanji</button>
+    <button id="nav-kotoba" onclick="buka('kotoba')">Kotoba</button>
+    <button id="nav-bunpou" onclick="buka('bunpou')">Bunpou</button>
+    <button id="nav-konjugasi" onclick="buka('konjugasi')">Konjugasi</button>
+    <button id="nav-flashcard" onclick="buka('flashcard')">Flashcard</button>
+    <button id="nav-ujian" onclick="buka('ujian')">Simulasi Ujian</button>
+    <button id="nav-dataku" onclick="buka('dataku')">Data</button>
+  </nav>
+</header>
+
+<main>
+
+<!-- ======== BERANDA ======== -->
+<section id="sec-beranda">
+  <h2>Progres Belajar</h2>
+  <div class="baris-kartu">
+    <div class="kartu"><div class="angka-besar" id="st-kanji">0</div><div class="label-kecil">Kanji hafal</div></div>
+    <div class="kartu"><div class="angka-besar" id="st-kotoba">0</div><div class="label-kecil">Kotoba hafal</div></div>
+    <div class="kartu"><div class="angka-besar" id="st-bunpou">0</div><div class="label-kecil">Pola bunpou hafal</div></div>
+    <div class="kartu"><div class="angka-besar" id="st-salah">0</div><div class="label-kecil">Item sering salah (perlu diulang)</div></div>
+  </div>
+  <div class="kartu">
+    <h2>Riwayat simulasi ujian</h2>
+    <div id="st-riwayat"></div>
+  </div>
+  <div class="kartu">
+    <b>Alur belajar yang disarankan:</b>
+    <ol>
+      <li>Hafalkan kanji & bunpou berurutan dari nomor kecil (N5 dulu), centang yang sudah hafal.</li>
+      <li>Setiap hari: 10 kanji baru + 15 kotoba baru + 3 pola bunpou + flashcard ulangan.</li>
+      <li>Seminggu sekali: Simulasi Ujian, lalu ulangi item yang salah lewat Flashcard (cakupan "sering salah").</li>
+      <li>Jangan lupa latihan mendengarkan (choukai) dari sumber audio asli — tidak tercakup aplikasi ini.</li>
+    </ol>
+  </div>
+</section>
+
+<!-- ======== KANJI ======== -->
+<section id="sec-kanji">
+  <h2>Gudang Kanji (246)</h2>
+  <div class="kontrol">
+    <input type="text" id="k-cari" placeholder="Cari kanji / arti / bacaan..." oninput="renderKanji()">
+    <select id="k-level" onchange="renderKanji()">
+      <option value="semua">Semua level</option><option value="N5">N5</option><option value="N4">N4</option>
+    </select>
+    <select id="k-hafal" onchange="renderKanji()">
+      <option value="semua">Semua status</option><option value="belum">Belum hafal</option><option value="hafal">Sudah hafal</option>
+    </select>
+    <span class="sub" id="k-info" style="align-self:center"></span>
+  </div>
+  <table>
+    <thead><tr><th>No</th><th>Kanji</th><th>Level</th><th>On / Kun</th><th>Arti</th><th>Contoh</th><th>Hafal</th></tr></thead>
+    <tbody id="k-tbody"></tbody>
+  </table>
+</section>
+
+<!-- ======== KOTOBA ======== -->
+<section id="sec-kotoba">
+  <h2>Gudang Kotoba (N5+N4 & Kaigo)</h2>
+  <div class="kontrol">
+    <input type="text" id="v-cari" placeholder="Cari kata / arti / bacaan..." oninput="renderKotoba()">
+    <select id="v-level" onchange="renderKotoba()">
+      <option value="semua">Semua level</option><option value="N5">N5</option><option value="N4">N4</option><option value="KAIGO">Kaigo</option>
+    </select>
+    <select id="v-tema" onchange="renderKotoba()">
+      <option value="semua">Semua tema</option>
+    </select>
+    <select id="v-hafal" onchange="renderKotoba()">
+      <option value="semua">Semua status</option><option value="belum">Belum hafal</option><option value="hafal">Sudah hafal</option>
+    </select>
+    <span class="sub" id="v-info" style="align-self:center"></span>
+  </div>
+  <table>
+    <thead><tr><th>No</th><th>Kata</th><th>Baca</th><th>Arti</th><th>Tema</th><th>Level</th><th>Hafal</th></tr></thead>
+    <tbody id="v-tbody"></tbody>
+  </table>
+  <p class="sub">Menampilkan maksimal 200 baris sekaligus — gunakan pencarian/filter untuk mempersempit.</p>
+</section>
+
+<!-- ======== BUNPOU ======== -->
+<section id="sec-bunpou">
+  <h2>Gudang Bunpou (129)</h2>
+  <div class="kontrol">
+    <input type="text" id="b-cari" placeholder="Cari pola / arti..." oninput="renderBunpou()">
+    <select id="b-level" onchange="renderBunpou()">
+      <option value="semua">Semua level</option><option value="N5">N5</option><option value="N4">N4</option>
+    </select>
+    <select id="b-hafal" onchange="renderBunpou()">
+      <option value="semua">Semua status</option><option value="belum">Belum hafal</option><option value="hafal">Sudah hafal</option>
+    </select>
+    <span class="sub" id="b-info" style="align-self:center"></span>
+  </div>
+  <table>
+    <thead><tr><th>No</th><th>Pola</th><th>Level</th><th>Arti</th><th>Contoh</th><th>Hafal</th></tr></thead>
+    <tbody id="b-tbody"></tbody>
+  </table>
+</section>
+
+<!-- ======== KONJUGASI ======== -->
+<section id="sec-konjugasi">
+  <h2>Tabel Konjugasi Kata Kerja</h2>
+  <p class="sub">Tulang punggung N4 — hampir semua pola N4 dibangun dari bentuk-bentuk ini.</p>
+  <table>
+    <thead><tr><th>Bentuk</th><th>Fungsi</th><th>Grup 1 (書く)</th><th>Grup 2 (食べる)</th><th>Grup 3 (する・来る)</th><th>Aturan Grup 1</th></tr></thead>
+    <tbody id="j-tbody"></tbody>
+  </table>
+</section>
+
+<!-- ======== FLASHCARD ======== -->
+<section id="sec-flashcard">
+  <h2>Flashcard</h2>
+  <div class="kartu" id="fc-setup">
+    <div class="kontrol">
+      <select id="fc-deck">
+        <option value="kanji">Deck: Kanji</option>
+        <option value="kotoba">Deck: Kotoba (N5+N4)</option>
+        <option value="kaigo">Deck: Kotoba Kaigo</option>
+        <option value="bunpou">Deck: Bunpou</option>
+      </select>
+      <select id="fc-cakupan">
+        <option value="semua">Cakupan: Semua</option>
+        <option value="belum">Cakupan: Belum hafal</option>
+        <option value="salah">Cakupan: Sering salah</option>
+      </select>
+      <select id="fc-jumlah">
+        <option value="10">10 kartu</option>
+        <option value="20" selected>20 kartu</option>
+        <option value="50">50 kartu</option>
+      </select>
+      <button class="tombol" onclick="fcMulai()">Mulai</button>
+    </div>
+    <p class="sub">Jawab jujur: tombol "Salah" membuat kartu masuk daftar "sering salah" untuk diulang.</p>
+  </div>
+  <div id="fc-main" style="display:none">
+    <p class="sub" style="text-align:center" id="fc-prog"></p>
+    <div class="fc-kartu" id="fc-kartu" onclick="fcFlip()"></div>
+    <div class="fc-aksi" id="fc-aksi" style="visibility:hidden">
+      <button class="tombol salah" onclick="fcJawab(false)">✗ Salah</button>
+      <button class="tombol benar" onclick="fcJawab(true)">✓ Benar</button>
+    </div>
+    <p style="text-align:center"><button class="tombol sekunder kecil" id="fc-selesai" style="display:none" onclick="fcSelesai()">Kembali</button></p>
+  </div>
+</section>
+
+<!-- ======== UJIAN ======== -->
+<section id="sec-ujian">
+  <h2>Simulasi Ujian</h2>
+  <div id="u-setup">
+    <div class="baris-kartu">
+      <div class="kartu">
+        <h2>Mode JFT-Basic</h2>
+        <p class="sub">40 soal · 40 menit · skor 0–250 (ambang lulus 200). Meniru format CBT.</p>
+        <button class="tombol" onclick="ujianMulai('JFT')">Mulai JFT</button>
+      </div>
+      <div class="kartu">
+        <h2>Mode JLPT N4</h2>
+        <p class="sub">30 soal · 30 menit · moji-goi + bunpou. Patokan latihan: 60% benar.</p>
+        <button class="tombol" onclick="ujianMulai('JLPT')">Mulai JLPT N4</button>
+      </div>
+    </div>
+    <p class="sub">Catatan: soal dibuat otomatis dari gudang kanji + kotoba + bunpou, mencakup seksi tulisan-kosakata-tata bahasa. Seksi mendengarkan (choukai) tidak disimulasikan — latih dari sumber audio asli.</p>
+  </div>
+  <div id="u-main" style="display:none">
+    <div class="kartu">
+      <div class="ujian-atas">
+        <b id="u-no"></b>
+        <span id="u-timer">00:00</span>
+      </div>
+      <div class="u-soal" id="u-pertanyaan"></div>
+      <div class="u-opsi" id="u-opsi"></div>
+      <div class="u-nav">
+        <button class="tombol sekunder kecil" onclick="ujianMundur()">← Sebelumnya</button>
+        <button class="tombol sekunder kecil" onclick="ujianMaju()">Berikutnya →</button>
+        <button class="tombol kecil" onclick="ujianSelesai(false)">Kumpulkan</button>
+        <button class="tombol sekunder kecil" onclick="ujianBatal()">Batal</button>
+      </div>
+      <div class="u-grid" id="u-grid"></div>
+    </div>
+  </div>
+  <div id="u-hasil" style="display:none">
+    <div class="kartu" style="text-align:center">
+      <div class="hasil-skor" id="u-skor"></div>
+      <div id="u-status"></div>
+      <p class="sub" id="u-catatan"></p>
+      <button class="tombol" onclick="ujianUlang()">Simulasi lagi</button>
+    </div>
+    <div id="u-salah"></div>
+  </div>
+</section>
+
+<!-- ======== DATA ======== -->
+<section id="sec-dataku">
+  <h2>Data & Backup</h2>
+  <div class="kartu">
+    <p>Progres (hafalan, item salah, riwayat ujian) tersimpan di browser ini. Supaya aman, ekspor berkala ke file JSON — simpan bersama folder aplikasi ini.</p>
+    <div class="kontrol">
+      <button class="tombol" onclick="ekspor()">⬇ Ekspor progres (JSON)</button>
+      <label class="tombol sekunder" style="display:inline-block;cursor:pointer">⬆ Impor progres
+        <input type="file" accept="application/json" style="display:none" onchange="impor(this)">
+      </label>
+      <button class="tombol sekunder" onclick="resetProgres()">Reset progres</button>
+    </div>
+  </div>
+  <div class="kartu">
+    <b>Tentang data pelajaran:</b>
+    <p class="sub">Bank data ada di folder <code>data/</code> (kanji.js, bunpou.js, konjugasi.js) — file teks biasa yang bisa kamu edit/tambah sendiri. Backup aplikasi = salin seluruh folder ini.</p>
+  </div>
+</section>
+
+</main>
+<footer>Aplikasi statis offline · dibuat bersama Claude · ganbatte! 頑張って!</footer>
+
+<script src="data/kanji.js"></script>
+<script src="data/kotoba.js"></script>
+<script src="data/bunpou.js"></script>
+<script src="data/konjugasi.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

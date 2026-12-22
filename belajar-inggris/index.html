@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Belajar Bahasa Inggris</title>
+<link rel="stylesheet" href="css/style.css">
+<style>:root { --merah: #1f5e8c; --merah-tua: #164568; }</style>
+</head>
+<body>
+
+<header>
+  <h1>English Belajar Bahasa Inggris <small>Percakapan · Kerja · TOEIC</small></h1>
+  <nav>
+    <button id="nav-beranda" onclick="buka('beranda')">Beranda</button>
+    <button id="nav-vocab" onclick="buka('vocab')">Vocabulary</button>
+    <button id="nav-verbs" onclick="buka('verbs')">Irregular Verbs</button>
+    <button id="nav-grammar" onclick="buka('grammar')">Grammar</button>
+    <button id="nav-frasa" onclick="buka('frasa')">Frasa</button>
+    <button id="nav-flashcard" onclick="buka('flashcard')">Flashcard</button>
+    <button id="nav-kuis" onclick="buka('kuis')">Kuis</button>
+    <button id="nav-dataku" onclick="buka('dataku')">Data</button>
+  </nav>
+</header>
+
+<main>
+
+<!-- ======== BERANDA ======== -->
+<section id="sec-beranda">
+  <h2>Progres Belajar</h2>
+  <div class="baris-kartu">
+    <div class="kartu"><div class="angka-besar" id="st-vocab">0</div><div class="label-kecil">Vocabulary hafal</div></div>
+    <div class="kartu"><div class="angka-besar" id="st-verbs">0</div><div class="label-kecil">Irregular verbs hafal</div></div>
+    <div class="kartu"><div class="angka-besar" id="st-grammar">0</div><div class="label-kecil">Pola grammar hafal</div></div>
+    <div class="kartu"><div class="angka-besar" id="st-frasa">0</div><div class="label-kecil">Frasa hafal</div></div>
+  </div>
+  <div class="kartu">
+    <h2>Riwayat kuis</h2>
+    <div id="st-riwayat"></div>
+  </div>
+  <div class="kartu">
+    <b>Rutinitas 30 menit/hari (di luar 2 jam bahasa Jepang):</b>
+    <ol>
+      <li><b>10 menit</b> — 10 kata baru + 3 irregular verbs (centang yang hafal).</li>
+      <li><b>10 menit</b> — 5 frasa: putar audionya 🔊 lalu <b>tirukan dengan suara keras 3x</b> (shadowing). Ini obat untuk "kaku bicara".</li>
+      <li><b>10 menit</b> — 1 pola grammar + flashcard ulangan "sering salah".</li>
+      <li>Seminggu sekali: Kuis Campuran. Sebulan sekali: coba percakapan nyata (ngobrol dengan Claude dalam bahasa Inggris juga bagus!).</li>
+    </ol>
+  </div>
+</section>
+
+<!-- ======== VOCAB ======== -->
+<section id="sec-vocab">
+  <h2>Vocabulary (729 kata)</h2>
+  <div class="kontrol">
+    <input type="text" id="w-cari" placeholder="Cari kata / arti..." oninput="renderVocab()">
+    <select id="w-tema" onchange="renderVocab()"><option value="semua">Semua tema</option></select>
+    <select id="w-hafal" onchange="renderVocab()">
+      <option value="semua">Semua status</option><option value="belum">Belum hafal</option><option value="hafal">Sudah hafal</option>
+    </select>
+    <span class="sub" id="w-info" style="align-self:center"></span>
+  </div>
+  <table>
+    <thead><tr><th>No</th><th>Kata</th><th>Arti</th><th>Contoh</th><th>Tema</th><th>Hafal</th></tr></thead>
+    <tbody id="w-tbody"></tbody>
+  </table>
+  <p class="sub">Menampilkan maksimal 200 baris — gunakan filter untuk mempersempit.</p>
+</section>
+
+<!-- ======== VERBS ======== -->
+<section id="sec-verbs">
+  <h2>Irregular Verbs (88)</h2>
+  <div class="kontrol">
+    <input type="text" id="x-cari" placeholder="Cari kata kerja..." oninput="renderVerbs()">
+    <select id="x-hafal" onchange="renderVerbs()">
+      <option value="semua">Semua status</option><option value="belum">Belum hafal</option><option value="hafal">Sudah hafal</option>
+    </select>
+    <span class="sub" id="x-info" style="align-self:center"></span>
+  </div>
+  <table>
+    <thead><tr><th>No</th><th>Base (V1)</th><th>Past (V2)</th><th>Participle (V3)</th><th>Arti</th><th>Contoh</th><th>Hafal</th></tr></thead>
+    <tbody id="x-tbody"></tbody>
+  </table>
+</section>
+
+<!-- ======== GRAMMAR ======== -->
+<section id="sec-grammar">
+  <h2>Grammar (46 pola inti)</h2>
+  <div class="kontrol">
+    <input type="text" id="g-cari" placeholder="Cari pola..." oninput="renderGrammar()">
+    <select id="g-hafal" onchange="renderGrammar()">
+      <option value="semua">Semua status</option><option value="belum">Belum hafal</option><option value="hafal">Sudah hafal</option>
+    </select>
+    <span class="sub" id="g-info" style="align-self:center"></span>
+  </div>
+  <table>
+    <thead><tr><th>No</th><th>Pola & Rumus</th><th>Kapan dipakai</th><th>Contoh</th><th>Hafal</th></tr></thead>
+    <tbody id="g-tbody"></tbody>
+  </table>
+</section>
+
+<!-- ======== FRASA ======== -->
+<section id="sec-frasa">
+  <h2>Frasa Siap Pakai (106)</h2>
+  <p class="sub">Senjata utama melawan "kaku bicara": dengarkan 🔊 lalu tirukan keras-keras sampai keluar otomatis.</p>
+  <div class="kontrol">
+    <input type="text" id="f-cari" placeholder="Cari frasa..." oninput="renderFrasa()">
+    <select id="f-situasi" onchange="renderFrasa()"><option value="semua">Semua situasi</option></select>
+    <select id="f-hafal" onchange="renderFrasa()">
+      <option value="semua">Semua status</option><option value="belum">Belum hafal</option><option value="hafal">Sudah hafal</option>
+    </select>
+    <span class="sub" id="f-info" style="align-self:center"></span>
+  </div>
+  <table>
+    <thead><tr><th>No</th><th>Ungkapan</th><th>Arti</th><th>Situasi</th><th>Hafal</th></tr></thead>
+    <tbody id="f-tbody"></tbody>
+  </table>
+</section>
+
+<!-- ======== FLASHCARD ======== -->
+<section id="sec-flashcard">
+  <h2>Flashcard</h2>
+  <div class="kartu" id="fc-setup">
+    <div class="kontrol">
+      <select id="fc-deck">
+        <option value="vocab">Deck: Vocabulary</option>
+        <option value="verbs">Deck: Irregular Verbs</option>
+        <option value="grammar">Deck: Grammar</option>
+        <option value="frasa">Deck: Frasa (arti → ucapkan Inggrisnya)</option>
+      </select>
+      <select id="fc-cakupan">
+        <option value="semua">Cakupan: Semua</option>
+        <option value="belum">Cakupan: Belum hafal</option>
+        <option value="salah">Cakupan: Sering salah</option>
+      </select>
+      <select id="fc-jumlah">
+        <option value="10">10 kartu</option>
+        <option value="20" selected>20 kartu</option>
+        <option value="50">50 kartu</option>
+      </select>
+      <button class="tombol" onclick="fcMulai()">Mulai</button>
+    </div>
+    <p class="sub">Khusus deck Frasa: kartu menunjukkan arti Indonesia — ucapkan bahasa Inggrisnya dengan suara keras sebelum membalik.</p>
+  </div>
+  <div id="fc-main" style="display:none">
+    <p class="sub" style="text-align:center" id="fc-prog"></p>
+    <div class="fc-kartu" id="fc-kartu" onclick="fcFlip()"></div>
+    <div class="fc-aksi" id="fc-aksi" style="visibility:hidden">
+      <button class="tombol salah" onclick="fcJawab(false)">✗ Salah</button>
+      <button class="tombol benar" onclick="fcJawab(true)">✓ Benar</button>
+    </div>
+    <p style="text-align:center"><button class="tombol sekunder kecil" id="fc-selesai" style="display:none" onclick="fcSelesai()">Kembali</button></p>
+  </div>
+</section>
+
+<!-- ======== KUIS ======== -->
+<section id="sec-kuis">
+  <h2>Kuis Campuran</h2>
+  <div id="u-setup">
+    <div class="kartu">
+      <h2>30 soal · 20 menit</h2>
+      <p class="sub">12 vocabulary + 6 irregular verbs + 6 grammar + 6 frasa. Mirip gaya pilihan ganda TOEIC Reading (catatan: TOEIC asli juga punya seksi Listening 45 menit — latih dari audio asli).</p>
+      <button class="tombol" onclick="kuisMulai()">Mulai Kuis</button>
+    </div>
+  </div>
+  <div id="u-main" style="display:none">
+    <div class="kartu">
+      <div class="ujian-atas">
+        <b id="u-no"></b>
+        <span id="u-timer">00:00</span>
+      </div>
+      <div class="u-soal" id="u-pertanyaan"></div>
+      <div class="u-opsi" id="u-opsi"></div>
+      <div class="u-nav">
+        <button class="tombol sekunder kecil" onclick="kuisMundur()">← Sebelumnya</button>
+        <button class="tombol sekunder kecil" onclick="kuisMaju()">Berikutnya →</button>
+        <button class="tombol kecil" onclick="kuisSelesai(false)">Kumpulkan</button>
+        <button class="tombol sekunder kecil" onclick="kuisBatal()">Batal</button>
+      </div>
+      <div class="u-grid" id="u-grid"></div>
+    </div>
+  </div>
+  <div id="u-hasil" style="display:none">
+    <div class="kartu" style="text-align:center">
+      <div class="hasil-skor" id="u-skor"></div>
+      <div id="u-status"></div>
+      <button class="tombol" onclick="kuisUlang()" style="margin-top:10px">Kuis lagi</button>
+    </div>
+    <div id="u-salah"></div>
+  </div>
+</section>
+
+<!-- ======== DATA ======== -->
+<section id="sec-dataku">
+  <h2>Data & Backup</h2>
+  <div class="kartu">
+    <p>Progres tersimpan di browser ini. Ekspor berkala ke file JSON — simpan bersama folder aplikasi.</p>
+    <div class="kontrol">
+      <button class="tombol" onclick="ekspor()">⬇ Ekspor progres (JSON)</button>
+      <label class="tombol sekunder" style="display:inline-block;cursor:pointer">⬆ Impor progres
+        <input type="file" accept="application/json" style="display:none" onchange="impor(this)">
+      </label>
+      <button class="tombol sekunder" onclick="resetProgres()">Reset progres</button>
+    </div>
+  </div>
+  <div class="kartu">
+    <b>Tentang data pelajaran:</b>
+    <p class="sub">Bank data ada di folder <code>data/</code> (vocab.js, verbs.js, grammar.js, phrases.js) — file teks yang bisa kamu edit/tambah sendiri. Backup aplikasi = salin seluruh folder ini.</p>
+  </div>
+</section>
+
+</main>
+<footer>Aplikasi statis offline · dibuat bersama Claude · Practice makes perfect!</footer>
+
+<script src="data/vocab.js"></script>
+<script src="data/verbs.js"></script>
+<script src="data/grammar.js"></script>
+<script src="data/phrases.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
