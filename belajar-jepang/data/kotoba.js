@@ -11669,5 +11669,14195 @@ const KOTOBA_DATA = [
   "level": "KAIGO",
   "contoh": "",
   "romaji": "ohayougozaimasu. yokunemuremashitaka"
+ },
+ {
+  "id": 1168,
+  "kata": "飽きる",
+  "baca": "あきる",
+  "arti": "bosan",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "akiru"
+ },
+ {
+  "id": 1169,
+  "kata": "空く",
+  "baca": "すく",
+  "arti": "kosong; lapar (perut)",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "suku"
+ },
+ {
+  "id": 1170,
+  "kata": "明ける",
+  "baca": "あける",
+  "arti": "berganti (tahun); berakhir (malam)",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "akeru"
+ },
+ {
+  "id": 1171,
+  "kata": "預ける",
+  "baca": "あずける",
+  "arti": "menitipkan",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "azukeru"
+ },
+ {
+  "id": 1172,
+  "kata": "預かる",
+  "baca": "あずかる",
+  "arti": "menerima titipan",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "azukaru"
+ },
+ {
+  "id": 1173,
+  "kata": "与える",
+  "baca": "あたえる",
+  "arti": "memberi",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "ataeru"
+ },
+ {
+  "id": 1174,
+  "kata": "当たる",
+  "baca": "あたる",
+  "arti": "kena; tepat",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "ataru"
+ },
+ {
+  "id": 1175,
+  "kata": "当てる",
+  "baca": "あてる",
+  "arti": "mengenakan; menebak",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "ateru"
+ },
+ {
+  "id": 1176,
+  "kata": "扱う",
+  "baca": "あつかう",
+  "arti": "menangani; memperlakukan",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "atsukau"
+ },
+ {
+  "id": 1177,
+  "kata": "表す",
+  "baca": "あらわす",
+  "arti": "menyatakan; menggambarkan",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "arawasu"
+ },
+ {
+  "id": 1178,
+  "kata": "現れる",
+  "baca": "あらわれる",
+  "arti": "muncul",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "arawareru"
+ },
+ {
+  "id": 1179,
+  "kata": "慌てる",
+  "baca": "あわてる",
+  "arti": "panik; tergesa-gesa",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "awateru"
+ },
+ {
+  "id": 1180,
+  "kata": "生きる",
+  "baca": "いきる",
+  "arti": "hidup",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "ikiru"
+ },
+ {
+  "id": 1181,
+  "kata": "受け取る",
+  "baca": "うけとる",
+  "arti": "menerima",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "uketoru"
+ },
+ {
+  "id": 1182,
+  "kata": "受け付ける",
+  "baca": "うけつける",
+  "arti": "menerima (pendaftaran)",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "uketsukeru"
+ },
+ {
+  "id": 1183,
+  "kata": "疑う",
+  "baca": "うたがう",
+  "arti": "meragukan; mencurigai",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "utagau"
+ },
+ {
+  "id": 1184,
+  "kata": "移す",
+  "baca": "うつす",
+  "arti": "memindahkan",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "utsusu"
+ },
+ {
+  "id": 1185,
+  "kata": "写す",
+  "baca": "うつす",
+  "arti": "menyalin; memotret",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "utsusu"
+ },
+ {
+  "id": 1186,
+  "kata": "植える",
+  "baca": "うえる",
+  "arti": "menanam",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "ueru"
+ },
+ {
+  "id": 1187,
+  "kata": "伺う",
+  "baca": "うかがう",
+  "arti": "bertanya; berkunjung (merendah)",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "ukagau"
+ },
+ {
+  "id": 1188,
+  "kata": "浮かぶ",
+  "baca": "うかぶ",
+  "arti": "mengapung; terlintas",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "ukabu"
+ },
+ {
+  "id": 1189,
+  "kata": "浮く",
+  "baca": "うく",
+  "arti": "mengapung",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "uku"
+ },
+ {
+  "id": 1190,
+  "kata": "失う",
+  "baca": "うしなう",
+  "arti": "kehilangan",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "ushinau"
+ },
+ {
+  "id": 1191,
+  "kata": "奪う",
+  "baca": "うばう",
+  "arti": "merampas",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "ubau"
+ },
+ {
+  "id": 1192,
+  "kata": "売れる",
+  "baca": "うれる",
+  "arti": "laku terjual",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "ureru"
+ },
+ {
+  "id": 1193,
+  "kata": "追い越す",
+  "baca": "おいこす",
+  "arti": "menyalip",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "oikosu"
+ },
+ {
+  "id": 1194,
+  "kata": "追いかける",
+  "baca": "おいかける",
+  "arti": "mengejar",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "oikakeru"
+ },
+ {
+  "id": 1195,
+  "kata": "追う",
+  "baca": "おう",
+  "arti": "mengejar; mengikuti",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "ou"
+ },
+ {
+  "id": 1196,
+  "kata": "終える",
+  "baca": "おえる",
+  "arti": "menyelesaikan",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "oeru"
+ },
+ {
+  "id": 1197,
+  "kata": "贈る",
+  "baca": "おくる",
+  "arti": "menghadiahkan",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "okuru"
+ },
+ {
+  "id": 1198,
+  "kata": "行う",
+  "baca": "おこなう",
+  "arti": "melaksanakan",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "okonau"
+ },
+ {
+  "id": 1199,
+  "kata": "起こる",
+  "baca": "おこる",
+  "arti": "terjadi",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "okoru"
+ },
+ {
+  "id": 1200,
+  "kata": "教わる",
+  "baca": "おそわる",
+  "arti": "diajari; belajar dari",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "osowaru"
+ },
+ {
+  "id": 1201,
+  "kata": "折る",
+  "baca": "おる",
+  "arti": "melipat; mematahkan",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "oru"
+ },
+ {
+  "id": 1202,
+  "kata": "折れる",
+  "baca": "おれる",
+  "arti": "patah; terlipat",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "oreru"
+ },
+ {
+  "id": 1203,
+  "kata": "下ろす",
+  "baca": "おろす",
+  "arti": "menurunkan; menarik (uang)",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "orosu"
+ },
+ {
+  "id": 1204,
+  "kata": "輝く",
+  "baca": "かがやく",
+  "arti": "berkilau",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kagayaku"
+ },
+ {
+  "id": 1205,
+  "kata": "囲む",
+  "baca": "かこむ",
+  "arti": "mengelilingi",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kakomu"
+ },
+ {
+  "id": 1206,
+  "kata": "飾る",
+  "baca": "かざる",
+  "arti": "menghias",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kazaru"
+ },
+ {
+  "id": 1207,
+  "kata": "重なる",
+  "baca": "かさなる",
+  "arti": "bertumpuk; bersamaan",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kasanaru"
+ },
+ {
+  "id": 1208,
+  "kata": "重ねる",
+  "baca": "かさねる",
+  "arti": "menumpuk",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kasaneru"
+ },
+ {
+  "id": 1209,
+  "kata": "隠す",
+  "baca": "かくす",
+  "arti": "menyembunyikan",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kakusu"
+ },
+ {
+  "id": 1210,
+  "kata": "隠れる",
+  "baca": "かくれる",
+  "arti": "bersembunyi",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kakureru"
+ },
+ {
+  "id": 1211,
+  "kata": "欠ける",
+  "baca": "かける",
+  "arti": "kurang; gumpil",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kakeru"
+ },
+ {
+  "id": 1212,
+  "kata": "稼ぐ",
+  "baca": "かせぐ",
+  "arti": "mencari nafkah",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kasegu"
+ },
+ {
+  "id": 1213,
+  "kata": "数える",
+  "baca": "かぞえる",
+  "arti": "menghitung",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kazoeru"
+ },
+ {
+  "id": 1214,
+  "kata": "片付ける",
+  "baca": "かたづける",
+  "arti": "membereskan",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "katazukeru"
+ },
+ {
+  "id": 1215,
+  "kata": "片付く",
+  "baca": "かたづく",
+  "arti": "menjadi rapi",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "katazuku"
+ },
+ {
+  "id": 1216,
+  "kata": "噛む",
+  "baca": "かむ",
+  "arti": "menggigit; mengunyah",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kamu"
+ },
+ {
+  "id": 1217,
+  "kata": "乾かす",
+  "baca": "かわかす",
+  "arti": "mengeringkan",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kawakasu"
+ },
+ {
+  "id": 1218,
+  "kata": "感じる",
+  "baca": "かんじる",
+  "arti": "merasakan",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kanjiru"
+ },
+ {
+  "id": 1219,
+  "kata": "効く",
+  "baca": "きく",
+  "arti": "manjur; berkhasiat",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kiku"
+ },
+ {
+  "id": 1220,
+  "kata": "着替える",
+  "baca": "きがえる",
+  "arti": "berganti pakaian",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kigaeru"
+ },
+ {
+  "id": 1221,
+  "kata": "気づく",
+  "baca": "きづく",
+  "arti": "menyadari",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kizuku"
+ },
+ {
+  "id": 1222,
+  "kata": "配る",
+  "baca": "くばる",
+  "arti": "membagikan",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kubaru"
+ },
+ {
+  "id": 1223,
+  "kata": "組む",
+  "baca": "くむ",
+  "arti": "merangkai; bekerja sama",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kumu"
+ },
+ {
+  "id": 1224,
+  "kata": "加える",
+  "baca": "くわえる",
+  "arti": "menambahkan",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kuwaeru"
+ },
+ {
+  "id": 1225,
+  "kata": "加わる",
+  "baca": "くわわる",
+  "arti": "ikut bergabung",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kuwawaru"
+ },
+ {
+  "id": 1226,
+  "kata": "超える",
+  "baca": "こえる",
+  "arti": "melebihi; melampaui",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "koeru"
+ },
+ {
+  "id": 1227,
+  "kata": "転ぶ",
+  "baca": "ころぶ",
+  "arti": "terjatuh",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "korobu"
+ },
+ {
+  "id": 1228,
+  "kata": "避ける",
+  "baca": "さける",
+  "arti": "menghindari",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "sakeru"
+ },
+ {
+  "id": 1229,
+  "kata": "刺す",
+  "baca": "さす",
+  "arti": "menusuk; menyengat",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "sasu"
+ },
+ {
+  "id": 1230,
+  "kata": "指す",
+  "baca": "さす",
+  "arti": "menunjuk",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "sasu"
+ },
+ {
+  "id": 1231,
+  "kata": "誘う",
+  "baca": "さそう",
+  "arti": "mengajak",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "sasou"
+ },
+ {
+  "id": 1232,
+  "kata": "覚める",
+  "baca": "さめる",
+  "arti": "terbangun; sadar",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "sameru"
+ },
+ {
+  "id": 1233,
+  "kata": "冷める",
+  "baca": "さめる",
+  "arti": "menjadi dingin (makanan)",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "sameru"
+ },
+ {
+  "id": 1234,
+  "kata": "去る",
+  "baca": "さる",
+  "arti": "pergi meninggalkan",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "saru"
+ },
+ {
+  "id": 1235,
+  "kata": "従う",
+  "baca": "したがう",
+  "arti": "mengikuti; menaati",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "shitagau"
+ },
+ {
+  "id": 1236,
+  "kata": "沈む",
+  "baca": "しずむ",
+  "arti": "tenggelam; terbenam",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "shizumu"
+ },
+ {
+  "id": 1237,
+  "kata": "支払う",
+  "baca": "しはらう",
+  "arti": "membayar",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "shiharau"
+ },
+ {
+  "id": 1238,
+  "kata": "示す",
+  "baca": "しめす",
+  "arti": "menunjukkan",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "shimesu"
+ },
+ {
+  "id": 1239,
+  "kata": "信じる",
+  "baca": "しんじる",
+  "arti": "mempercayai",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "shinjiru"
+ },
+ {
+  "id": 1240,
+  "kata": "過ぎる",
+  "baca": "すぎる",
+  "arti": "lewat; berlebihan",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "sugiru"
+ },
+ {
+  "id": 1241,
+  "kata": "過ごす",
+  "baca": "すごす",
+  "arti": "melewatkan waktu",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "sugosu"
+ },
+ {
+  "id": 1242,
+  "kata": "勧める",
+  "baca": "すすめる",
+  "arti": "menyarankan",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "susumeru"
+ },
+ {
+  "id": 1243,
+  "kata": "進む",
+  "baca": "すすむ",
+  "arti": "maju",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "susumu"
+ },
+ {
+  "id": 1244,
+  "kata": "進める",
+  "baca": "すすめる",
+  "arti": "memajukan; melanjutkan",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "susumeru"
+ },
+ {
+  "id": 1245,
+  "kata": "済む",
+  "baca": "すむ",
+  "arti": "selesai; beres",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "sumu"
+ },
+ {
+  "id": 1246,
+  "kata": "済ませる",
+  "baca": "すませる",
+  "arti": "menyelesaikan",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "sumaseru"
+ },
+ {
+  "id": 1247,
+  "kata": "育つ",
+  "baca": "そだつ",
+  "arti": "tumbuh besar",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "sodatsu"
+ },
+ {
+  "id": 1248,
+  "kata": "注ぐ",
+  "baca": "そそぐ",
+  "arti": "menuangkan",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "sosogu"
+ },
+ {
+  "id": 1249,
+  "kata": "揃う",
+  "baca": "そろう",
+  "arti": "lengkap; berkumpul",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "sorou"
+ },
+ {
+  "id": 1250,
+  "kata": "揃える",
+  "baca": "そろえる",
+  "arti": "melengkapi; merapikan",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "soroeru"
+ },
+ {
+  "id": 1251,
+  "kata": "倒す",
+  "baca": "たおす",
+  "arti": "merobohkan",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "taosu"
+ },
+ {
+  "id": 1252,
+  "kata": "抱く",
+  "baca": "だく",
+  "arti": "memeluk; menggendong",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "daku"
+ },
+ {
+  "id": 1253,
+  "kata": "助かる",
+  "baca": "たすかる",
+  "arti": "tertolong; terbantu",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "tasukaru"
+ },
+ {
+  "id": 1254,
+  "kata": "戦う",
+  "baca": "たたかう",
+  "arti": "bertarung; berjuang",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "tatakau"
+ },
+ {
+  "id": 1255,
+  "kata": "叩く",
+  "baca": "たたく",
+  "arti": "memukul; menepuk",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "tataku"
+ },
+ {
+  "id": 1256,
+  "kata": "畳む",
+  "baca": "たたむ",
+  "arti": "melipat (kain, futon)",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "tatamu"
+ },
+ {
+  "id": 1257,
+  "kata": "経つ",
+  "baca": "たつ",
+  "arti": "berlalu (waktu)",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "tatsu"
+ },
+ {
+  "id": 1258,
+  "kata": "貯める",
+  "baca": "ためる",
+  "arti": "menabung; mengumpulkan",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "tameru"
+ },
+ {
+  "id": 1259,
+  "kata": "試す",
+  "baca": "ためす",
+  "arti": "mencoba; menguji",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "tamesu"
+ },
+ {
+  "id": 1260,
+  "kata": "近づく",
+  "baca": "ちかづく",
+  "arti": "mendekat",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "chikazuku"
+ },
+ {
+  "id": 1261,
+  "kata": "近づける",
+  "baca": "ちかづける",
+  "arti": "mendekatkan",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "chikazukeru"
+ },
+ {
+  "id": 1262,
+  "kata": "散る",
+  "baca": "ちる",
+  "arti": "berguguran",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "chiru"
+ },
+ {
+  "id": 1263,
+  "kata": "捕まる",
+  "baca": "つかまる",
+  "arti": "tertangkap",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "tsukamaru"
+ },
+ {
+  "id": 1264,
+  "kata": "掴む",
+  "baca": "つかむ",
+  "arti": "menggenggam; meraih",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "tsukamu"
+ },
+ {
+  "id": 1265,
+  "kata": "付き合う",
+  "baca": "つきあう",
+  "arti": "bergaul; berpacaran; menemani",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "tsukiau"
+ },
+ {
+  "id": 1266,
+  "kata": "突く",
+  "baca": "つく",
+  "arti": "menusuk; menyodok",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "tsuku"
+ },
+ {
+  "id": 1267,
+  "kata": "伝わる",
+  "baca": "つたわる",
+  "arti": "tersampaikan",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "tsutawaru"
+ },
+ {
+  "id": 1268,
+  "kata": "潰す",
+  "baca": "つぶす",
+  "arti": "menghancurkan; membuang (waktu)",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "tsubusu"
+ },
+ {
+  "id": 1269,
+  "kata": "潰れる",
+  "baca": "つぶれる",
+  "arti": "hancur; bangkrut",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "tsubureru"
+ },
+ {
+  "id": 1270,
+  "kata": "詰まる",
+  "baca": "つまる",
+  "arti": "tersumbat; penuh",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "tsumaru"
+ },
+ {
+  "id": 1271,
+  "kata": "詰める",
+  "baca": "つめる",
+  "arti": "mengisi penuh; merapatkan",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "tsumeru"
+ },
+ {
+  "id": 1272,
+  "kata": "積む",
+  "baca": "つむ",
+  "arti": "menumpuk; memuat",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "tsumu"
+ },
+ {
+  "id": 1273,
+  "kata": "出会う",
+  "baca": "であう",
+  "arti": "berjumpa (kebetulan)",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "deau"
+ },
+ {
+  "id": 1274,
+  "kata": "溶ける",
+  "baca": "とける",
+  "arti": "meleleh; larut",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "tokeru"
+ },
+ {
+  "id": 1275,
+  "kata": "解く",
+  "baca": "とく",
+  "arti": "memecahkan (soal)",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "toku"
+ },
+ {
+  "id": 1276,
+  "kata": "飛ばす",
+  "baca": "とばす",
+  "arti": "menerbangkan; melewati",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "tobasu"
+ },
+ {
+  "id": 1277,
+  "kata": "泊める",
+  "baca": "とめる",
+  "arti": "menginapkan",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "tomeru"
+ },
+ {
+  "id": 1278,
+  "kata": "取り消す",
+  "baca": "とりけす",
+  "arti": "membatalkan",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "torikesu"
+ },
+ {
+  "id": 1279,
+  "kata": "取り出す",
+  "baca": "とりだす",
+  "arti": "mengeluarkan",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "toridasu"
+ },
+ {
+  "id": 1280,
+  "kata": "流す",
+  "baca": "ながす",
+  "arti": "mengalirkan",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "nagasu"
+ },
+ {
+  "id": 1281,
+  "kata": "流れる",
+  "baca": "ながれる",
+  "arti": "mengalir",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "nagareru"
+ },
+ {
+  "id": 1282,
+  "kata": "眺める",
+  "baca": "ながめる",
+  "arti": "memandangi",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "nagameru"
+ },
+ {
+  "id": 1283,
+  "kata": "殴る",
+  "baca": "なぐる",
+  "arti": "meninju",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "naguru"
+ },
+ {
+  "id": 1284,
+  "kata": "悩む",
+  "baca": "なやむ",
+  "arti": "galau; merisaukan",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "nayamu"
+ },
+ {
+  "id": 1285,
+  "kata": "鳴る",
+  "baca": "なる",
+  "arti": "berbunyi",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "naru"
+ },
+ {
+  "id": 1286,
+  "kata": "鳴く",
+  "baca": "なく",
+  "arti": "berkicau; bersuara (hewan)",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "naku"
+ },
+ {
+  "id": 1287,
+  "kata": "似合う",
+  "baca": "にあう",
+  "arti": "cocok; pantas",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "niau"
+ },
+ {
+  "id": 1288,
+  "kata": "握る",
+  "baca": "にぎる",
+  "arti": "menggenggam",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "nigiru"
+ },
+ {
+  "id": 1289,
+  "kata": "煮る",
+  "baca": "にる",
+  "arti": "merebus (dengan bumbu)",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "niru"
+ },
+ {
+  "id": 1290,
+  "kata": "抜く",
+  "baca": "ぬく",
+  "arti": "mencabut",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "nuku"
+ },
+ {
+  "id": 1291,
+  "kata": "抜ける",
+  "baca": "ぬける",
+  "arti": "copot; lolos",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "nukeru"
+ },
+ {
+  "id": 1292,
+  "kata": "願う",
+  "baca": "ねがう",
+  "arti": "memohon; berharap",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "negau"
+ },
+ {
+  "id": 1293,
+  "kata": "残す",
+  "baca": "のこす",
+  "arti": "menyisakan",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "nokosu"
+ },
+ {
+  "id": 1294,
+  "kata": "乗せる",
+  "baca": "のせる",
+  "arti": "menaikkan (penumpang/barang)",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "noseru"
+ },
+ {
+  "id": 1295,
+  "kata": "伸ばす",
+  "baca": "のばす",
+  "arti": "memanjangkan; mengulurkan",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "nobasu"
+ },
+ {
+  "id": 1296,
+  "kata": "伸びる",
+  "baca": "のびる",
+  "arti": "memanjang; tumbuh",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "nobiru"
+ },
+ {
+  "id": 1297,
+  "kata": "述べる",
+  "baca": "のべる",
+  "arti": "mengemukakan",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "noberu"
+ },
+ {
+  "id": 1298,
+  "kata": "吐く",
+  "baca": "はく",
+  "arti": "muntah; menghembuskan",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "haku"
+ },
+ {
+  "id": 1299,
+  "kata": "外す",
+  "baca": "はずす",
+  "arti": "melepas; meninggalkan tempat",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "hazusu"
+ },
+ {
+  "id": 1300,
+  "kata": "外れる",
+  "baca": "はずれる",
+  "arti": "terlepas; meleset",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "hazureru"
+ },
+ {
+  "id": 1301,
+  "kata": "話し合う",
+  "baca": "はなしあう",
+  "arti": "berdiskusi",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "hanashiau"
+ },
+ {
+  "id": 1302,
+  "kata": "離す",
+  "baca": "はなす",
+  "arti": "memisahkan; melepaskan",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "hanasu"
+ },
+ {
+  "id": 1303,
+  "kata": "離れる",
+  "baca": "はなれる",
+  "arti": "berjauhan; meninggalkan",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "hanareru"
+ },
+ {
+  "id": 1304,
+  "kata": "広がる",
+  "baca": "ひろがる",
+  "arti": "meluas",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "hirogaru"
+ },
+ {
+  "id": 1305,
+  "kata": "広げる",
+  "baca": "ひろげる",
+  "arti": "memperluas; membentangkan",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "hirogeru"
+ },
+ {
+  "id": 1306,
+  "kata": "含む",
+  "baca": "ふくむ",
+  "arti": "mengandung; termasuk",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "fukumu"
+ },
+ {
+  "id": 1307,
+  "kata": "含める",
+  "baca": "ふくめる",
+  "arti": "mengikutsertakan",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "fukumeru"
+ },
+ {
+  "id": 1308,
+  "kata": "防ぐ",
+  "baca": "ふせぐ",
+  "arti": "mencegah",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "fusegu"
+ },
+ {
+  "id": 1309,
+  "kata": "振る",
+  "baca": "ふる",
+  "arti": "melambaikan; mengibaskan",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "furu"
+ },
+ {
+  "id": 1310,
+  "kata": "震える",
+  "baca": "ふるえる",
+  "arti": "gemetar",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "furueru"
+ },
+ {
+  "id": 1311,
+  "kata": "触れる",
+  "baca": "ふれる",
+  "arti": "menyentuh",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "fureru"
+ },
+ {
+  "id": 1312,
+  "kata": "減らす",
+  "baca": "へらす",
+  "arti": "mengurangi",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "herasu"
+ },
+ {
+  "id": 1313,
+  "kata": "干す",
+  "baca": "ほす",
+  "arti": "menjemur",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "hosu"
+ },
+ {
+  "id": 1314,
+  "kata": "掘る",
+  "baca": "ほる",
+  "arti": "menggali",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "horu"
+ },
+ {
+  "id": 1315,
+  "kata": "任せる",
+  "baca": "まかせる",
+  "arti": "menyerahkan (urusan)",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "makaseru"
+ },
+ {
+  "id": 1316,
+  "kata": "曲げる",
+  "baca": "まげる",
+  "arti": "membengkokkan",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "mageru"
+ },
+ {
+  "id": 1317,
+  "kata": "混ざる",
+  "baca": "まざる",
+  "arti": "tercampur",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "mazaru"
+ },
+ {
+  "id": 1318,
+  "kata": "混ぜる",
+  "baca": "まぜる",
+  "arti": "mencampur",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "mazeru"
+ },
+ {
+  "id": 1319,
+  "kata": "学ぶ",
+  "baca": "まなぶ",
+  "arti": "belajar; menimba ilmu",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "manabu"
+ },
+ {
+  "id": 1320,
+  "kata": "見送る",
+  "baca": "みおくる",
+  "arti": "mengantar kepergian",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "miokuru"
+ },
+ {
+  "id": 1321,
+  "kata": "見つめる",
+  "baca": "みつめる",
+  "arti": "menatap",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "mitsumeru"
+ },
+ {
+  "id": 1322,
+  "kata": "認める",
+  "baca": "みとめる",
+  "arti": "mengakui",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "mitomeru"
+ },
+ {
+  "id": 1323,
+  "kata": "向かう",
+  "baca": "むかう",
+  "arti": "menuju",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "mukau"
+ },
+ {
+  "id": 1324,
+  "kata": "向ける",
+  "baca": "むける",
+  "arti": "mengarahkan",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "mukeru"
+ },
+ {
+  "id": 1325,
+  "kata": "剥く",
+  "baca": "むく",
+  "arti": "mengupas",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "muku"
+ },
+ {
+  "id": 1326,
+  "kata": "結ぶ",
+  "baca": "むすぶ",
+  "arti": "mengikat; menjalin",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "musubu"
+ },
+ {
+  "id": 1327,
+  "kata": "燃える",
+  "baca": "もえる",
+  "arti": "terbakar",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "moeru"
+ },
+ {
+  "id": 1328,
+  "kata": "燃やす",
+  "baca": "もやす",
+  "arti": "membakar",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "moyasu"
+ },
+ {
+  "id": 1329,
+  "kata": "戻す",
+  "baca": "もどす",
+  "arti": "mengembalikan (ke tempat)",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "modosu"
+ },
+ {
+  "id": 1330,
+  "kata": "求める",
+  "baca": "もとめる",
+  "arti": "mencari; menuntut",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "motomeru"
+ },
+ {
+  "id": 1331,
+  "kata": "破る",
+  "baca": "やぶる",
+  "arti": "merobek; melanggar",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "yaburu"
+ },
+ {
+  "id": 1332,
+  "kata": "破れる",
+  "baca": "やぶれる",
+  "arti": "robek",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "yabureru"
+ },
+ {
+  "id": 1333,
+  "kata": "譲る",
+  "baca": "ゆずる",
+  "arti": "mengalah; menyerahkan",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "yuzuru"
+ },
+ {
+  "id": 1334,
+  "kata": "酔う",
+  "baca": "よう",
+  "arti": "mabuk",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "you"
+ },
+ {
+  "id": 1335,
+  "kata": "汚す",
+  "baca": "よごす",
+  "arti": "mengotori",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "yogosu"
+ },
+ {
+  "id": 1336,
+  "kata": "沸かす",
+  "baca": "わかす",
+  "arti": "mendidihkan",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "wakasu"
+ },
+ {
+  "id": 1337,
+  "kata": "別れる",
+  "baca": "わかれる",
+  "arti": "berpisah",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "wakareru"
+ },
+ {
+  "id": 1338,
+  "kata": "分ける",
+  "baca": "わける",
+  "arti": "membagi",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "wakeru"
+ },
+ {
+  "id": 1339,
+  "kata": "渡す",
+  "baca": "わたす",
+  "arti": "menyerahkan",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "watasu"
+ },
+ {
+  "id": 1340,
+  "kata": "割る",
+  "baca": "わる",
+  "arti": "memecahkan; membagi",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "waru"
+ },
+ {
+  "id": 1341,
+  "kata": "愛する",
+  "baca": "あいする",
+  "arti": "mencintai",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "aisuru"
+ },
+ {
+  "id": 1342,
+  "kata": "編む",
+  "baca": "あむ",
+  "arti": "merajut",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "amu"
+ },
+ {
+  "id": 1343,
+  "kata": "争う",
+  "baca": "あらそう",
+  "arti": "bersaing; bertengkar",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "arasou"
+ },
+ {
+  "id": 1344,
+  "kata": "言い出す",
+  "baca": "いいだす",
+  "arti": "mulai mengatakan; mengusulkan",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "iidasu"
+ },
+ {
+  "id": 1345,
+  "kata": "威張る",
+  "baca": "いばる",
+  "arti": "sombong; angkuh",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "ibaru"
+ },
+ {
+  "id": 1346,
+  "kata": "祝う",
+  "baca": "いわう",
+  "arti": "merayakan; memberi selamat",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "iwau"
+ },
+ {
+  "id": 1347,
+  "kata": "打ち合わせる",
+  "baca": "うちあわせる",
+  "arti": "merundingkan",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "uchiawaseru"
+ },
+ {
+  "id": 1348,
+  "kata": "訴える",
+  "baca": "うったえる",
+  "arti": "mengadu; menggugat",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "uttaeru"
+ },
+ {
+  "id": 1349,
+  "kata": "頷く",
+  "baca": "うなずく",
+  "arti": "mengangguk",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "unazuku"
+ },
+ {
+  "id": 1350,
+  "kata": "敬う",
+  "baca": "うやまう",
+  "arti": "menghormati",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "uyamau"
+ },
+ {
+  "id": 1351,
+  "kata": "得る",
+  "baca": "える",
+  "arti": "memperoleh",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "eru"
+ },
+ {
+  "id": 1352,
+  "kata": "応じる",
+  "baca": "おうじる",
+  "arti": "menanggapi; menyesuaikan",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "oujiru"
+ },
+ {
+  "id": 1353,
+  "kata": "関わる",
+  "baca": "かかわる",
+  "arti": "terlibat; berkaitan",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kakawaru"
+ },
+ {
+  "id": 1354,
+  "kata": "限る",
+  "baca": "かぎる",
+  "arti": "terbatas pada",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kagiru"
+ },
+ {
+  "id": 1355,
+  "kata": "確かめる",
+  "baca": "たしかめる",
+  "arti": "memastikan",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "tashikameru"
+ },
+ {
+  "id": 1356,
+  "kata": "語る",
+  "baca": "かたる",
+  "arti": "menuturkan",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kataru"
+ },
+ {
+  "id": 1357,
+  "kata": "構う",
+  "baca": "かまう",
+  "arti": "peduli; mengganggu",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kamau"
+ },
+ {
+  "id": 1358,
+  "kata": "競争する",
+  "baca": "きょうそうする",
+  "arti": "bersaing",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kyousousuru"
+ },
+ {
+  "id": 1359,
+  "kata": "暮らす",
+  "baca": "くらす",
+  "arti": "menjalani hidup",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kurasu"
+ },
+ {
+  "id": 1360,
+  "kata": "苦しむ",
+  "baca": "くるしむ",
+  "arti": "menderita",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kurushimu"
+ },
+ {
+  "id": 1361,
+  "kata": "凍る",
+  "baca": "こおる",
+  "arti": "membeku",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kooru"
+ },
+ {
+  "id": 1362,
+  "kata": "断る",
+  "baca": "ことわる",
+  "arti": "menolak",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kotowaru"
+ },
+ {
+  "id": 1363,
+  "kata": "好む",
+  "baca": "このむ",
+  "arti": "menyukai",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "konomu"
+ },
+ {
+  "id": 1364,
+  "kata": "殺す",
+  "baca": "ころす",
+  "arti": "membunuh",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "korosu"
+ },
+ {
+  "id": 1365,
+  "kata": "転がる",
+  "baca": "ころがる",
+  "arti": "menggelinding",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "korogaru"
+ },
+ {
+  "id": 1366,
+  "kata": "探る",
+  "baca": "さぐる",
+  "arti": "menyelidiki; meraba-raba",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "saguru"
+ },
+ {
+  "id": 1367,
+  "kata": "仕上げる",
+  "baca": "しあげる",
+  "arti": "merampungkan",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "shiageru"
+ },
+ {
+  "id": 1368,
+  "kata": "親しむ",
+  "baca": "したしむ",
+  "arti": "akrab dengan",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "shitashimu"
+ },
+ {
+  "id": 1369,
+  "kata": "しまう",
+  "baca": "しまう",
+  "arti": "menyimpan; membereskan",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "shimau"
+ },
+ {
+  "id": 1370,
+  "kata": "生じる",
+  "baca": "しょうじる",
+  "arti": "timbul; terjadi",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "shoujiru"
+ },
+ {
+  "id": 1371,
+  "kata": "責める",
+  "baca": "せめる",
+  "arti": "menyalahkan",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "semeru"
+ },
+ {
+  "id": 1372,
+  "kata": "備える",
+  "baca": "そなえる",
+  "arti": "mempersiapkan; melengkapi",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "sonaeru"
+ },
+ {
+  "id": 1373,
+  "kata": "対する",
+  "baca": "たいする",
+  "arti": "terhadap",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "taisuru"
+ },
+ {
+  "id": 1374,
+  "kata": "高める",
+  "baca": "たかめる",
+  "arti": "meningkatkan",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "takameru"
+ },
+ {
+  "id": 1375,
+  "kata": "助け合う",
+  "baca": "たすけあう",
+  "arti": "saling menolong",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "tasukeau"
+ },
+ {
+  "id": 1376,
+  "kata": "例える",
+  "baca": "たとえる",
+  "arti": "mengumpamakan",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "tatoeru"
+ },
+ {
+  "id": 1377,
+  "kata": "頼る",
+  "baca": "たよる",
+  "arti": "mengandalkan",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "tayoru"
+ },
+ {
+  "id": 1378,
+  "kata": "縮む",
+  "baca": "ちぢむ",
+  "arti": "menyusut",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "chijimu"
+ },
+ {
+  "id": 1379,
+  "kata": "努める",
+  "baca": "つとめる",
+  "arti": "berupaya",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "tsutomeru"
+ },
+ {
+  "id": 1380,
+  "kata": "出迎える",
+  "baca": "でむかえる",
+  "arti": "menjemput kedatangan",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "demukaeru"
+ },
+ {
+  "id": 1381,
+  "kata": "問い合わせる",
+  "baca": "といあわせる",
+  "arti": "menanyakan (resmi)",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "toiawaseru"
+ },
+ {
+  "id": 1382,
+  "kata": "通す",
+  "baca": "とおす",
+  "arti": "meloloskan; melewatkan",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "toosu"
+ },
+ {
+  "id": 1383,
+  "kata": "通り過ぎる",
+  "baca": "とおりすぎる",
+  "arti": "melewati",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "toorisugiru"
+ },
+ {
+  "id": 1384,
+  "kata": "飛び出す",
+  "baca": "とびだす",
+  "arti": "melompat keluar",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "tobidasu"
+ },
+ {
+  "id": 1385,
+  "kata": "止む",
+  "baca": "やむ",
+  "arti": "berhenti (hujan)",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "yamu"
+ },
+ {
+  "id": 1386,
+  "kata": "取り上げる",
+  "baca": "とりあげる",
+  "arti": "mengangkat (topik); menyita",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "toriageru"
+ },
+ {
+  "id": 1387,
+  "kata": "長引く",
+  "baca": "ながびく",
+  "arti": "berlarut-larut",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "nagabiku"
+ },
+ {
+  "id": 1388,
+  "kata": "慰める",
+  "baca": "なぐさめる",
+  "arti": "menghibur",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "nagusameru"
+ },
+ {
+  "id": 1389,
+  "kata": "煮える",
+  "baca": "にえる",
+  "arti": "matang (direbus)",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "nieru"
+ },
+ {
+  "id": 1390,
+  "kata": "逃がす",
+  "baca": "にがす",
+  "arti": "melepaskan; membiarkan lolos",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "nigasu"
+ },
+ {
+  "id": 1391,
+  "kata": "望む",
+  "baca": "のぞむ",
+  "arti": "mengharapkan",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "nozomu"
+ },
+ {
+  "id": 1392,
+  "kata": "生える",
+  "baca": "はえる",
+  "arti": "tumbuh (rambut, gigi, rumput)",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "haeru"
+ },
+ {
+  "id": 1393,
+  "kata": "働きかける",
+  "baca": "はたらきかける",
+  "arti": "mendorong; mengajak",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "hatarakikakeru"
+ },
+ {
+  "id": 1394,
+  "kata": "張る",
+  "baca": "はる",
+  "arti": "menempel; memasang",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "haru"
+ },
+ {
+  "id": 1395,
+  "kata": "引き受ける",
+  "baca": "ひきうける",
+  "arti": "menyanggupi",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "hikiukeru"
+ },
+ {
+  "id": 1396,
+  "kata": "引き出す",
+  "baca": "ひきだす",
+  "arti": "menarik (uang); mengeluarkan",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "hikidasu"
+ },
+ {
+  "id": 1397,
+  "kata": "引っ張る",
+  "baca": "ひっぱる",
+  "arti": "menarik",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "hipparu"
+ },
+ {
+  "id": 1398,
+  "kata": "更ける",
+  "baca": "ふける",
+  "arti": "larut (malam)",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "fukeru"
+ },
+ {
+  "id": 1399,
+  "kata": "ぶつかる",
+  "baca": "ぶつかる",
+  "arti": "menabrak; berbenturan",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "butsukaru"
+ },
+ {
+  "id": 1400,
+  "kata": "ぶつける",
+  "baca": "ぶつける",
+  "arti": "membenturkan",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "butsukeru"
+ },
+ {
+  "id": 1401,
+  "kata": "参加する",
+  "baca": "さんかする",
+  "arti": "berpartisipasi",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "sankasuru"
+ },
+ {
+  "id": 1402,
+  "kata": "巻く",
+  "baca": "まく",
+  "arti": "menggulung; melilit",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "maku"
+ },
+ {
+  "id": 1403,
+  "kata": "増す",
+  "baca": "ます",
+  "arti": "bertambah",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "masu"
+ },
+ {
+  "id": 1404,
+  "kata": "間違う",
+  "baca": "まちがう",
+  "arti": "salah; keliru",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "machigau"
+ },
+ {
+  "id": 1405,
+  "kata": "まとめる",
+  "baca": "まとめる",
+  "arti": "merangkum; menyatukan",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "matomeru"
+ },
+ {
+  "id": 1406,
+  "kata": "まとまる",
+  "baca": "まとまる",
+  "arti": "terkumpul; tercapai (kesepakatan)",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "matomaru"
+ },
+ {
+  "id": 1407,
+  "kata": "招く",
+  "baca": "まねく",
+  "arti": "mengundang; menimbulkan",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "maneku"
+ },
+ {
+  "id": 1408,
+  "kata": "迷う",
+  "baca": "まよう",
+  "arti": "bimbang; tersesat",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "mayou"
+ },
+ {
+  "id": 1409,
+  "kata": "回す",
+  "baca": "まわす",
+  "arti": "memutar",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "mawasu"
+ },
+ {
+  "id": 1410,
+  "kata": "見上げる",
+  "baca": "みあげる",
+  "arti": "mendongak",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "miageru"
+ },
+ {
+  "id": 1411,
+  "kata": "見直す",
+  "baca": "みなおす",
+  "arti": "meninjau ulang",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "minaosu"
+ },
+ {
+  "id": 1412,
+  "kata": "見舞う",
+  "baca": "みまう",
+  "arti": "menjenguk",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "mimau"
+ },
+ {
+  "id": 1413,
+  "kata": "迎え入れる",
+  "baca": "むかえいれる",
+  "arti": "menyambut masuk",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "mukaeireru"
+ },
+ {
+  "id": 1414,
+  "kata": "目立つ",
+  "baca": "めだつ",
+  "arti": "mencolok",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "medatsu"
+ },
+ {
+  "id": 1415,
+  "kata": "申し込む",
+  "baca": "もうしこむ",
+  "arti": "mendaftar; melamar",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "moushikomu"
+ },
+ {
+  "id": 1416,
+  "kata": "申し上げる",
+  "baca": "もうしあげる",
+  "arti": "menyampaikan (merendah)",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "moushiageru"
+ },
+ {
+  "id": 1417,
+  "kata": "持ち上げる",
+  "baca": "もちあげる",
+  "arti": "mengangkat",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "mochiageru"
+ },
+ {
+  "id": 1418,
+  "kata": "用いる",
+  "baca": "もちいる",
+  "arti": "menggunakan",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "mochiiru"
+ },
+ {
+  "id": 1419,
+  "kata": "役立てる",
+  "baca": "やくだてる",
+  "arti": "memanfaatkan",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "yakudateru"
+ },
+ {
+  "id": 1420,
+  "kata": "雇う",
+  "baca": "やとう",
+  "arti": "mempekerjakan",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "yatou"
+ },
+ {
+  "id": 1421,
+  "kata": "呼びかける",
+  "baca": "よびかける",
+  "arti": "menyerukan; menyapa",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "yobikakeru"
+ },
+ {
+  "id": 1422,
+  "kata": "読み取る",
+  "baca": "よみとる",
+  "arti": "membaca memahami",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "yomitoru"
+ },
+ {
+  "id": 1423,
+  "kata": "笑わせる",
+  "baca": "わらわせる",
+  "arti": "membuat tertawa",
+  "tema": "kata kerja",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "warawaseru"
+ },
+ {
+  "id": 1424,
+  "kata": "明らか",
+  "baca": "あきらか",
+  "arti": "jelas; terang",
+  "tema": "kata sifat",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "akiraka"
+ },
+ {
+  "id": 1425,
+  "kata": "厚かましい",
+  "baca": "あつかましい",
+  "arti": "tidak tahu malu",
+  "tema": "kata sifat",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "atsukamashii"
+ },
+ {
+  "id": 1426,
+  "kata": "新た",
+  "baca": "あらた",
+  "arti": "baru (formal)",
+  "tema": "kata sifat",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "arata"
+ },
+ {
+  "id": 1427,
+  "kata": "ありがたい",
+  "baca": "ありがたい",
+  "arti": "patut disyukuri",
+  "tema": "kata sifat",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "arigatai"
+ },
+ {
+  "id": 1428,
+  "kata": "安易",
+  "baca": "あんい",
+  "arti": "gampangan",
+  "tema": "kata sifat",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "an-i"
+ },
+ {
+  "id": 1429,
+  "kata": "意外",
+  "baca": "いがい",
+  "arti": "di luar dugaan",
+  "tema": "kata sifat",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "igai"
+ },
+ {
+  "id": 1430,
+  "kata": "偉い",
+  "baca": "えらい",
+  "arti": "hebat; terpandang",
+  "tema": "kata sifat",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "erai"
+ },
+ {
+  "id": 1431,
+  "kata": "おかしな",
+  "baca": "おかしな",
+  "arti": "aneh; lucu",
+  "tema": "kata sifat",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "okashina"
+ },
+ {
+  "id": 1432,
+  "kata": "主な",
+  "baca": "おもな",
+  "arti": "utama",
+  "tema": "kata sifat",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "omona"
+ },
+ {
+  "id": 1433,
+  "kata": "温暖",
+  "baca": "おんだん",
+  "arti": "hangat (iklim)",
+  "tema": "kata sifat",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "ondan"
+ },
+ {
+  "id": 1434,
+  "kata": "快適",
+  "baca": "かいてき",
+  "arti": "nyaman",
+  "tema": "kata sifat",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kaiteki"
+ },
+ {
+  "id": 1435,
+  "kata": "賢い",
+  "baca": "かしこい",
+  "arti": "pintar; cerdik",
+  "tema": "kata sifat",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kashikoi"
+ },
+ {
+  "id": 1436,
+  "kata": "可哀想",
+  "baca": "かわいそう",
+  "arti": "kasihan",
+  "tema": "kata sifat",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kawaisou"
+ },
+ {
+  "id": 1437,
+  "kata": "急",
+  "baca": "きゅう",
+  "arti": "mendadak; curam",
+  "tema": "kata sifat",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kyuu"
+ },
+ {
+  "id": 1438,
+  "kata": "器用",
+  "baca": "きよう",
+  "arti": "terampil; cekatan",
+  "tema": "kata sifat",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kiyou"
+ },
+ {
+  "id": 1439,
+  "kata": "清い",
+  "baca": "きよい",
+  "arti": "bersih; suci",
+  "tema": "kata sifat",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kiyoi"
+ },
+ {
+  "id": 1440,
+  "kata": "悔しい",
+  "baca": "くやしい",
+  "arti": "kesal; penasaran",
+  "tema": "kata sifat",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kuyashii"
+ },
+ {
+  "id": 1441,
+  "kata": "詳しい",
+  "baca": "くわしい",
+  "arti": "rinci; paham betul",
+  "tema": "kata sifat",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kuwashii"
+ },
+ {
+  "id": 1442,
+  "kata": "激しい",
+  "baca": "はげしい",
+  "arti": "hebat; dahsyat",
+  "tema": "kata sifat",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "hageshii"
+ },
+ {
+  "id": 1443,
+  "kata": "高価",
+  "baca": "こうか",
+  "arti": "mahal; bernilai tinggi",
+  "tema": "kata sifat",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kouka"
+ },
+ {
+  "id": 1444,
+  "kata": "幸福",
+  "baca": "こうふく",
+  "arti": "bahagia",
+  "tema": "kata sifat",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "koufuku"
+ },
+ {
+  "id": 1445,
+  "kata": "公平",
+  "baca": "こうへい",
+  "arti": "adil",
+  "tema": "kata sifat",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kouhei"
+ },
+ {
+  "id": 1446,
+  "kata": "細かい",
+  "baca": "こまかい",
+  "arti": "halus; rinci",
+  "tema": "kata sifat",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "komakai"
+ },
+ {
+  "id": 1447,
+  "kata": "爽やか",
+  "baca": "さわやか",
+  "arti": "segar; sejuk",
+  "tema": "kata sifat",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "sawayaka"
+ },
+ {
+  "id": 1448,
+  "kata": "残酷",
+  "baca": "ざんこく",
+  "arti": "kejam",
+  "tema": "kata sifat",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "zankoku"
+ },
+ {
+  "id": 1449,
+  "kata": "真剣",
+  "baca": "しんけん",
+  "arti": "sungguh-sungguh",
+  "tema": "kata sifat",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "shinken"
+ },
+ {
+  "id": 1450,
+  "kata": "新鮮",
+  "baca": "しんせん",
+  "arti": "segar",
+  "tema": "kata sifat",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "shinsen"
+ },
+ {
+  "id": 1451,
+  "kata": "慎重",
+  "baca": "しんちょう",
+  "arti": "hati-hati; cermat",
+  "tema": "kata sifat",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "shinchou"
+ },
+ {
+  "id": 1452,
+  "kata": "確か",
+  "baca": "たしか",
+  "arti": "pasti; kalau tidak salah",
+  "tema": "kata sifat",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "tashika"
+ },
+ {
+  "id": 1453,
+  "kata": "騒がしい",
+  "baca": "さわがしい",
+  "arti": "berisik",
+  "tema": "kata sifat",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "sawagashii"
+ },
+ {
+  "id": 1454,
+  "kata": "素直",
+  "baca": "すなお",
+  "arti": "penurut; jujur",
+  "tema": "kata sifat",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "sunao"
+ },
+ {
+  "id": 1455,
+  "kata": "鋭い",
+  "baca": "するどい",
+  "arti": "tajam",
+  "tema": "kata sifat",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "surudoi"
+ },
+ {
+  "id": 1456,
+  "kata": "正常",
+  "baca": "せいじょう",
+  "arti": "normal",
+  "tema": "kata sifat",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "seijou"
+ },
+ {
+  "id": 1457,
+  "kata": "贅沢",
+  "baca": "ぜいたく",
+  "arti": "mewah; boros",
+  "tema": "kata sifat",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "zeitaku"
+ },
+ {
+  "id": 1458,
+  "kata": "そっくり",
+  "baca": "そっくり",
+  "arti": "mirip sekali",
+  "tema": "kata sifat",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "sokkuri"
+ },
+ {
+  "id": 1459,
+  "kata": "退屈",
+  "baca": "たいくつ",
+  "arti": "membosankan",
+  "tema": "kata sifat",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "taikutsu"
+ },
+ {
+  "id": 1460,
+  "kata": "平ら",
+  "baca": "たいら",
+  "arti": "datar",
+  "tema": "kata sifat",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "taira"
+ },
+ {
+  "id": 1461,
+  "kata": "単純",
+  "baca": "たんじゅん",
+  "arti": "sederhana; simpel",
+  "tema": "kata sifat",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "tanjun"
+ },
+ {
+  "id": 1462,
+  "kata": "茶色い",
+  "baca": "ちゃいろい",
+  "arti": "cokelat",
+  "tema": "kata sifat",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "chairoi"
+ },
+ {
+  "id": 1463,
+  "kata": "適切",
+  "baca": "てきせつ",
+  "arti": "tepat; layak",
+  "tema": "kata sifat",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "tekisetsu"
+ },
+ {
+  "id": 1464,
+  "kata": "得意",
+  "baca": "とくい",
+  "arti": "mahir; bangga",
+  "tema": "kata sifat",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "tokui"
+ },
+ {
+  "id": 1465,
+  "kata": "中古",
+  "baca": "ちゅうこ",
+  "arti": "bekas",
+  "tema": "kata sifat",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "chuuko"
+ },
+ {
+  "id": 1466,
+  "kata": "眠たい",
+  "baca": "ねむたい",
+  "arti": "mengantuk",
+  "tema": "kata sifat",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "nemutai"
+ },
+ {
+  "id": 1467,
+  "kata": "派手",
+  "baca": "はで",
+  "arti": "mencolok; norak",
+  "tema": "kata sifat",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "hade"
+ },
+ {
+  "id": 1468,
+  "kata": "地味",
+  "baca": "じみ",
+  "arti": "sederhana; kalem",
+  "tema": "kata sifat",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "jimi"
+ },
+ {
+  "id": 1469,
+  "kata": "卑怯",
+  "baca": "ひきょう",
+  "arti": "curang; pengecut",
+  "tema": "kata sifat",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "hikyou"
+ },
+ {
+  "id": 1470,
+  "kata": "等しい",
+  "baca": "ひとしい",
+  "arti": "sama; setara",
+  "tema": "kata sifat",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "hitoshii"
+ },
+ {
+  "id": 1471,
+  "kata": "貧しい",
+  "baca": "まずしい",
+  "arti": "miskin",
+  "tema": "kata sifat",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "mazushii"
+ },
+ {
+  "id": 1472,
+  "kata": "豊か",
+  "baca": "ゆたか",
+  "arti": "makmur; kaya",
+  "tema": "kata sifat",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "yutaka"
+ },
+ {
+  "id": 1473,
+  "kata": "不安",
+  "baca": "ふあん",
+  "arti": "cemas",
+  "tema": "kata sifat",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "fuan"
+ },
+ {
+  "id": 1474,
+  "kata": "不思議",
+  "baca": "ふしぎ",
+  "arti": "aneh; ajaib",
+  "tema": "kata sifat",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "fushigi"
+ },
+ {
+  "id": 1475,
+  "kata": "物凄い",
+  "baca": "ものすごい",
+  "arti": "luar biasa; dahsyat",
+  "tema": "kata sifat",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "monosugoi"
+ },
+ {
+  "id": 1476,
+  "kata": "平気",
+  "baca": "へいき",
+  "arti": "tidak apa-apa; cuek",
+  "tema": "kata sifat",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "heiki"
+ },
+ {
+  "id": 1477,
+  "kata": "別々",
+  "baca": "べつべつ",
+  "arti": "terpisah-pisah",
+  "tema": "kata sifat",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "betsubetsu"
+ },
+ {
+  "id": 1478,
+  "kata": "真っ赤",
+  "baca": "まっか",
+  "arti": "merah menyala",
+  "tema": "kata sifat",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "makka"
+ },
+ {
+  "id": 1479,
+  "kata": "真っ白",
+  "baca": "まっしろ",
+  "arti": "putih bersih",
+  "tema": "kata sifat",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "masshiro"
+ },
+ {
+  "id": 1480,
+  "kata": "真っ黒",
+  "baca": "まっくろ",
+  "arti": "hitam legam",
+  "tema": "kata sifat",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "makkuro"
+ },
+ {
+  "id": 1481,
+  "kata": "真っ暗",
+  "baca": "まっくら",
+  "arti": "gelap gulita",
+  "tema": "kata sifat",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "makkura"
+ },
+ {
+  "id": 1482,
+  "kata": "真っ直ぐ",
+  "baca": "まっすぐ",
+  "arti": "lurus",
+  "tema": "kata sifat",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "massugu"
+ },
+ {
+  "id": 1483,
+  "kata": "身近",
+  "baca": "みぢか",
+  "arti": "dekat (dengan diri)",
+  "tema": "kata sifat",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "mijika"
+ },
+ {
+  "id": 1484,
+  "kata": "蒸し暑い",
+  "baca": "むしあつい",
+  "arti": "gerah",
+  "tema": "kata sifat",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "mushiatsui"
+ },
+ {
+  "id": 1485,
+  "kata": "無事",
+  "baca": "ぶじ",
+  "arti": "selamat; aman",
+  "tema": "kata sifat",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "buji"
+ },
+ {
+  "id": 1486,
+  "kata": "面倒",
+  "baca": "めんどう",
+  "arti": "merepotkan",
+  "tema": "kata sifat",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "mendou"
+ },
+ {
+  "id": 1487,
+  "kata": "面倒くさい",
+  "baca": "めんどうくさい",
+  "arti": "malas (repot)",
+  "tema": "kata sifat",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "mendoukusai"
+ },
+ {
+  "id": 1488,
+  "kata": "申し訳ない",
+  "baca": "もうしわけない",
+  "arti": "sangat menyesal",
+  "tema": "kata sifat",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "moushiwakenai"
+ },
+ {
+  "id": 1489,
+  "kata": "勿体ない",
+  "baca": "もったいない",
+  "arti": "sayang (mubazir)",
+  "tema": "kata sifat",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "mottainai"
+ },
+ {
+  "id": 1490,
+  "kata": "豊富",
+  "baca": "ほうふ",
+  "arti": "melimpah",
+  "tema": "kata sifat",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "houfu"
+ },
+ {
+  "id": 1491,
+  "kata": "柔らか",
+  "baca": "やわらか",
+  "arti": "lembut; empuk",
+  "tema": "kata sifat",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "yawaraka"
+ },
+ {
+  "id": 1492,
+  "kata": "愉快",
+  "baca": "ゆかい",
+  "arti": "menyenangkan; jenaka",
+  "tema": "kata sifat",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "yukai"
+ },
+ {
+  "id": 1493,
+  "kata": "幼い",
+  "baca": "おさない",
+  "arti": "belia; kekanakan",
+  "tema": "kata sifat",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "osanai"
+ },
+ {
+  "id": 1494,
+  "kata": "利口",
+  "baca": "りこう",
+  "arti": "cerdas",
+  "tema": "kata sifat",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "rikou"
+ },
+ {
+  "id": 1495,
+  "kata": "立派",
+  "baca": "りっぱ",
+  "arti": "hebat; megah",
+  "tema": "kata sifat",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "rippa"
+ },
+ {
+  "id": 1496,
+  "kata": "冷静",
+  "baca": "れいせい",
+  "arti": "tenang; kepala dingin",
+  "tema": "kata sifat",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "reisei"
+ },
+ {
+  "id": 1497,
+  "kata": "わがまま",
+  "baca": "わがまま",
+  "arti": "egois; manja",
+  "tema": "kata sifat",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "wagamama"
+ },
+ {
+  "id": 1498,
+  "kata": "可能",
+  "baca": "かのう",
+  "arti": "mungkin; bisa",
+  "tema": "kata sifat",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kanou"
+ },
+ {
+  "id": 1499,
+  "kata": "不可能",
+  "baca": "ふかのう",
+  "arti": "mustahil",
+  "tema": "kata sifat",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "fukanou"
+ },
+ {
+  "id": 1500,
+  "kata": "主要",
+  "baca": "しゅよう",
+  "arti": "utama; pokok",
+  "tema": "kata sifat",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "shuyou"
+ },
+ {
+  "id": 1501,
+  "kata": "重大",
+  "baca": "じゅうだい",
+  "arti": "serius; besar (masalah)",
+  "tema": "kata sifat",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "juudai"
+ },
+ {
+  "id": 1502,
+  "kata": "重要",
+  "baca": "じゅうよう",
+  "arti": "penting",
+  "tema": "kata sifat",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "juuyou"
+ },
+ {
+  "id": 1503,
+  "kata": "正式",
+  "baca": "せいしき",
+  "arti": "resmi",
+  "tema": "kata sifat",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "seishiki"
+ },
+ {
+  "id": 1504,
+  "kata": "純粋",
+  "baca": "じゅんすい",
+  "arti": "murni",
+  "tema": "kata sifat",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "junsui"
+ },
+ {
+  "id": 1505,
+  "kata": "奇妙",
+  "baca": "きみょう",
+  "arti": "ganjil",
+  "tema": "kata sifat",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kimyou"
+ },
+ {
+  "id": 1506,
+  "kata": "巨大",
+  "baca": "きょだい",
+  "arti": "raksasa",
+  "tema": "kata sifat",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kyodai"
+ },
+ {
+  "id": 1507,
+  "kata": "急速",
+  "baca": "きゅうそく",
+  "arti": "pesat",
+  "tema": "kata sifat",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kyuusoku"
+ },
+ {
+  "id": 1508,
+  "kata": "順調",
+  "baca": "じゅんちょう",
+  "arti": "lancar",
+  "tema": "kata sifat",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "junchou"
+ },
+ {
+  "id": 1509,
+  "kata": "深刻",
+  "baca": "しんこく",
+  "arti": "serius; parah",
+  "tema": "kata sifat",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "shinkoku"
+ },
+ {
+  "id": 1510,
+  "kata": "抽象的",
+  "baca": "ちゅうしょうてき",
+  "arti": "abstrak",
+  "tema": "kata sifat",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "chuushouteki"
+ },
+ {
+  "id": 1511,
+  "kata": "具体的",
+  "baca": "ぐたいてき",
+  "arti": "konkret",
+  "tema": "kata sifat",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "gutaiteki"
+ },
+ {
+  "id": 1512,
+  "kata": "積極的",
+  "baca": "せっきょくてき",
+  "arti": "aktif; proaktif",
+  "tema": "kata sifat",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "sekkyokuteki"
+ },
+ {
+  "id": 1513,
+  "kata": "消極的",
+  "baca": "しょうきょくてき",
+  "arti": "pasif",
+  "tema": "kata sifat",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "shoukyokuteki"
+ },
+ {
+  "id": 1514,
+  "kata": "国際的",
+  "baca": "こくさいてき",
+  "arti": "internasional",
+  "tema": "kata sifat",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kokusaiteki"
+ },
+ {
+  "id": 1515,
+  "kata": "基本的",
+  "baca": "きほんてき",
+  "arti": "mendasar",
+  "tema": "kata sifat",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kihonteki"
+ },
+ {
+  "id": 1516,
+  "kata": "経済的",
+  "baca": "けいざいてき",
+  "arti": "ekonomis",
+  "tema": "kata sifat",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "keizaiteki"
+ },
+ {
+  "id": 1517,
+  "kata": "一般的",
+  "baca": "いっぱんてき",
+  "arti": "umum",
+  "tema": "kata sifat",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "ippanteki"
+ },
+ {
+  "id": 1518,
+  "kata": "個人的",
+  "baca": "こじんてき",
+  "arti": "pribadi",
+  "tema": "kata sifat",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kojinteki"
+ },
+ {
+  "id": 1519,
+  "kata": "自動的",
+  "baca": "じどうてき",
+  "arti": "otomatis",
+  "tema": "kata sifat",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "jidouteki"
+ },
+ {
+  "id": 1520,
+  "kata": "効果的",
+  "baca": "こうかてき",
+  "arti": "efektif",
+  "tema": "kata sifat",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "koukateki"
+ },
+ {
+  "id": 1521,
+  "kata": "最終的",
+  "baca": "さいしゅうてき",
+  "arti": "akhirnya; final",
+  "tema": "kata sifat",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "saishuuteki"
+ },
+ {
+  "id": 1522,
+  "kata": "相変わらず",
+  "baca": "あいかわらず",
+  "arti": "seperti biasa; tetap saja",
+  "tema": "adverbia & penghubung",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "aikawarazu"
+ },
+ {
+  "id": 1523,
+  "kata": "あっという間に",
+  "baca": "あっというまに",
+  "arti": "dalam sekejap",
+  "tema": "adverbia & penghubung",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "attoiumani"
+ },
+ {
+  "id": 1524,
+  "kata": "案外",
+  "baca": "あんがい",
+  "arti": "di luar dugaan",
+  "tema": "adverbia & penghubung",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "angai"
+ },
+ {
+  "id": 1525,
+  "kata": "いきなり",
+  "baca": "いきなり",
+  "arti": "tiba-tiba",
+  "tema": "adverbia & penghubung",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "ikinari"
+ },
+ {
+  "id": 1526,
+  "kata": "一応",
+  "baca": "いちおう",
+  "arti": "untuk sementara; setidaknya",
+  "tema": "adverbia & penghubung",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "ichiou"
+ },
+ {
+  "id": 1527,
+  "kata": "一度に",
+  "baca": "いちどに",
+  "arti": "sekaligus",
+  "tema": "adverbia & penghubung",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "ichidoni"
+ },
+ {
+  "id": 1528,
+  "kata": "一気に",
+  "baca": "いっきに",
+  "arti": "sekali jalan; langsung",
+  "tema": "adverbia & penghubung",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "ikkini"
+ },
+ {
+  "id": 1529,
+  "kata": "一斉に",
+  "baca": "いっせいに",
+  "arti": "serentak",
+  "tema": "adverbia & penghubung",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "isseini"
+ },
+ {
+  "id": 1530,
+  "kata": "一体",
+  "baca": "いったい",
+  "arti": "sebenarnya (heran)",
+  "tema": "adverbia & penghubung",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "ittai"
+ },
+ {
+  "id": 1531,
+  "kata": "いつの間にか",
+  "baca": "いつのまにか",
+  "arti": "tanpa terasa",
+  "tema": "adverbia & penghubung",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "itsunomanika"
+ },
+ {
+  "id": 1532,
+  "kata": "今にも",
+  "baca": "いまにも",
+  "arti": "sebentar lagi (hampir)",
+  "tema": "adverbia & penghubung",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "imanimo"
+ },
+ {
+  "id": 1533,
+  "kata": "いよいよ",
+  "baca": "いよいよ",
+  "arti": "akhirnya; semakin",
+  "tema": "adverbia & penghubung",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "iyoiyo"
+ },
+ {
+  "id": 1534,
+  "kata": "うっかり",
+  "baca": "うっかり",
+  "arti": "tidak sengaja; lalai",
+  "tema": "adverbia & penghubung",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "ukkari"
+ },
+ {
+  "id": 1535,
+  "kata": "思い切り",
+  "baca": "おもいきり",
+  "arti": "sepuasnya; dengan tekad",
+  "tema": "adverbia & penghubung",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "omoikiri"
+ },
+ {
+  "id": 1536,
+  "kata": "思わず",
+  "baca": "おもわず",
+  "arti": "tanpa sadar; refleks",
+  "tema": "adverbia & penghubung",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "omowazu"
+ },
+ {
+  "id": 1537,
+  "kata": "却って",
+  "baca": "かえって",
+  "arti": "malah sebaliknya",
+  "tema": "adverbia & penghubung",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kaette"
+ },
+ {
+  "id": 1538,
+  "kata": "必ずしも",
+  "baca": "かならずしも",
+  "arti": "tidak selalu",
+  "tema": "adverbia & penghubung",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kanarazushimo"
+ },
+ {
+  "id": 1539,
+  "kata": "きちんと",
+  "baca": "きちんと",
+  "arti": "dengan rapi; semestinya",
+  "tema": "adverbia & penghubung",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kichinto"
+ },
+ {
+  "id": 1540,
+  "kata": "ぎりぎり",
+  "baca": "ぎりぎり",
+  "arti": "mepet",
+  "tema": "adverbia & penghubung",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "girigiri"
+ },
+ {
+  "id": 1541,
+  "kata": "偶然",
+  "baca": "ぐうぜん",
+  "arti": "kebetulan",
+  "tema": "adverbia & penghubung",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "guuzen"
+ },
+ {
+  "id": 1542,
+  "kata": "ぐっすり",
+  "baca": "ぐっすり",
+  "arti": "(tidur) nyenyak",
+  "tema": "adverbia & penghubung",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "gussuri"
+ },
+ {
+  "id": 1543,
+  "kata": "決して",
+  "baca": "けっして",
+  "arti": "sama sekali tidak",
+  "tema": "adverbia & penghubung",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kesshite"
+ },
+ {
+  "id": 1544,
+  "kata": "現在",
+  "baca": "げんざい",
+  "arti": "saat ini",
+  "tema": "adverbia & penghubung",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "genzai"
+ },
+ {
+  "id": 1545,
+  "kata": "更に",
+  "baca": "さらに",
+  "arti": "lebih lanjut; apalagi",
+  "tema": "adverbia & penghubung",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "sarani"
+ },
+ {
+  "id": 1546,
+  "kata": "残念ながら",
+  "baca": "ざんねんながら",
+  "arti": "sayangnya",
+  "tema": "adverbia & penghubung",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "zannennagara"
+ },
+ {
+  "id": 1547,
+  "kata": "直ちに",
+  "baca": "ただちに",
+  "arti": "segera",
+  "tema": "adverbia & penghubung",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "tadachini"
+ },
+ {
+  "id": 1548,
+  "kata": "至急",
+  "baca": "しきゅう",
+  "arti": "segera; mendesak",
+  "tema": "adverbia & penghubung",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "shikyuu"
+ },
+ {
+  "id": 1549,
+  "kata": "しばらく",
+  "baca": "しばらく",
+  "arti": "sejenak; beberapa waktu",
+  "tema": "adverbia & penghubung",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "shibaraku"
+ },
+ {
+  "id": 1550,
+  "kata": "徐々に",
+  "baca": "じょじょに",
+  "arti": "perlahan-lahan",
+  "tema": "adverbia & penghubung",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "jojoni"
+ },
+ {
+  "id": 1551,
+  "kata": "少しも",
+  "baca": "すこしも",
+  "arti": "sedikit pun (tidak)",
+  "tema": "adverbia & penghubung",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "sukoshimo"
+ },
+ {
+  "id": 1552,
+  "kata": "既に",
+  "baca": "すでに",
+  "arti": "sudah (formal)",
+  "tema": "adverbia & penghubung",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "sudeni"
+ },
+ {
+  "id": 1553,
+  "kata": "せっかく",
+  "baca": "せっかく",
+  "arti": "susah payah; sayang kalau",
+  "tema": "adverbia & penghubung",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "sekkaku"
+ },
+ {
+  "id": 1554,
+  "kata": "せめて",
+  "baca": "せめて",
+  "arti": "setidaknya",
+  "tema": "adverbia & penghubung",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "semete"
+ },
+ {
+  "id": 1555,
+  "kata": "続々",
+  "baca": "ぞくぞく",
+  "arti": "berturut-turut",
+  "tema": "adverbia & penghubung",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "zokuzoku"
+ },
+ {
+  "id": 1556,
+  "kata": "そのうち",
+  "baca": "そのうち",
+  "arti": "nanti; tak lama lagi",
+  "tema": "adverbia & penghubung",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "sonouchi"
+ },
+ {
+  "id": 1557,
+  "kata": "それぞれ",
+  "baca": "それぞれ",
+  "arti": "masing-masing",
+  "tema": "adverbia & penghubung",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "sorezore"
+ },
+ {
+  "id": 1558,
+  "kata": "大分",
+  "baca": "だいぶ",
+  "arti": "cukup banyak; lumayan",
+  "tema": "adverbia & penghubung",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "daibu"
+ },
+ {
+  "id": 1559,
+  "kata": "絶えず",
+  "baca": "たえず",
+  "arti": "terus-menerus",
+  "tema": "adverbia & penghubung",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "taezu"
+ },
+ {
+  "id": 1560,
+  "kata": "互いに",
+  "baca": "たがいに",
+  "arti": "saling",
+  "tema": "adverbia & penghubung",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "tagaini"
+ },
+ {
+  "id": 1561,
+  "kata": "確かに",
+  "baca": "たしかに",
+  "arti": "memang benar",
+  "tema": "adverbia & penghubung",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "tashikani"
+ },
+ {
+  "id": 1562,
+  "kata": "多少",
+  "baca": "たしょう",
+  "arti": "sedikit banyak",
+  "tema": "adverbia & penghubung",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "tashou"
+ },
+ {
+  "id": 1563,
+  "kata": "たった",
+  "baca": "たった",
+  "arti": "hanya (sedikit)",
+  "tema": "adverbia & penghubung",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "tatta"
+ },
+ {
+  "id": 1564,
+  "kata": "単に",
+  "baca": "たんに",
+  "arti": "sekadar",
+  "tema": "adverbia & penghubung",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "tanni"
+ },
+ {
+  "id": 1565,
+  "kata": "ちっとも",
+  "baca": "ちっとも",
+  "arti": "sama sekali (tidak)",
+  "tema": "adverbia & penghubung",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "chittomo"
+ },
+ {
+  "id": 1566,
+  "kata": "着々",
+  "baca": "ちゃくちゃく",
+  "arti": "selangkah demi selangkah",
+  "tema": "adverbia & penghubung",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "chakuchaku"
+ },
+ {
+  "id": 1567,
+  "kata": "つい",
+  "baca": "つい",
+  "arti": "tanpa sengaja; baru saja",
+  "tema": "adverbia & penghubung",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "tsui"
+ },
+ {
+  "id": 1568,
+  "kata": "ついに",
+  "baca": "ついに",
+  "arti": "akhirnya",
+  "tema": "adverbia & penghubung",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "tsuini"
+ },
+ {
+  "id": 1569,
+  "kata": "常に",
+  "baca": "つねに",
+  "arti": "senantiasa",
+  "tema": "adverbia & penghubung",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "tsuneni"
+ },
+ {
+  "id": 1570,
+  "kata": "つまり",
+  "baca": "つまり",
+  "arti": "dengan kata lain",
+  "tema": "adverbia & penghubung",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "tsumari"
+ },
+ {
+  "id": 1571,
+  "kata": "どうしても",
+  "baca": "どうしても",
+  "arti": "bagaimanapun juga",
+  "tema": "adverbia & penghubung",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "doushitemo"
+ },
+ {
+  "id": 1572,
+  "kata": "どうせ",
+  "baca": "どうせ",
+  "arti": "toh; bagaimanapun",
+  "tema": "adverbia & penghubung",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "douse"
+ },
+ {
+  "id": 1573,
+  "kata": "当然",
+  "baca": "とうぜん",
+  "arti": "sudah sewajarnya",
+  "tema": "adverbia & penghubung",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "touzen"
+ },
+ {
+  "id": 1574,
+  "kata": "当時",
+  "baca": "とうじ",
+  "arti": "waktu itu",
+  "tema": "adverbia & penghubung",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "touji"
+ },
+ {
+  "id": 1575,
+  "kata": "とっくに",
+  "baca": "とっくに",
+  "arti": "sudah sejak lama",
+  "tema": "adverbia & penghubung",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "tokkuni"
+ },
+ {
+  "id": 1576,
+  "kata": "途中で",
+  "baca": "とちゅうで",
+  "arti": "di tengah jalan",
+  "tema": "adverbia & penghubung",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "tochuude"
+ },
+ {
+  "id": 1577,
+  "kata": "共に",
+  "baca": "ともに",
+  "arti": "bersama-sama",
+  "tema": "adverbia & penghubung",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "tomoni"
+ },
+ {
+  "id": 1578,
+  "kata": "なるべく",
+  "baca": "なるべく",
+  "arti": "sebisa mungkin",
+  "tema": "adverbia & penghubung",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "narubeku"
+ },
+ {
+  "id": 1579,
+  "kata": "なんとなく",
+  "baca": "なんとなく",
+  "arti": "entah kenapa",
+  "tema": "adverbia & penghubung",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "nantonaku"
+ },
+ {
+  "id": 1580,
+  "kata": "なんとか",
+  "baca": "なんとか",
+  "arti": "entah bagaimana; berhasil juga",
+  "tema": "adverbia & penghubung",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "nantoka"
+ },
+ {
+  "id": 1581,
+  "kata": "二度と",
+  "baca": "にどと",
+  "arti": "tidak akan ... lagi",
+  "tema": "adverbia & penghubung",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "nidoto"
+ },
+ {
+  "id": 1582,
+  "kata": "後ほど",
+  "baca": "のちほど",
+  "arti": "nanti (sopan)",
+  "tema": "adverbia & penghubung",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "nochihodo"
+ },
+ {
+  "id": 1583,
+  "kata": "のんびり",
+  "baca": "のんびり",
+  "arti": "santai",
+  "tema": "adverbia & penghubung",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "nonbiri"
+ },
+ {
+  "id": 1584,
+  "kata": "果たして",
+  "baca": "はたして",
+  "arti": "benarkah; sungguhkah",
+  "tema": "adverbia & penghubung",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "hatashite"
+ },
+ {
+  "id": 1585,
+  "kata": "早速",
+  "baca": "さっそく",
+  "arti": "segera; langsung",
+  "tema": "adverbia & penghubung",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "sassoku"
+ },
+ {
+  "id": 1586,
+  "kata": "非常に",
+  "baca": "ひじょうに",
+  "arti": "sangat",
+  "tema": "adverbia & penghubung",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "hijouni"
+ },
+ {
+  "id": 1587,
+  "kata": "別々に",
+  "baca": "べつべつに",
+  "arti": "secara terpisah",
+  "tema": "adverbia & penghubung",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "betsubetsuni"
+ },
+ {
+  "id": 1588,
+  "kata": "再び",
+  "baca": "ふたたび",
+  "arti": "sekali lagi; kembali",
+  "tema": "adverbia & penghubung",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "futatabi"
+ },
+ {
+  "id": 1589,
+  "kata": "普段",
+  "baca": "ふだん",
+  "arti": "biasanya; sehari-hari",
+  "tema": "adverbia & penghubung",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "fudan"
+ },
+ {
+  "id": 1590,
+  "kata": "ほぼ",
+  "baca": "ほぼ",
+  "arti": "hampir",
+  "tema": "adverbia & penghubung",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "hobo"
+ },
+ {
+  "id": 1591,
+  "kata": "間もなく",
+  "baca": "まもなく",
+  "arti": "sebentar lagi",
+  "tema": "adverbia & penghubung",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "mamonaku"
+ },
+ {
+  "id": 1592,
+  "kata": "万一",
+  "baca": "まんいち",
+  "arti": "seandainya (hal buruk)",
+  "tema": "adverbia & penghubung",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "man-ichi"
+ },
+ {
+  "id": 1593,
+  "kata": "自ら",
+  "baca": "みずから",
+  "arti": "sendiri; dengan sendirinya",
+  "tema": "adverbia & penghubung",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "mizukara"
+ },
+ {
+  "id": 1594,
+  "kata": "めったに",
+  "baca": "めったに",
+  "arti": "jarang sekali (+negatif)",
+  "tema": "adverbia & penghubung",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "mettani"
+ },
+ {
+  "id": 1595,
+  "kata": "もしかすると",
+  "baca": "もしかすると",
+  "arti": "jangan-jangan",
+  "tema": "adverbia & penghubung",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "moshikasuruto"
+ },
+ {
+  "id": 1596,
+  "kata": "もともと",
+  "baca": "もともと",
+  "arti": "sedari awal",
+  "tema": "adverbia & penghubung",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "motomoto"
+ },
+ {
+  "id": 1597,
+  "kata": "約",
+  "baca": "やく",
+  "arti": "kira-kira",
+  "tema": "adverbia & penghubung",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "yaku"
+ },
+ {
+  "id": 1598,
+  "kata": "割と",
+  "baca": "わりと",
+  "arti": "relatif; cukup",
+  "tema": "adverbia & penghubung",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "warito"
+ },
+ {
+  "id": 1599,
+  "kata": "割合に",
+  "baca": "わりあいに",
+  "arti": "tergolong",
+  "tema": "adverbia & penghubung",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "wariaini"
+ },
+ {
+  "id": 1600,
+  "kata": "わざと",
+  "baca": "わざと",
+  "arti": "dengan sengaja",
+  "tema": "adverbia & penghubung",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "wazato"
+ },
+ {
+  "id": 1601,
+  "kata": "わざわざ",
+  "baca": "わざわざ",
+  "arti": "bersusah payah (khusus)",
+  "tema": "adverbia & penghubung",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "wazawaza"
+ },
+ {
+  "id": 1602,
+  "kata": "一方",
+  "baca": "いっぽう",
+  "arti": "di sisi lain",
+  "tema": "adverbia & penghubung",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "ippou"
+ },
+ {
+  "id": 1603,
+  "kata": "及び",
+  "baca": "および",
+  "arti": "serta",
+  "tema": "adverbia & penghubung",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "oyobi"
+ },
+ {
+  "id": 1604,
+  "kata": "さて",
+  "baca": "さて",
+  "arti": "nah; baiklah",
+  "tema": "adverbia & penghubung",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "sate"
+ },
+ {
+  "id": 1605,
+  "kata": "したがって",
+  "baca": "したがって",
+  "arti": "oleh karena itu",
+  "tema": "adverbia & penghubung",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "shitagatte"
+ },
+ {
+  "id": 1606,
+  "kata": "すなわち",
+  "baca": "すなわち",
+  "arti": "yaitu",
+  "tema": "adverbia & penghubung",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "sunawachi"
+ },
+ {
+  "id": 1607,
+  "kata": "その上",
+  "baca": "そのうえ",
+  "arti": "terlebih lagi",
+  "tema": "adverbia & penghubung",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "sonoue"
+ },
+ {
+  "id": 1608,
+  "kata": "その代わり",
+  "baca": "そのかわり",
+  "arti": "sebagai gantinya",
+  "tema": "adverbia & penghubung",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "sonokawari"
+ },
+ {
+  "id": 1609,
+  "kata": "そのため",
+  "baca": "そのため",
+  "arti": "oleh sebab itu",
+  "tema": "adverbia & penghubung",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "sonotame"
+ },
+ {
+  "id": 1610,
+  "kata": "それなのに",
+  "baca": "それなのに",
+  "arti": "padahal begitu",
+  "tema": "adverbia & penghubung",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "sorenanoni"
+ },
+ {
+  "id": 1611,
+  "kata": "それとも",
+  "baca": "それとも",
+  "arti": "ataukah",
+  "tema": "adverbia & penghubung",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "soretomo"
+ },
+ {
+  "id": 1612,
+  "kata": "ただ",
+  "baca": "ただ",
+  "arti": "hanya saja",
+  "tema": "adverbia & penghubung",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "tada"
+ },
+ {
+  "id": 1613,
+  "kata": "ただし",
+  "baca": "ただし",
+  "arti": "namun; dengan catatan",
+  "tema": "adverbia & penghubung",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "tadashi"
+ },
+ {
+  "id": 1614,
+  "kata": "例え",
+  "baca": "たとえ",
+  "arti": "meskipun (seandainya)",
+  "tema": "adverbia & penghubung",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "tatoe"
+ },
+ {
+  "id": 1615,
+  "kata": "ところが",
+  "baca": "ところが",
+  "arti": "akan tetapi",
+  "tema": "adverbia & penghubung",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "tokoroga"
+ },
+ {
+  "id": 1616,
+  "kata": "とにかく",
+  "baca": "とにかく",
+  "arti": "pokoknya",
+  "tema": "adverbia & penghubung",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "tonikaku"
+ },
+ {
+  "id": 1617,
+  "kata": "ともかく",
+  "baca": "ともかく",
+  "arti": "bagaimanapun",
+  "tema": "adverbia & penghubung",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "tomokaku"
+ },
+ {
+  "id": 1618,
+  "kata": "なお",
+  "baca": "なお",
+  "arti": "adapun; masih",
+  "tema": "adverbia & penghubung",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "nao"
+ },
+ {
+  "id": 1619,
+  "kata": "なぜなら",
+  "baca": "なぜなら",
+  "arti": "sebab",
+  "tema": "adverbia & penghubung",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "nazenara"
+ },
+ {
+  "id": 1620,
+  "kata": "または",
+  "baca": "または",
+  "arti": "atau",
+  "tema": "adverbia & penghubung",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "matawa"
+ },
+ {
+  "id": 1621,
+  "kata": "むしろ",
+  "baca": "むしろ",
+  "arti": "justru; malah",
+  "tema": "adverbia & penghubung",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "mushiro"
+ },
+ {
+  "id": 1622,
+  "kata": "要するに",
+  "baca": "ようするに",
+  "arti": "singkatnya",
+  "tema": "adverbia & penghubung",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "yousuruni"
+ },
+ {
+  "id": 1623,
+  "kata": "結局",
+  "baca": "けっきょく",
+  "arti": "akhirnya; ujung-ujungnya",
+  "tema": "adverbia & penghubung",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kekkyoku"
+ },
+ {
+  "id": 1624,
+  "kata": "実は",
+  "baca": "じつは",
+  "arti": "sebenarnya",
+  "tema": "adverbia & penghubung",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "jitsuwa"
+ },
+ {
+  "id": 1625,
+  "kata": "実際に",
+  "baca": "じっさいに",
+  "arti": "secara nyata",
+  "tema": "adverbia & penghubung",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "jissaini"
+ },
+ {
+  "id": 1626,
+  "kata": "主に",
+  "baca": "おもに",
+  "arti": "terutama",
+  "tema": "adverbia & penghubung",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "omoni"
+ },
+ {
+  "id": 1627,
+  "kata": "意外に",
+  "baca": "いがいに",
+  "arti": "tak disangka",
+  "tema": "adverbia & penghubung",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "igaini"
+ },
+ {
+  "id": 1628,
+  "kata": "次第に",
+  "baca": "しだいに",
+  "arti": "berangsur-angsur",
+  "tema": "adverbia & penghubung",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "shidaini"
+ },
+ {
+  "id": 1629,
+  "kata": "同時に",
+  "baca": "どうじに",
+  "arti": "pada saat yang sama",
+  "tema": "adverbia & penghubung",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "doujini"
+ },
+ {
+  "id": 1630,
+  "kata": "暮らし",
+  "baca": "くらし",
+  "arti": "kehidupan; penghidupan",
+  "tema": "kehidupan sehari-hari",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kurashi"
+ },
+ {
+  "id": 1631,
+  "kata": "日常",
+  "baca": "にちじょう",
+  "arti": "sehari-hari",
+  "tema": "kehidupan sehari-hari",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "nichijou"
+ },
+ {
+  "id": 1632,
+  "kata": "日常生活",
+  "baca": "にちじょうせいかつ",
+  "arti": "kehidupan sehari-hari",
+  "tema": "kehidupan sehari-hari",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "nichijouseikatsu"
+ },
+ {
+  "id": 1633,
+  "kata": "行動",
+  "baca": "こうどう",
+  "arti": "tindakan",
+  "tema": "kehidupan sehari-hari",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "koudou"
+ },
+ {
+  "id": 1634,
+  "kata": "行為",
+  "baca": "こうい",
+  "arti": "perbuatan",
+  "tema": "kehidupan sehari-hari",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "koui"
+ },
+ {
+  "id": 1635,
+  "kata": "態度",
+  "baca": "たいど",
+  "arti": "sikap",
+  "tema": "kehidupan sehari-hari",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "taido"
+ },
+ {
+  "id": 1636,
+  "kata": "様子",
+  "baca": "ようす",
+  "arti": "keadaan; gelagat",
+  "tema": "kehidupan sehari-hari",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "yousu"
+ },
+ {
+  "id": 1637,
+  "kata": "状態",
+  "baca": "じょうたい",
+  "arti": "kondisi",
+  "tema": "kehidupan sehari-hari",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "joutai"
+ },
+ {
+  "id": 1638,
+  "kata": "状況",
+  "baca": "じょうきょう",
+  "arti": "situasi",
+  "tema": "kehidupan sehari-hari",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "joukyou"
+ },
+ {
+  "id": 1639,
+  "kata": "場合",
+  "baca": "ばあい",
+  "arti": "hal; situasi",
+  "tema": "kehidupan sehari-hari",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "baai"
+ },
+ {
+  "id": 1640,
+  "kata": "結果",
+  "baca": "けっか",
+  "arti": "hasil",
+  "tema": "kehidupan sehari-hari",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kekka"
+ },
+ {
+  "id": 1641,
+  "kata": "原因",
+  "baca": "げんいん",
+  "arti": "penyebab",
+  "tema": "kehidupan sehari-hari",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "genin"
+ },
+ {
+  "id": 1642,
+  "kata": "理由",
+  "baca": "りゆう",
+  "arti": "alasan",
+  "tema": "kehidupan sehari-hari",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "riyuu"
+ },
+ {
+  "id": 1643,
+  "kata": "目的",
+  "baca": "もくてき",
+  "arti": "tujuan",
+  "tema": "kehidupan sehari-hari",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "mokuteki"
+ },
+ {
+  "id": 1644,
+  "kata": "目標",
+  "baca": "もくひょう",
+  "arti": "target",
+  "tema": "kehidupan sehari-hari",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "mokuhyou"
+ },
+ {
+  "id": 1645,
+  "kata": "方法",
+  "baca": "ほうほう",
+  "arti": "cara; metode",
+  "tema": "kehidupan sehari-hari",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "houhou"
+ },
+ {
+  "id": 1646,
+  "kata": "手段",
+  "baca": "しゅだん",
+  "arti": "sarana; cara",
+  "tema": "kehidupan sehari-hari",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "shudan"
+ },
+ {
+  "id": 1647,
+  "kata": "内容",
+  "baca": "ないよう",
+  "arti": "isi; konten",
+  "tema": "kehidupan sehari-hari",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "naiyou"
+ },
+ {
+  "id": 1648,
+  "kata": "情報",
+  "baca": "じょうほう",
+  "arti": "informasi",
+  "tema": "kehidupan sehari-hari",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "jouhou"
+ },
+ {
+  "id": 1649,
+  "kata": "知識",
+  "baca": "ちしき",
+  "arti": "pengetahuan",
+  "tema": "kehidupan sehari-hari",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "chishiki"
+ },
+ {
+  "id": 1650,
+  "kata": "記憶",
+  "baca": "きおく",
+  "arti": "ingatan",
+  "tema": "kehidupan sehari-hari",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kioku"
+ },
+ {
+  "id": 1651,
+  "kata": "印象",
+  "baca": "いんしょう",
+  "arti": "kesan",
+  "tema": "kehidupan sehari-hari",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "inshou"
+ },
+ {
+  "id": 1652,
+  "kata": "意見",
+  "baca": "いけん",
+  "arti": "pendapat",
+  "tema": "kehidupan sehari-hari",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "iken"
+ },
+ {
+  "id": 1653,
+  "kata": "意識",
+  "baca": "いしき",
+  "arti": "kesadaran",
+  "tema": "kehidupan sehari-hari",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "ishiki"
+ },
+ {
+  "id": 1654,
+  "kata": "意志",
+  "baca": "いし",
+  "arti": "kemauan",
+  "tema": "kehidupan sehari-hari",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "ishi"
+ },
+ {
+  "id": 1655,
+  "kata": "感想",
+  "baca": "かんそう",
+  "arti": "kesan; tanggapan",
+  "tema": "kehidupan sehari-hari",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kansou"
+ },
+ {
+  "id": 1656,
+  "kata": "感情",
+  "baca": "かんじょう",
+  "arti": "emosi",
+  "tema": "kehidupan sehari-hari",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kanjou"
+ },
+ {
+  "id": 1657,
+  "kata": "感覚",
+  "baca": "かんかく",
+  "arti": "indra; perasaan",
+  "tema": "kehidupan sehari-hari",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kankaku"
+ },
+ {
+  "id": 1658,
+  "kata": "興味",
+  "baca": "きょうみ",
+  "arti": "minat",
+  "tema": "kehidupan sehari-hari",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kyoumi"
+ },
+ {
+  "id": 1659,
+  "kata": "関心",
+  "baca": "かんしん",
+  "arti": "perhatian; minat",
+  "tema": "kehidupan sehari-hari",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kanshin"
+ },
+ {
+  "id": 1660,
+  "kata": "期待",
+  "baca": "きたい",
+  "arti": "harapan",
+  "tema": "kehidupan sehari-hari",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kitai"
+ },
+ {
+  "id": 1661,
+  "kata": "希望",
+  "baca": "きぼう",
+  "arti": "harapan; cita-cita",
+  "tema": "kehidupan sehari-hari",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kibou"
+ },
+ {
+  "id": 1662,
+  "kata": "想像",
+  "baca": "そうぞう",
+  "arti": "bayangan; imajinasi",
+  "tema": "kehidupan sehari-hari",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "souzou"
+ },
+ {
+  "id": 1663,
+  "kata": "判断",
+  "baca": "はんだん",
+  "arti": "penilaian",
+  "tema": "kehidupan sehari-hari",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "handan"
+ },
+ {
+  "id": 1664,
+  "kata": "決定",
+  "baca": "けってい",
+  "arti": "keputusan",
+  "tema": "kehidupan sehari-hari",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kettei"
+ },
+ {
+  "id": 1665,
+  "kata": "選択",
+  "baca": "せんたく",
+  "arti": "pilihan",
+  "tema": "kehidupan sehari-hari",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "sentaku"
+ },
+ {
+  "id": 1666,
+  "kata": "努力",
+  "baca": "どりょく",
+  "arti": "usaha keras",
+  "tema": "kehidupan sehari-hari",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "doryoku"
+ },
+ {
+  "id": 1667,
+  "kata": "苦労",
+  "baca": "くろう",
+  "arti": "jerih payah",
+  "tema": "kehidupan sehari-hari",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kurou"
+ },
+ {
+  "id": 1668,
+  "kata": "我慢",
+  "baca": "がまん",
+  "arti": "menahan diri; sabar",
+  "tema": "kehidupan sehari-hari",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "gaman"
+ },
+ {
+  "id": 1669,
+  "kata": "辛抱",
+  "baca": "しんぼう",
+  "arti": "kesabaran",
+  "tema": "kehidupan sehari-hari",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "shinbou"
+ },
+ {
+  "id": 1670,
+  "kata": "癖",
+  "baca": "くせ",
+  "arti": "kebiasaan buruk",
+  "tema": "kehidupan sehari-hari",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kuse"
+ },
+ {
+  "id": 1671,
+  "kata": "秘密",
+  "baca": "ひみつ",
+  "arti": "rahasia",
+  "tema": "kehidupan sehari-hari",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "himitsu"
+ },
+ {
+  "id": 1672,
+  "kata": "内緒",
+  "baca": "ないしょ",
+  "arti": "diam-diam; rahasia",
+  "tema": "kehidupan sehari-hari",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "naisho"
+ },
+ {
+  "id": 1673,
+  "kata": "本音",
+  "baca": "ほんね",
+  "arti": "isi hati sebenarnya",
+  "tema": "kehidupan sehari-hari",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "honne"
+ },
+ {
+  "id": 1674,
+  "kata": "文句",
+  "baca": "もんく",
+  "arti": "keluhan",
+  "tema": "kehidupan sehari-hari",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "monku"
+ },
+ {
+  "id": 1675,
+  "kata": "愚痴",
+  "baca": "ぐち",
+  "arti": "gerutuan",
+  "tema": "kehidupan sehari-hari",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "guchi"
+ },
+ {
+  "id": 1676,
+  "kata": "喧嘩",
+  "baca": "けんか",
+  "arti": "pertengkaran",
+  "tema": "kehidupan sehari-hari",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kenka"
+ },
+ {
+  "id": 1677,
+  "kata": "仲直り",
+  "baca": "なかなおり",
+  "arti": "berbaikan",
+  "tema": "kehidupan sehari-hari",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "nakanaori"
+ },
+ {
+  "id": 1678,
+  "kata": "誤解",
+  "baca": "ごかい",
+  "arti": "salah paham",
+  "tema": "kehidupan sehari-hari",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "gokai"
+ },
+ {
+  "id": 1679,
+  "kata": "迷惑",
+  "baca": "めいわく",
+  "arti": "gangguan; merepotkan",
+  "tema": "kehidupan sehari-hari",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "meiwaku"
+ },
+ {
+  "id": 1680,
+  "kata": "邪魔",
+  "baca": "じゃま",
+  "arti": "mengganggu",
+  "tema": "kehidupan sehari-hari",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "jama"
+ },
+ {
+  "id": 1681,
+  "kata": "遠慮",
+  "baca": "えんりょ",
+  "arti": "sungkan",
+  "tema": "kehidupan sehari-hari",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "enryo"
+ },
+ {
+  "id": 1682,
+  "kata": "勘違い",
+  "baca": "かんちがい",
+  "arti": "salah sangka",
+  "tema": "kehidupan sehari-hari",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kanchigai"
+ },
+ {
+  "id": 1683,
+  "kata": "仕方",
+  "baca": "しかた",
+  "arti": "cara",
+  "tema": "kehidupan sehari-hari",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "shikata"
+ },
+ {
+  "id": 1684,
+  "kata": "仕組み",
+  "baca": "しくみ",
+  "arti": "mekanisme",
+  "tema": "kehidupan sehari-hari",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "shikumi"
+ },
+ {
+  "id": 1685,
+  "kata": "工夫",
+  "baca": "くふう",
+  "arti": "akal; penyiasatan",
+  "tema": "kehidupan sehari-hari",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kufuu"
+ },
+ {
+  "id": 1686,
+  "kata": "整理",
+  "baca": "せいり",
+  "arti": "penataan",
+  "tema": "kehidupan sehari-hari",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "seiri"
+ },
+ {
+  "id": 1687,
+  "kata": "管理",
+  "baca": "かんり",
+  "arti": "pengelolaan",
+  "tema": "kehidupan sehari-hari",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kanri"
+ },
+ {
+  "id": 1688,
+  "kata": "世話",
+  "baca": "せわ",
+  "arti": "perawatan; mengurus",
+  "tema": "kehidupan sehari-hari",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "sewa"
+ },
+ {
+  "id": 1689,
+  "kata": "面倒を見る",
+  "baca": "めんどうをみる",
+  "arti": "mengurus; merawat",
+  "tema": "kehidupan sehari-hari",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "mendouwomiru"
+ },
+ {
+  "id": 1690,
+  "kata": "支度",
+  "baca": "したく",
+  "arti": "persiapan",
+  "tema": "kehidupan sehari-hari",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "shitaku"
+ },
+ {
+  "id": 1691,
+  "kata": "身支度",
+  "baca": "みじたく",
+  "arti": "berdandan; bersiap diri",
+  "tema": "kehidupan sehari-hari",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "mijitaku"
+ },
+ {
+  "id": 1692,
+  "kata": "化粧",
+  "baca": "けしょう",
+  "arti": "rias wajah",
+  "tema": "kehidupan sehari-hari",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "keshou"
+ },
+ {
+  "id": 1693,
+  "kata": "洗面",
+  "baca": "せんめん",
+  "arti": "cuci muka",
+  "tema": "kehidupan sehari-hari",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "senmen"
+ },
+ {
+  "id": 1694,
+  "kata": "昼寝",
+  "baca": "ひるね",
+  "arti": "tidur siang",
+  "tema": "kehidupan sehari-hari",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "hirune"
+ },
+ {
+  "id": 1695,
+  "kata": "夜更かし",
+  "baca": "よふかし",
+  "arti": "begadang",
+  "tema": "kehidupan sehari-hari",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "yofukashi"
+ },
+ {
+  "id": 1696,
+  "kata": "寝坊",
+  "baca": "ねぼう",
+  "arti": "kesiangan",
+  "tema": "kehidupan sehari-hari",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "nebou"
+ },
+ {
+  "id": 1697,
+  "kata": "早起き",
+  "baca": "はやおき",
+  "arti": "bangun pagi",
+  "tema": "kehidupan sehari-hari",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "hayaoki"
+ },
+ {
+  "id": 1698,
+  "kata": "外出",
+  "baca": "がいしゅつ",
+  "arti": "bepergian keluar",
+  "tema": "kehidupan sehari-hari",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "gaishutsu"
+ },
+ {
+  "id": 1699,
+  "kata": "帰宅",
+  "baca": "きたく",
+  "arti": "pulang ke rumah",
+  "tema": "kehidupan sehari-hari",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kitaku"
+ },
+ {
+  "id": 1700,
+  "kata": "留守番",
+  "baca": "るすばん",
+  "arti": "menjaga rumah",
+  "tema": "kehidupan sehari-hari",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "rusuban"
+ },
+ {
+  "id": 1701,
+  "kata": "日課",
+  "baca": "にっか",
+  "arti": "rutinitas harian",
+  "tema": "kehidupan sehari-hari",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "nikka"
+ },
+ {
+  "id": 1702,
+  "kata": "休憩",
+  "baca": "きゅうけい",
+  "arti": "istirahat",
+  "tema": "kehidupan sehari-hari",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kyuukei"
+ },
+ {
+  "id": 1703,
+  "kata": "睡眠",
+  "baca": "すいみん",
+  "arti": "tidur",
+  "tema": "kehidupan sehari-hari",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "suimin"
+ },
+ {
+  "id": 1704,
+  "kata": "外食",
+  "baca": "がいしょく",
+  "arti": "makan di luar",
+  "tema": "kehidupan sehari-hari",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "gaishoku"
+ },
+ {
+  "id": 1705,
+  "kata": "ゴミ出し",
+  "baca": "ごみだし",
+  "arti": "membuang sampah",
+  "tema": "kehidupan sehari-hari",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "gomidashi"
+ },
+ {
+  "id": 1706,
+  "kata": "分別",
+  "baca": "ぶんべつ",
+  "arti": "pemilahan (sampah)",
+  "tema": "kehidupan sehari-hari",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "bunbetsu"
+ },
+ {
+  "id": 1707,
+  "kata": "節約",
+  "baca": "せつやく",
+  "arti": "berhemat",
+  "tema": "kehidupan sehari-hari",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "setsuyaku"
+ },
+ {
+  "id": 1708,
+  "kata": "無駄遣い",
+  "baca": "むだづかい",
+  "arti": "pemborosan",
+  "tema": "kehidupan sehari-hari",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "mudazukai"
+ },
+ {
+  "id": 1709,
+  "kata": "支払い",
+  "baca": "しはらい",
+  "arti": "pembayaran",
+  "tema": "kehidupan sehari-hari",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "shiharai"
+ },
+ {
+  "id": 1710,
+  "kata": "現金",
+  "baca": "げんきん",
+  "arti": "uang tunai",
+  "tema": "kehidupan sehari-hari",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "genkin"
+ },
+ {
+  "id": 1711,
+  "kata": "クレジットカード",
+  "baca": "くれじっとかーど",
+  "arti": "kartu kredit",
+  "tema": "kehidupan sehari-hari",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kurejittokaado"
+ },
+ {
+  "id": 1712,
+  "kata": "レシート",
+  "baca": "れしーと",
+  "arti": "struk",
+  "tema": "kehidupan sehari-hari",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "reshiito"
+ },
+ {
+  "id": 1713,
+  "kata": "お小遣い",
+  "baca": "おこづかい",
+  "arti": "uang saku",
+  "tema": "kehidupan sehari-hari",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "okozukai"
+ },
+ {
+  "id": 1714,
+  "kata": "家計",
+  "baca": "かけい",
+  "arti": "keuangan rumah tangga",
+  "tema": "kehidupan sehari-hari",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kakei"
+ },
+ {
+  "id": 1715,
+  "kata": "光熱費",
+  "baca": "こうねつひ",
+  "arti": "biaya listrik & gas",
+  "tema": "kehidupan sehari-hari",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kounetsuhi"
+ },
+ {
+  "id": 1716,
+  "kata": "保険",
+  "baca": "ほけん",
+  "arti": "asuransi",
+  "tema": "kehidupan sehari-hari",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "hoken"
+ },
+ {
+  "id": 1717,
+  "kata": "契約",
+  "baca": "けいやく",
+  "arti": "kontrak",
+  "tema": "kehidupan sehari-hari",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "keiyaku"
+ },
+ {
+  "id": 1718,
+  "kata": "手続き",
+  "baca": "てつづき",
+  "arti": "prosedur; pengurusan",
+  "tema": "kehidupan sehari-hari",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "tetsuzuki"
+ },
+ {
+  "id": 1719,
+  "kata": "申し込み",
+  "baca": "もうしこみ",
+  "arti": "pendaftaran",
+  "tema": "kehidupan sehari-hari",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "moushikomi"
+ },
+ {
+  "id": 1720,
+  "kata": "申請",
+  "baca": "しんせい",
+  "arti": "permohonan",
+  "tema": "kehidupan sehari-hari",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "shinsei"
+ },
+ {
+  "id": 1721,
+  "kata": "届け",
+  "baca": "とどけ",
+  "arti": "laporan (resmi)",
+  "tema": "kehidupan sehari-hari",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "todoke"
+ },
+ {
+  "id": 1722,
+  "kata": "身分証明書",
+  "baca": "みぶんしょうめいしょ",
+  "arti": "kartu identitas",
+  "tema": "kehidupan sehari-hari",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "mibunshoumeisho"
+ },
+ {
+  "id": 1723,
+  "kata": "在留カード",
+  "baca": "ざいりゅうカード",
+  "arti": "kartu izin tinggal",
+  "tema": "kehidupan sehari-hari",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "zairyuukaado"
+ },
+ {
+  "id": 1724,
+  "kata": "ビザ",
+  "baca": "びざ",
+  "arti": "visa",
+  "tema": "kehidupan sehari-hari",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "biza"
+ },
+ {
+  "id": 1725,
+  "kata": "パスポート",
+  "baca": "ぱすぽーと",
+  "arti": "paspor",
+  "tema": "kehidupan sehari-hari",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "pasupooto"
+ },
+ {
+  "id": 1726,
+  "kata": "郵便",
+  "baca": "ゆうびん",
+  "arti": "pos",
+  "tema": "kehidupan sehari-hari",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "yuubin"
+ },
+ {
+  "id": 1727,
+  "kata": "小包",
+  "baca": "こづつみ",
+  "arti": "paket",
+  "tema": "kehidupan sehari-hari",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kozutsumi"
+ },
+ {
+  "id": 1728,
+  "kata": "宅配便",
+  "baca": "たくはいびん",
+  "arti": "jasa antar paket",
+  "tema": "kehidupan sehari-hari",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "takuhaibin"
+ },
+ {
+  "id": 1729,
+  "kata": "配達",
+  "baca": "はいたつ",
+  "arti": "pengantaran",
+  "tema": "kehidupan sehari-hari",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "haitatsu"
+ },
+ {
+  "id": 1730,
+  "kata": "受け取り",
+  "baca": "うけとり",
+  "arti": "penerimaan",
+  "tema": "kehidupan sehari-hari",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "uketori"
+ },
+ {
+  "id": 1731,
+  "kata": "不在",
+  "baca": "ふざい",
+  "arti": "tidak ada di tempat",
+  "tema": "kehidupan sehari-hari",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "fuzai"
+ },
+ {
+  "id": 1732,
+  "kata": "緊急",
+  "baca": "きんきゅう",
+  "arti": "darurat",
+  "tema": "kehidupan sehari-hari",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kinkyuu"
+ },
+ {
+  "id": 1733,
+  "kata": "非常口",
+  "baca": "ひじょうぐち",
+  "arti": "pintu darurat",
+  "tema": "kehidupan sehari-hari",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "hijouguchi"
+ },
+ {
+  "id": 1734,
+  "kata": "避難",
+  "baca": "ひなん",
+  "arti": "evakuasi",
+  "tema": "kehidupan sehari-hari",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "hinan"
+ },
+ {
+  "id": 1735,
+  "kata": "防災",
+  "baca": "ぼうさい",
+  "arti": "penanggulangan bencana",
+  "tema": "kehidupan sehari-hari",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "bousai"
+ },
+ {
+  "id": 1736,
+  "kata": "停電",
+  "baca": "ていでん",
+  "arti": "mati listrik",
+  "tema": "kehidupan sehari-hari",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "teiden"
+ },
+ {
+  "id": 1737,
+  "kata": "断水",
+  "baca": "だんすい",
+  "arti": "mati air",
+  "tema": "kehidupan sehari-hari",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "dansui"
+ },
+ {
+  "id": 1738,
+  "kata": "人間",
+  "baca": "にんげん",
+  "arti": "manusia",
+  "tema": "orang & hubungan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "ningen"
+ },
+ {
+  "id": 1739,
+  "kata": "人物",
+  "baca": "じんぶつ",
+  "arti": "tokoh; sosok",
+  "tema": "orang & hubungan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "jinbutsu"
+ },
+ {
+  "id": 1740,
+  "kata": "人類",
+  "baca": "じんるい",
+  "arti": "umat manusia",
+  "tema": "orang & hubungan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "jinrui"
+ },
+ {
+  "id": 1741,
+  "kata": "性格",
+  "baca": "せいかく",
+  "arti": "watak; karakter",
+  "tema": "orang & hubungan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "seikaku"
+ },
+ {
+  "id": 1742,
+  "kata": "性質",
+  "baca": "せいしつ",
+  "arti": "sifat",
+  "tema": "orang & hubungan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "seishitsu"
+ },
+ {
+  "id": 1743,
+  "kata": "個人",
+  "baca": "こじん",
+  "arti": "perorangan",
+  "tema": "orang & hubungan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kojin"
+ },
+ {
+  "id": 1744,
+  "kata": "他人",
+  "baca": "たにん",
+  "arti": "orang lain",
+  "tema": "orang & hubungan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "tanin"
+ },
+ {
+  "id": 1745,
+  "kata": "本人",
+  "baca": "ほんにん",
+  "arti": "orang yang bersangkutan",
+  "tema": "orang & hubungan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "honnin"
+ },
+ {
+  "id": 1746,
+  "kata": "相手",
+  "baca": "あいて",
+  "arti": "lawan bicara; pasangan",
+  "tema": "orang & hubungan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "aite"
+ },
+ {
+  "id": 1747,
+  "kata": "仲間",
+  "baca": "なかま",
+  "arti": "rekan; kawan",
+  "tema": "orang & hubungan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "nakama"
+ },
+ {
+  "id": 1748,
+  "kata": "仲",
+  "baca": "なか",
+  "arti": "hubungan (akrab/tidak)",
+  "tema": "orang & hubungan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "naka"
+ },
+ {
+  "id": 1749,
+  "kata": "知り合い",
+  "baca": "しりあい",
+  "arti": "kenalan",
+  "tema": "orang & hubungan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "shiriai"
+ },
+ {
+  "id": 1750,
+  "kata": "親友",
+  "baca": "しんゆう",
+  "arti": "sahabat",
+  "tema": "orang & hubungan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "shinyuu"
+ },
+ {
+  "id": 1751,
+  "kata": "恋人",
+  "baca": "こいびと",
+  "arti": "kekasih",
+  "tema": "orang & hubungan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "koibito"
+ },
+ {
+  "id": 1752,
+  "kata": "夫婦",
+  "baca": "ふうふ",
+  "arti": "suami istri",
+  "tema": "orang & hubungan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "fuufu"
+ },
+ {
+  "id": 1753,
+  "kata": "夫妻",
+  "baca": "ふさい",
+  "arti": "pasangan suami istri (sopan)",
+  "tema": "orang & hubungan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "fusai"
+ },
+ {
+  "id": 1754,
+  "kata": "親子",
+  "baca": "おやこ",
+  "arti": "orang tua dan anak",
+  "tema": "orang & hubungan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "oyako"
+ },
+ {
+  "id": 1755,
+  "kata": "長男",
+  "baca": "ちょうなん",
+  "arti": "putra sulung",
+  "tema": "orang & hubungan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "chounan"
+ },
+ {
+  "id": 1756,
+  "kata": "長女",
+  "baca": "ちょうじょ",
+  "arti": "putri sulung",
+  "tema": "orang & hubungan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "choujo"
+ },
+ {
+  "id": 1757,
+  "kata": "孫",
+  "baca": "まご",
+  "arti": "cucu",
+  "tema": "orang & hubungan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "mago"
+ },
+ {
+  "id": 1758,
+  "kata": "親戚",
+  "baca": "しんせき",
+  "arti": "kerabat",
+  "tema": "orang & hubungan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "shinseki"
+ },
+ {
+  "id": 1759,
+  "kata": "いとこ",
+  "baca": "いとこ",
+  "arti": "sepupu",
+  "tema": "orang & hubungan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "itoko"
+ },
+ {
+  "id": 1760,
+  "kata": "甥",
+  "baca": "おい",
+  "arti": "keponakan laki-laki",
+  "tema": "orang & hubungan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "oi"
+ },
+ {
+  "id": 1761,
+  "kata": "姪",
+  "baca": "めい",
+  "arti": "keponakan perempuan",
+  "tema": "orang & hubungan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "mei"
+ },
+ {
+  "id": 1762,
+  "kata": "嫁",
+  "baca": "よめ",
+  "arti": "menantu perempuan; istri",
+  "tema": "orang & hubungan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "yome"
+ },
+ {
+  "id": 1763,
+  "kata": "婿",
+  "baca": "むこ",
+  "arti": "menantu laki-laki",
+  "tema": "orang & hubungan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "muko"
+ },
+ {
+  "id": 1764,
+  "kata": "姑",
+  "baca": "しゅうとめ",
+  "arti": "ibu mertua",
+  "tema": "orang & hubungan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "shuutome"
+ },
+ {
+  "id": 1765,
+  "kata": "独身",
+  "baca": "どくしん",
+  "arti": "lajang",
+  "tema": "orang & hubungan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "dokushin"
+ },
+ {
+  "id": 1766,
+  "kata": "新婚",
+  "baca": "しんこん",
+  "arti": "pengantin baru",
+  "tema": "orang & hubungan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "shinkon"
+ },
+ {
+  "id": 1767,
+  "kata": "離婚",
+  "baca": "りこん",
+  "arti": "perceraian",
+  "tema": "orang & hubungan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "rikon"
+ },
+ {
+  "id": 1768,
+  "kata": "妊娠",
+  "baca": "にんしん",
+  "arti": "kehamilan",
+  "tema": "orang & hubungan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "ninshin"
+ },
+ {
+  "id": 1769,
+  "kata": "出産",
+  "baca": "しゅっさん",
+  "arti": "persalinan",
+  "tema": "orang & hubungan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "shussan"
+ },
+ {
+  "id": 1770,
+  "kata": "育児",
+  "baca": "いくじ",
+  "arti": "pengasuhan anak",
+  "tema": "orang & hubungan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "ikuji"
+ },
+ {
+  "id": 1771,
+  "kata": "子育て",
+  "baca": "こそだて",
+  "arti": "membesarkan anak",
+  "tema": "orang & hubungan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kosodate"
+ },
+ {
+  "id": 1772,
+  "kata": "成長",
+  "baca": "せいちょう",
+  "arti": "pertumbuhan",
+  "tema": "orang & hubungan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "seichou"
+ },
+ {
+  "id": 1773,
+  "kata": "青年",
+  "baca": "せいねん",
+  "arti": "pemuda",
+  "tema": "orang & hubungan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "seinen"
+ },
+ {
+  "id": 1774,
+  "kata": "若者",
+  "baca": "わかもの",
+  "arti": "anak muda",
+  "tema": "orang & hubungan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "wakamono"
+ },
+ {
+  "id": 1775,
+  "kata": "中年",
+  "baca": "ちゅうねん",
+  "arti": "paruh baya",
+  "tema": "orang & hubungan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "chuunen"
+ },
+ {
+  "id": 1776,
+  "kata": "年寄り",
+  "baca": "としより",
+  "arti": "orang tua; lansia",
+  "tema": "orang & hubungan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "toshiyori"
+ },
+ {
+  "id": 1777,
+  "kata": "老人",
+  "baca": "ろうじん",
+  "arti": "lansia",
+  "tema": "orang & hubungan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "roujin"
+ },
+ {
+  "id": 1778,
+  "kata": "男性",
+  "baca": "だんせい",
+  "arti": "pria",
+  "tema": "orang & hubungan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "dansei"
+ },
+ {
+  "id": 1779,
+  "kata": "女性",
+  "baca": "じょせい",
+  "arti": "wanita",
+  "tema": "orang & hubungan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "josei"
+ },
+ {
+  "id": 1780,
+  "kata": "人々",
+  "baca": "ひとびと",
+  "arti": "orang-orang",
+  "tema": "orang & hubungan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "hitobito"
+ },
+ {
+  "id": 1781,
+  "kata": "人込み",
+  "baca": "ひとごみ",
+  "arti": "keramaian orang",
+  "tema": "orang & hubungan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "hitogomi"
+ },
+ {
+  "id": 1782,
+  "kata": "集まり",
+  "baca": "あつまり",
+  "arti": "perkumpulan",
+  "tema": "orang & hubungan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "atsumari"
+ },
+ {
+  "id": 1783,
+  "kata": "集合",
+  "baca": "しゅうごう",
+  "arti": "berkumpul",
+  "tema": "orang & hubungan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "shuugou"
+ },
+ {
+  "id": 1784,
+  "kata": "解散",
+  "baca": "かいさん",
+  "arti": "bubar",
+  "tema": "orang & hubungan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kaisan"
+ },
+ {
+  "id": 1785,
+  "kata": "出会い",
+  "baca": "であい",
+  "arti": "perjumpaan",
+  "tema": "orang & hubungan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "deai"
+ },
+ {
+  "id": 1786,
+  "kata": "付き合い",
+  "baca": "つきあい",
+  "arti": "pergaulan",
+  "tema": "orang & hubungan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "tsukiai"
+ },
+ {
+  "id": 1787,
+  "kata": "交流",
+  "baca": "こうりゅう",
+  "arti": "interaksi; pertukaran",
+  "tema": "orang & hubungan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kouryuu"
+ },
+ {
+  "id": 1788,
+  "kata": "人間関係",
+  "baca": "にんげんかんけい",
+  "arti": "hubungan antarmanusia",
+  "tema": "orang & hubungan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "ningenkankei"
+ },
+ {
+  "id": 1789,
+  "kata": "信頼",
+  "baca": "しんらい",
+  "arti": "kepercayaan",
+  "tema": "orang & hubungan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "shinrai"
+ },
+ {
+  "id": 1790,
+  "kata": "信用",
+  "baca": "しんよう",
+  "arti": "kepercayaan; kredibilitas",
+  "tema": "orang & hubungan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "shinyou"
+ },
+ {
+  "id": 1791,
+  "kata": "尊敬",
+  "baca": "そんけい",
+  "arti": "rasa hormat",
+  "tema": "orang & hubungan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "sonkei"
+ },
+ {
+  "id": 1792,
+  "kata": "感謝",
+  "baca": "かんしゃ",
+  "arti": "rasa terima kasih",
+  "tema": "orang & hubungan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kansha"
+ },
+ {
+  "id": 1793,
+  "kata": "協力",
+  "baca": "きょうりょく",
+  "arti": "kerja sama",
+  "tema": "orang & hubungan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kyouryoku"
+ },
+ {
+  "id": 1794,
+  "kata": "助け",
+  "baca": "たすけ",
+  "arti": "pertolongan",
+  "tema": "orang & hubungan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "tasuke"
+ },
+ {
+  "id": 1795,
+  "kata": "応援",
+  "baca": "おうえん",
+  "arti": "dukungan",
+  "tema": "orang & hubungan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "ouen"
+ },
+ {
+  "id": 1796,
+  "kata": "味方",
+  "baca": "みかた",
+  "arti": "pihak sendiri; sekutu",
+  "tema": "orang & hubungan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "mikata"
+ },
+ {
+  "id": 1797,
+  "kata": "敵",
+  "baca": "てき",
+  "arti": "musuh",
+  "tema": "orang & hubungan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "teki"
+ },
+ {
+  "id": 1798,
+  "kata": "競争",
+  "baca": "きょうそう",
+  "arti": "persaingan",
+  "tema": "orang & hubungan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kyousou"
+ },
+ {
+  "id": 1799,
+  "kata": "礼儀",
+  "baca": "れいぎ",
+  "arti": "tata krama",
+  "tema": "orang & hubungan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "reigi"
+ },
+ {
+  "id": 1800,
+  "kata": "マナー",
+  "baca": "まなー",
+  "arti": "tata krama; sopan santun",
+  "tema": "orang & hubungan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "manaa"
+ },
+ {
+  "id": 1801,
+  "kata": "常識",
+  "baca": "じょうしき",
+  "arti": "akal sehat; hal lumrah",
+  "tema": "orang & hubungan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "joushiki"
+ },
+ {
+  "id": 1802,
+  "kata": "立場",
+  "baca": "たちば",
+  "arti": "posisi; kedudukan",
+  "tema": "orang & hubungan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "tachiba"
+ },
+ {
+  "id": 1803,
+  "kata": "役割",
+  "baca": "やくわり",
+  "arti": "peran",
+  "tema": "orang & hubungan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "yakuwari"
+ },
+ {
+  "id": 1804,
+  "kata": "責任",
+  "baca": "せきにん",
+  "arti": "tanggung jawab",
+  "tema": "orang & hubungan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "sekinin"
+ },
+ {
+  "id": 1805,
+  "kata": "義務",
+  "baca": "ぎむ",
+  "arti": "kewajiban",
+  "tema": "orang & hubungan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "gimu"
+ },
+ {
+  "id": 1806,
+  "kata": "権利",
+  "baca": "けんり",
+  "arti": "hak",
+  "tema": "orang & hubungan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kenri"
+ },
+ {
+  "id": 1807,
+  "kata": "噂",
+  "baca": "うわさ",
+  "arti": "gosip",
+  "tema": "orang & hubungan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "uwasa"
+ },
+ {
+  "id": 1808,
+  "kata": "お世辞",
+  "baca": "おせじ",
+  "arti": "basa-basi memuji",
+  "tema": "orang & hubungan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "oseji"
+ },
+ {
+  "id": 1809,
+  "kata": "謙遜",
+  "baca": "けんそん",
+  "arti": "merendah",
+  "tema": "orang & hubungan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kenson"
+ },
+ {
+  "id": 1810,
+  "kata": "性別",
+  "baca": "せいべつ",
+  "arti": "jenis kelamin",
+  "tema": "orang & hubungan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "seibetsu"
+ },
+ {
+  "id": 1811,
+  "kata": "年齢",
+  "baca": "ねんれい",
+  "arti": "usia",
+  "tema": "orang & hubungan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "nenrei"
+ },
+ {
+  "id": 1812,
+  "kata": "世代",
+  "baca": "せだい",
+  "arti": "generasi",
+  "tema": "orang & hubungan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "sedai"
+ },
+ {
+  "id": 1813,
+  "kata": "先祖",
+  "baca": "せんぞ",
+  "arti": "leluhur",
+  "tema": "orang & hubungan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "senzo"
+ },
+ {
+  "id": 1814,
+  "kata": "子孫",
+  "baca": "しそん",
+  "arti": "keturunan",
+  "tema": "orang & hubungan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "shison"
+ },
+ {
+  "id": 1815,
+  "kata": "隣人",
+  "baca": "りんじん",
+  "arti": "tetangga",
+  "tema": "orang & hubungan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "rinjin"
+ },
+ {
+  "id": 1816,
+  "kata": "ご近所",
+  "baca": "ごきんじょ",
+  "arti": "tetangga sekitar",
+  "tema": "orang & hubungan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "gokinjo"
+ },
+ {
+  "id": 1817,
+  "kata": "大家",
+  "baca": "おおや",
+  "arti": "pemilik kontrakan",
+  "tema": "orang & hubungan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "ooya"
+ },
+ {
+  "id": 1818,
+  "kata": "家主",
+  "baca": "やぬし",
+  "arti": "pemilik rumah",
+  "tema": "orang & hubungan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "yanushi"
+ },
+ {
+  "id": 1819,
+  "kata": "外国人労働者",
+  "baca": "がいこくじんろうどうしゃ",
+  "arti": "pekerja asing",
+  "tema": "orang & hubungan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "gaikokujinroudousha"
+ },
+ {
+  "id": 1820,
+  "kata": "同僚",
+  "baca": "どうりょう",
+  "arti": "rekan kerja",
+  "tema": "orang & hubungan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "douryou"
+ },
+ {
+  "id": 1821,
+  "kata": "上司",
+  "baca": "じょうし",
+  "arti": "atasan",
+  "tema": "orang & hubungan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "joushi"
+ },
+ {
+  "id": 1822,
+  "kata": "部下",
+  "baca": "ぶか",
+  "arti": "bawahan",
+  "tema": "orang & hubungan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "buka"
+ },
+ {
+  "id": 1823,
+  "kata": "指導者",
+  "baca": "しどうしゃ",
+  "arti": "pembimbing; pemimpin",
+  "tema": "orang & hubungan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "shidousha"
+ },
+ {
+  "id": 1824,
+  "kata": "担当者",
+  "baca": "たんとうしゃ",
+  "arti": "penanggung jawab; PIC",
+  "tema": "orang & hubungan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "tantousha"
+ },
+ {
+  "id": 1825,
+  "kata": "本人確認",
+  "baca": "ほんにんかくにん",
+  "arti": "verifikasi identitas",
+  "tema": "orang & hubungan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "honninkakunin"
+ },
+ {
+  "id": 1826,
+  "kata": "紳士",
+  "baca": "しんし",
+  "arti": "pria terhormat",
+  "tema": "orang & hubungan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "shinshi"
+ },
+ {
+  "id": 1827,
+  "kata": "婦人",
+  "baca": "ふじん",
+  "arti": "wanita; nyonya",
+  "tema": "orang & hubungan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "fujin"
+ },
+ {
+  "id": 1828,
+  "kata": "迷子",
+  "baca": "まいご",
+  "arti": "anak tersesat",
+  "tema": "orang & hubungan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "maigo"
+ },
+ {
+  "id": 1829,
+  "kata": "双子",
+  "baca": "ふたご",
+  "arti": "anak kembar",
+  "tema": "orang & hubungan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "futago"
+ },
+ {
+  "id": 1830,
+  "kata": "一人っ子",
+  "baca": "ひとりっこ",
+  "arti": "anak tunggal",
+  "tema": "orang & hubungan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "hitorikko"
+ },
+ {
+  "id": 1831,
+  "kata": "長生き",
+  "baca": "ながいき",
+  "arti": "panjang umur",
+  "tema": "orang & hubungan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "nagaiki"
+ },
+ {
+  "id": 1832,
+  "kata": "人生",
+  "baca": "じんせい",
+  "arti": "kehidupan (manusia)",
+  "tema": "orang & hubungan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "jinsei"
+ },
+ {
+  "id": 1833,
+  "kata": "一生",
+  "baca": "いっしょう",
+  "arti": "seumur hidup",
+  "tema": "orang & hubungan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "isshou"
+ },
+ {
+  "id": 1834,
+  "kata": "運命",
+  "baca": "うんめい",
+  "arti": "takdir",
+  "tema": "orang & hubungan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "unmei"
+ },
+ {
+  "id": 1835,
+  "kata": "幸運",
+  "baca": "こううん",
+  "arti": "keberuntungan",
+  "tema": "orang & hubungan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kouun"
+ },
+ {
+  "id": 1836,
+  "kata": "不幸",
+  "baca": "ふこう",
+  "arti": "ketidakberuntungan; musibah",
+  "tema": "orang & hubungan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "fukou"
+ },
+ {
+  "id": 1837,
+  "kata": "職業",
+  "baca": "しょくぎょう",
+  "arti": "profesi",
+  "tema": "pekerjaan & kantor",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "shokugyou"
+ },
+ {
+  "id": 1838,
+  "kata": "職場",
+  "baca": "しょくば",
+  "arti": "tempat kerja",
+  "tema": "pekerjaan & kantor",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "shokuba"
+ },
+ {
+  "id": 1839,
+  "kata": "従業員",
+  "baca": "じゅうぎょういん",
+  "arti": "karyawan",
+  "tema": "pekerjaan & kantor",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "juugyouin"
+ },
+ {
+  "id": 1840,
+  "kata": "社員",
+  "baca": "しゃいん",
+  "arti": "pegawai perusahaan",
+  "tema": "pekerjaan & kantor",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "shain"
+ },
+ {
+  "id": 1841,
+  "kata": "正社員",
+  "baca": "せいしゃいん",
+  "arti": "karyawan tetap",
+  "tema": "pekerjaan & kantor",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "seishain"
+ },
+ {
+  "id": 1842,
+  "kata": "新入社員",
+  "baca": "しんにゅうしゃいん",
+  "arti": "karyawan baru",
+  "tema": "pekerjaan & kantor",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "shinnyuushain"
+ },
+ {
+  "id": 1843,
+  "kata": "就職",
+  "baca": "しゅうしょく",
+  "arti": "mendapat pekerjaan",
+  "tema": "pekerjaan & kantor",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "shuushoku"
+ },
+ {
+  "id": 1844,
+  "kata": "転職",
+  "baca": "てんしょく",
+  "arti": "pindah kerja",
+  "tema": "pekerjaan & kantor",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "tenshoku"
+ },
+ {
+  "id": 1845,
+  "kata": "退職",
+  "baca": "たいしょく",
+  "arti": "berhenti kerja; pensiun",
+  "tema": "pekerjaan & kantor",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "taishoku"
+ },
+ {
+  "id": 1846,
+  "kata": "失業",
+  "baca": "しつぎょう",
+  "arti": "pengangguran",
+  "tema": "pekerjaan & kantor",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "shitsugyou"
+ },
+ {
+  "id": 1847,
+  "kata": "募集",
+  "baca": "ぼしゅう",
+  "arti": "perekrutan",
+  "tema": "pekerjaan & kantor",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "boshuu"
+ },
+ {
+  "id": 1848,
+  "kata": "応募",
+  "baca": "おうぼ",
+  "arti": "melamar",
+  "tema": "pekerjaan & kantor",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "oubo"
+ },
+ {
+  "id": 1849,
+  "kata": "採用",
+  "baca": "さいよう",
+  "arti": "penerimaan (pegawai)",
+  "tema": "pekerjaan & kantor",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "saiyou"
+ },
+ {
+  "id": 1850,
+  "kata": "勤務",
+  "baca": "きんむ",
+  "arti": "dinas; bekerja",
+  "tema": "pekerjaan & kantor",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kinmu"
+ },
+ {
+  "id": 1851,
+  "kata": "出勤",
+  "baca": "しゅっきん",
+  "arti": "berangkat kerja",
+  "tema": "pekerjaan & kantor",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "shukkin"
+ },
+ {
+  "id": 1852,
+  "kata": "退勤",
+  "baca": "たいきん",
+  "arti": "pulang kerja",
+  "tema": "pekerjaan & kantor",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "taikin"
+ },
+ {
+  "id": 1853,
+  "kata": "欠勤",
+  "baca": "けっきん",
+  "arti": "absen kerja",
+  "tema": "pekerjaan & kantor",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kekkin"
+ },
+ {
+  "id": 1854,
+  "kata": "遅刻",
+  "baca": "ちこく",
+  "arti": "terlambat",
+  "tema": "pekerjaan & kantor",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "chikoku"
+ },
+ {
+  "id": 1855,
+  "kata": "早退",
+  "baca": "そうたい",
+  "arti": "pulang lebih awal",
+  "tema": "pekerjaan & kantor",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "soutai"
+ },
+ {
+  "id": 1856,
+  "kata": "有給休暇",
+  "baca": "ゆうきゅうきゅうか",
+  "arti": "cuti berbayar",
+  "tema": "pekerjaan & kantor",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "yuukyuukyuuka"
+ },
+ {
+  "id": 1857,
+  "kata": "休暇",
+  "baca": "きゅうか",
+  "arti": "cuti; libur",
+  "tema": "pekerjaan & kantor",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kyuuka"
+ },
+ {
+  "id": 1858,
+  "kata": "勤務時間",
+  "baca": "きんむじかん",
+  "arti": "jam kerja",
+  "tema": "pekerjaan & kantor",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kinmujikan"
+ },
+ {
+  "id": 1859,
+  "kata": "交代",
+  "baca": "こうたい",
+  "arti": "pergantian (shift)",
+  "tema": "pekerjaan & kantor",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "koutai"
+ },
+ {
+  "id": 1860,
+  "kata": "夜勤",
+  "baca": "やきん",
+  "arti": "shift malam",
+  "tema": "pekerjaan & kantor",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "yakin"
+ },
+ {
+  "id": 1861,
+  "kata": "日勤",
+  "baca": "にっきん",
+  "arti": "shift siang",
+  "tema": "pekerjaan & kantor",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "nikkin"
+ },
+ {
+  "id": 1862,
+  "kata": "当番",
+  "baca": "とうばん",
+  "arti": "giliran tugas",
+  "tema": "pekerjaan & kantor",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "touban"
+ },
+ {
+  "id": 1863,
+  "kata": "担当",
+  "baca": "たんとう",
+  "arti": "penanggung jawab tugas",
+  "tema": "pekerjaan & kantor",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "tantou"
+ },
+ {
+  "id": 1864,
+  "kata": "業務",
+  "baca": "ぎょうむ",
+  "arti": "tugas pekerjaan",
+  "tema": "pekerjaan & kantor",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "gyoumu"
+ },
+ {
+  "id": 1865,
+  "kata": "作業",
+  "baca": "さぎょう",
+  "arti": "pekerjaan; pengerjaan",
+  "tema": "pekerjaan & kantor",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "sagyou"
+ },
+ {
+  "id": 1866,
+  "kata": "職種",
+  "baca": "しょくしゅ",
+  "arti": "jenis pekerjaan",
+  "tema": "pekerjaan & kantor",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "shokushu"
+ },
+ {
+  "id": 1867,
+  "kata": "能力",
+  "baca": "のうりょく",
+  "arti": "kemampuan",
+  "tema": "pekerjaan & kantor",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "nouryoku"
+ },
+ {
+  "id": 1868,
+  "kata": "実力",
+  "baca": "じつりょく",
+  "arti": "kemampuan nyata",
+  "tema": "pekerjaan & kantor",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "jitsuryoku"
+ },
+ {
+  "id": 1869,
+  "kata": "経営",
+  "baca": "けいえい",
+  "arti": "manajemen usaha",
+  "tema": "pekerjaan & kantor",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "keiei"
+ },
+ {
+  "id": 1870,
+  "kata": "企業",
+  "baca": "きぎょう",
+  "arti": "perusahaan",
+  "tema": "pekerjaan & kantor",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kigyou"
+ },
+ {
+  "id": 1871,
+  "kata": "本社",
+  "baca": "ほんしゃ",
+  "arti": "kantor pusat",
+  "tema": "pekerjaan & kantor",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "honsha"
+ },
+ {
+  "id": 1872,
+  "kata": "支社",
+  "baca": "ししゃ",
+  "arti": "kantor cabang",
+  "tema": "pekerjaan & kantor",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "shisha"
+ },
+ {
+  "id": 1873,
+  "kata": "支店",
+  "baca": "してん",
+  "arti": "toko/kantor cabang",
+  "tema": "pekerjaan & kantor",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "shiten"
+ },
+ {
+  "id": 1874,
+  "kata": "取引",
+  "baca": "とりひき",
+  "arti": "transaksi",
+  "tema": "pekerjaan & kantor",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "torihiki"
+ },
+ {
+  "id": 1875,
+  "kata": "取引先",
+  "baca": "とりひきさき",
+  "arti": "mitra bisnis",
+  "tema": "pekerjaan & kantor",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "torihikisaki"
+ },
+ {
+  "id": 1876,
+  "kata": "営業",
+  "baca": "えいぎょう",
+  "arti": "penjualan; buka (toko)",
+  "tema": "pekerjaan & kantor",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "eigyou"
+ },
+ {
+  "id": 1877,
+  "kata": "宣伝",
+  "baca": "せんでん",
+  "arti": "promosi",
+  "tema": "pekerjaan & kantor",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "senden"
+ },
+ {
+  "id": 1878,
+  "kata": "販売",
+  "baca": "はんばい",
+  "arti": "penjualan",
+  "tema": "pekerjaan & kantor",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "hanbai"
+ },
+ {
+  "id": 1879,
+  "kata": "商売",
+  "baca": "しょうばい",
+  "arti": "dagang",
+  "tema": "pekerjaan & kantor",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "shoubai"
+ },
+ {
+  "id": 1880,
+  "kata": "利益",
+  "baca": "りえき",
+  "arti": "keuntungan",
+  "tema": "pekerjaan & kantor",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "rieki"
+ },
+ {
+  "id": 1881,
+  "kata": "損",
+  "baca": "そん",
+  "arti": "rugi",
+  "tema": "pekerjaan & kantor",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "son"
+ },
+ {
+  "id": 1882,
+  "kata": "赤字",
+  "baca": "あかじ",
+  "arti": "defisit",
+  "tema": "pekerjaan & kantor",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "akaji"
+ },
+ {
+  "id": 1883,
+  "kata": "黒字",
+  "baca": "くろじ",
+  "arti": "surplus",
+  "tema": "pekerjaan & kantor",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kuroji"
+ },
+ {
+  "id": 1884,
+  "kata": "値上げ",
+  "baca": "ねあげ",
+  "arti": "kenaikan harga",
+  "tema": "pekerjaan & kantor",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "neage"
+ },
+ {
+  "id": 1885,
+  "kata": "値下げ",
+  "baca": "ねさげ",
+  "arti": "penurunan harga",
+  "tema": "pekerjaan & kantor",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "nesage"
+ },
+ {
+  "id": 1886,
+  "kata": "割引",
+  "baca": "わりびき",
+  "arti": "diskon",
+  "tema": "pekerjaan & kantor",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "waribiki"
+ },
+ {
+  "id": 1887,
+  "kata": "無料",
+  "baca": "むりょう",
+  "arti": "gratis",
+  "tema": "pekerjaan & kantor",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "muryou"
+ },
+ {
+  "id": 1888,
+  "kata": "有料",
+  "baca": "ゆうりょう",
+  "arti": "berbayar",
+  "tema": "pekerjaan & kantor",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "yuuryou"
+ },
+ {
+  "id": 1889,
+  "kata": "請求書",
+  "baca": "せいきゅうしょ",
+  "arti": "tagihan; invoice",
+  "tema": "pekerjaan & kantor",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "seikyuusho"
+ },
+ {
+  "id": 1890,
+  "kata": "領収書",
+  "baca": "りょうしゅうしょ",
+  "arti": "kuitansi",
+  "tema": "pekerjaan & kantor",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "ryoushuusho"
+ },
+ {
+  "id": 1891,
+  "kata": "印鑑",
+  "baca": "いんかん",
+  "arti": "stempel pribadi",
+  "tema": "pekerjaan & kantor",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "inkan"
+ },
+ {
+  "id": 1892,
+  "kata": "サイン",
+  "baca": "さいん",
+  "arti": "tanda tangan",
+  "tema": "pekerjaan & kantor",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "sain"
+ },
+ {
+  "id": 1893,
+  "kata": "締め切り",
+  "baca": "しめきり",
+  "arti": "tenggat",
+  "tema": "pekerjaan & kantor",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "shimekiri"
+ },
+ {
+  "id": 1894,
+  "kata": "期限",
+  "baca": "きげん",
+  "arti": "batas waktu",
+  "tema": "pekerjaan & kantor",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kigen"
+ },
+ {
+  "id": 1895,
+  "kata": "予算",
+  "baca": "よさん",
+  "arti": "anggaran",
+  "tema": "pekerjaan & kantor",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "yosan"
+ },
+ {
+  "id": 1896,
+  "kata": "見積もり",
+  "baca": "みつもり",
+  "arti": "estimasi harga",
+  "tema": "pekerjaan & kantor",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "mitsumori"
+ },
+ {
+  "id": 1897,
+  "kata": "発注",
+  "baca": "はっちゅう",
+  "arti": "pemesanan (ke vendor)",
+  "tema": "pekerjaan & kantor",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "hacchuu"
+ },
+ {
+  "id": 1898,
+  "kata": "納品",
+  "baca": "のうひん",
+  "arti": "pengiriman barang pesanan",
+  "tema": "pekerjaan & kantor",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "nouhin"
+ },
+ {
+  "id": 1899,
+  "kata": "在庫",
+  "baca": "ざいこ",
+  "arti": "stok",
+  "tema": "pekerjaan & kantor",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "zaiko"
+ },
+ {
+  "id": 1900,
+  "kata": "品質",
+  "baca": "ひんしつ",
+  "arti": "mutu",
+  "tema": "pekerjaan & kantor",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "hinshitsu"
+ },
+ {
+  "id": 1901,
+  "kata": "製品",
+  "baca": "せいひん",
+  "arti": "produk",
+  "tema": "pekerjaan & kantor",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "seihin"
+ },
+ {
+  "id": 1902,
+  "kata": "製造",
+  "baca": "せいぞう",
+  "arti": "pembuatan; manufaktur",
+  "tema": "pekerjaan & kantor",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "seizou"
+ },
+ {
+  "id": 1903,
+  "kata": "生産",
+  "baca": "せいさん",
+  "arti": "produksi",
+  "tema": "pekerjaan & kantor",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "seisan"
+ },
+ {
+  "id": 1904,
+  "kata": "完成",
+  "baca": "かんせい",
+  "arti": "rampung",
+  "tema": "pekerjaan & kantor",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kansei"
+ },
+ {
+  "id": 1905,
+  "kata": "作成",
+  "baca": "さくせい",
+  "arti": "pembuatan (dokumen)",
+  "tema": "pekerjaan & kantor",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "sakusei"
+ },
+ {
+  "id": 1906,
+  "kata": "修理",
+  "baca": "しゅうり",
+  "arti": "perbaikan",
+  "tema": "pekerjaan & kantor",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "shuuri"
+ },
+ {
+  "id": 1907,
+  "kata": "故障",
+  "baca": "こしょう",
+  "arti": "kerusakan (mesin)",
+  "tema": "pekerjaan & kantor",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "koshou"
+ },
+ {
+  "id": 1908,
+  "kata": "点検",
+  "baca": "てんけん",
+  "arti": "pemeriksaan (alat)",
+  "tema": "pekerjaan & kantor",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "tenken"
+ },
+ {
+  "id": 1909,
+  "kata": "確認",
+  "baca": "かくにん",
+  "arti": "konfirmasi",
+  "tema": "pekerjaan & kantor",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kakunin"
+ },
+ {
+  "id": 1910,
+  "kata": "指示",
+  "baca": "しじ",
+  "arti": "instruksi",
+  "tema": "pekerjaan & kantor",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "shiji"
+ },
+ {
+  "id": 1911,
+  "kata": "命令",
+  "baca": "めいれい",
+  "arti": "perintah",
+  "tema": "pekerjaan & kantor",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "meirei"
+ },
+ {
+  "id": 1912,
+  "kata": "許可",
+  "baca": "きょか",
+  "arti": "izin",
+  "tema": "pekerjaan & kantor",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kyoka"
+ },
+ {
+  "id": 1913,
+  "kata": "禁止",
+  "baca": "きんし",
+  "arti": "larangan",
+  "tema": "pekerjaan & kantor",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kinshi"
+ },
+ {
+  "id": 1914,
+  "kata": "承知",
+  "baca": "しょうち",
+  "arti": "mengerti; setuju (sopan)",
+  "tema": "pekerjaan & kantor",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "shouchi"
+ },
+ {
+  "id": 1915,
+  "kata": "了解",
+  "baca": "りょうかい",
+  "arti": "paham; oke",
+  "tema": "pekerjaan & kantor",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "ryoukai"
+ },
+ {
+  "id": 1916,
+  "kata": "報告書",
+  "baca": "ほうこくしょ",
+  "arti": "laporan tertulis",
+  "tema": "pekerjaan & kantor",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "houkokusho"
+ },
+ {
+  "id": 1917,
+  "kata": "打ち合わせ",
+  "baca": "うちあわせ",
+  "arti": "rapat koordinasi",
+  "tema": "pekerjaan & kantor",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "uchiawase"
+ },
+ {
+  "id": 1918,
+  "kata": "発表",
+  "baca": "はっぴょう",
+  "arti": "presentasi; pengumuman",
+  "tema": "pekerjaan & kantor",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "happyou"
+ },
+ {
+  "id": 1919,
+  "kata": "提案",
+  "baca": "ていあん",
+  "arti": "usulan",
+  "tema": "pekerjaan & kantor",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "teian"
+ },
+ {
+  "id": 1920,
+  "kata": "交渉",
+  "baca": "こうしょう",
+  "arti": "negosiasi",
+  "tema": "pekerjaan & kantor",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "koushou"
+ },
+ {
+  "id": 1921,
+  "kata": "出世",
+  "baca": "しゅっせ",
+  "arti": "naik pangkat; sukses karier",
+  "tema": "pekerjaan & kantor",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "shusse"
+ },
+ {
+  "id": 1922,
+  "kata": "昇進",
+  "baca": "しょうしん",
+  "arti": "promosi jabatan",
+  "tema": "pekerjaan & kantor",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "shoushin"
+ },
+ {
+  "id": 1923,
+  "kata": "給与",
+  "baca": "きゅうよ",
+  "arti": "gaji (resmi)",
+  "tema": "pekerjaan & kantor",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kyuuyo"
+ },
+ {
+  "id": 1924,
+  "kata": "時給",
+  "baca": "じきゅう",
+  "arti": "upah per jam",
+  "tema": "pekerjaan & kantor",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "jikyuu"
+ },
+ {
+  "id": 1925,
+  "kata": "ボーナス",
+  "baca": "ぼーなす",
+  "arti": "bonus",
+  "tema": "pekerjaan & kantor",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "boonasu"
+ },
+ {
+  "id": 1926,
+  "kata": "税金",
+  "baca": "ぜいきん",
+  "arti": "pajak",
+  "tema": "pekerjaan & kantor",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "zeikin"
+ },
+ {
+  "id": 1927,
+  "kata": "収入",
+  "baca": "しゅうにゅう",
+  "arti": "pendapatan",
+  "tema": "pekerjaan & kantor",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "shuunyuu"
+ },
+ {
+  "id": 1928,
+  "kata": "支出",
+  "baca": "ししゅつ",
+  "arti": "pengeluaran",
+  "tema": "pekerjaan & kantor",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "shishutsu"
+ },
+ {
+  "id": 1929,
+  "kata": "残業代",
+  "baca": "ざんぎょうだい",
+  "arti": "upah lembur",
+  "tema": "pekerjaan & kantor",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "zangyoudai"
+ },
+ {
+  "id": 1930,
+  "kata": "労働時間",
+  "baca": "ろうどうじかん",
+  "arti": "jam kerja (buruh)",
+  "tema": "pekerjaan & kantor",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "roudoujikan"
+ },
+ {
+  "id": 1931,
+  "kata": "労働者",
+  "baca": "ろうどうしゃ",
+  "arti": "pekerja",
+  "tema": "pekerjaan & kantor",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "roudousha"
+ },
+ {
+  "id": 1932,
+  "kata": "組合",
+  "baca": "くみあい",
+  "arti": "serikat",
+  "tema": "pekerjaan & kantor",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kumiai"
+ },
+ {
+  "id": 1933,
+  "kata": "研修",
+  "baca": "けんしゅう",
+  "arti": "pelatihan kerja",
+  "tema": "pekerjaan & kantor",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kenshuu"
+ },
+ {
+  "id": 1934,
+  "kata": "実習",
+  "baca": "じっしゅう",
+  "arti": "praktik kerja",
+  "tema": "pekerjaan & kantor",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "jisshuu"
+ },
+ {
+  "id": 1935,
+  "kata": "技能実習生",
+  "baca": "ぎのうじっしゅうせい",
+  "arti": "peserta magang teknis",
+  "tema": "pekerjaan & kantor",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "ginoujisshuusei"
+ },
+ {
+  "id": 1936,
+  "kata": "特定技能",
+  "baca": "とくていぎのう",
+  "arti": "tokutei ginou (pekerja berketerampilan spesifik)",
+  "tema": "pekerjaan & kantor",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "tokuteiginou"
+ },
+ {
+  "id": 1937,
+  "kata": "資格",
+  "baca": "しかく",
+  "arti": "kualifikasi; sertifikasi",
+  "tema": "pekerjaan & kantor",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "shikaku"
+ },
+ {
+  "id": 1938,
+  "kata": "免許証",
+  "baca": "めんきょしょう",
+  "arti": "surat izin (SIM)",
+  "tema": "pekerjaan & kantor",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "menkyoshou"
+ },
+ {
+  "id": 1939,
+  "kata": "名簿",
+  "baca": "めいぼ",
+  "arti": "daftar nama",
+  "tema": "pekerjaan & kantor",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "meibo"
+ },
+ {
+  "id": 1940,
+  "kata": "スケジュール",
+  "baca": "すけじゅーる",
+  "arti": "jadwal",
+  "tema": "pekerjaan & kantor",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "sukejuuru"
+ },
+ {
+  "id": 1941,
+  "kata": "ミス",
+  "baca": "みす",
+  "arti": "kesalahan",
+  "tema": "pekerjaan & kantor",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "misu"
+ },
+ {
+  "id": 1942,
+  "kata": "トラブル",
+  "baca": "とらぶる",
+  "arti": "masalah",
+  "tema": "pekerjaan & kantor",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "toraburu"
+ },
+ {
+  "id": 1943,
+  "kata": "クレーム",
+  "baca": "くれーむ",
+  "arti": "komplain",
+  "tema": "pekerjaan & kantor",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kureemu"
+ },
+ {
+  "id": 1944,
+  "kata": "お辞儀",
+  "baca": "おじぎ",
+  "arti": "membungkuk hormat",
+  "tema": "pekerjaan & kantor",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "ojigi"
+ },
+ {
+  "id": 1945,
+  "kata": "敬語",
+  "baca": "けいご",
+  "arti": "bahasa hormat",
+  "tema": "pekerjaan & kantor",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "keigo"
+ },
+ {
+  "id": 1946,
+  "kata": "学問",
+  "baca": "がくもん",
+  "arti": "ilmu pengetahuan",
+  "tema": "sekolah & belajar",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "gakumon"
+ },
+ {
+  "id": 1947,
+  "kata": "学習",
+  "baca": "がくしゅう",
+  "arti": "pembelajaran",
+  "tema": "sekolah & belajar",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "gakushuu"
+ },
+ {
+  "id": 1948,
+  "kata": "教師",
+  "baca": "きょうし",
+  "arti": "guru (sebutan profesi)",
+  "tema": "sekolah & belajar",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kyoushi"
+ },
+ {
+  "id": 1949,
+  "kata": "教授",
+  "baca": "きょうじゅ",
+  "arti": "profesor",
+  "tema": "sekolah & belajar",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kyouju"
+ },
+ {
+  "id": 1950,
+  "kata": "生徒",
+  "baca": "せいと",
+  "arti": "murid",
+  "tema": "sekolah & belajar",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "seito"
+ },
+ {
+  "id": 1951,
+  "kata": "児童",
+  "baca": "じどう",
+  "arti": "anak sekolah dasar",
+  "tema": "sekolah & belajar",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "jidou"
+ },
+ {
+  "id": 1952,
+  "kata": "幼稚園",
+  "baca": "ようちえん",
+  "arti": "TK",
+  "tema": "sekolah & belajar",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "youchien"
+ },
+ {
+  "id": 1953,
+  "kata": "保育園",
+  "baca": "ほいくえん",
+  "arti": "penitipan anak; PAUD",
+  "tema": "sekolah & belajar",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "hoikuen"
+ },
+ {
+  "id": 1954,
+  "kata": "大学院",
+  "baca": "だいがくいん",
+  "arti": "pascasarjana",
+  "tema": "sekolah & belajar",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "daigakuin"
+ },
+ {
+  "id": 1955,
+  "kata": "学部",
+  "baca": "がくぶ",
+  "arti": "fakultas",
+  "tema": "sekolah & belajar",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "gakubu"
+ },
+ {
+  "id": 1956,
+  "kata": "学科",
+  "baca": "がっか",
+  "arti": "jurusan",
+  "tema": "sekolah & belajar",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "gakka"
+ },
+ {
+  "id": 1957,
+  "kata": "科目",
+  "baca": "かもく",
+  "arti": "mata pelajaran",
+  "tema": "sekolah & belajar",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kamoku"
+ },
+ {
+  "id": 1958,
+  "kata": "時間割",
+  "baca": "じかんわり",
+  "arti": "jadwal pelajaran",
+  "tema": "sekolah & belajar",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "jikanwari"
+ },
+ {
+  "id": 1959,
+  "kata": "出席",
+  "baca": "しゅっせき",
+  "arti": "kehadiran",
+  "tema": "sekolah & belajar",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "shusseki"
+ },
+ {
+  "id": 1960,
+  "kata": "欠席",
+  "baca": "けっせき",
+  "arti": "ketidakhadiran",
+  "tema": "sekolah & belajar",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kesseki"
+ },
+ {
+  "id": 1961,
+  "kata": "提出",
+  "baca": "ていしゅつ",
+  "arti": "pengumpulan (tugas)",
+  "tema": "sekolah & belajar",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "teishutsu"
+ },
+ {
+  "id": 1962,
+  "kata": "課題",
+  "baca": "かだい",
+  "arti": "tugas; PR",
+  "tema": "sekolah & belajar",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kadai"
+ },
+ {
+  "id": 1963,
+  "kata": "練習問題",
+  "baca": "れんしゅうもんだい",
+  "arti": "soal latihan",
+  "tema": "sekolah & belajar",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "renshuumondai"
+ },
+ {
+  "id": 1964,
+  "kata": "解答",
+  "baca": "かいとう",
+  "arti": "jawaban",
+  "tema": "sekolah & belajar",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kaitou"
+ },
+ {
+  "id": 1965,
+  "kata": "正解",
+  "baca": "せいかい",
+  "arti": "jawaban benar",
+  "tema": "sekolah & belajar",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "seikai"
+ },
+ {
+  "id": 1966,
+  "kata": "採点",
+  "baca": "さいてん",
+  "arti": "penilaian",
+  "tema": "sekolah & belajar",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "saiten"
+ },
+ {
+  "id": 1967,
+  "kata": "満点",
+  "baca": "まんてん",
+  "arti": "nilai penuh",
+  "tema": "sekolah & belajar",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "manten"
+ },
+ {
+  "id": 1968,
+  "kata": "平均",
+  "baca": "へいきん",
+  "arti": "rata-rata",
+  "tema": "sekolah & belajar",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "heikin"
+ },
+ {
+  "id": 1969,
+  "kata": "レベル",
+  "baca": "れべる",
+  "arti": "level",
+  "tema": "sekolah & belajar",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "reberu"
+ },
+ {
+  "id": 1970,
+  "kata": "進歩",
+  "baca": "しんぽ",
+  "arti": "kemajuan",
+  "tema": "sekolah & belajar",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "shinpo"
+ },
+ {
+  "id": 1971,
+  "kata": "上達",
+  "baca": "じょうたつ",
+  "arti": "peningkatan kemampuan",
+  "tema": "sekolah & belajar",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "joutatsu"
+ },
+ {
+  "id": 1972,
+  "kata": "暗記",
+  "baca": "あんき",
+  "arti": "hafalan",
+  "tema": "sekolah & belajar",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "anki"
+ },
+ {
+  "id": 1973,
+  "kata": "理解",
+  "baca": "りかい",
+  "arti": "pemahaman",
+  "tema": "sekolah & belajar",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "rikai"
+ },
+ {
+  "id": 1974,
+  "kata": "翻訳",
+  "baca": "ほんやく",
+  "arti": "penerjemahan (tulis)",
+  "tema": "sekolah & belajar",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "honyaku"
+ },
+ {
+  "id": 1975,
+  "kata": "通訳",
+  "baca": "つうやく",
+  "arti": "juru bahasa (lisan)",
+  "tema": "sekolah & belajar",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "tsuuyaku"
+ },
+ {
+  "id": 1976,
+  "kata": "卒業論文",
+  "baca": "そつぎょうろんぶん",
+  "arti": "skripsi",
+  "tema": "sekolah & belajar",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "sotsugyouronbun"
+ },
+ {
+  "id": 1977,
+  "kata": "奨学金",
+  "baca": "しょうがくきん",
+  "arti": "beasiswa",
+  "tema": "sekolah & belajar",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "shougakukin"
+ },
+ {
+  "id": 1978,
+  "kata": "授業料",
+  "baca": "じゅぎょうりょう",
+  "arti": "biaya kuliah/les",
+  "tema": "sekolah & belajar",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "jugyouryou"
+ },
+ {
+  "id": 1979,
+  "kata": "入学試験",
+  "baca": "にゅうがくしけん",
+  "arti": "ujian masuk",
+  "tema": "sekolah & belajar",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "nyuugakushiken"
+ },
+ {
+  "id": 1980,
+  "kata": "受験",
+  "baca": "じゅけん",
+  "arti": "mengikuti ujian",
+  "tema": "sekolah & belajar",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "juken"
+ },
+ {
+  "id": 1981,
+  "kata": "合格発表",
+  "baca": "ごうかくはっぴょう",
+  "arti": "pengumuman kelulusan",
+  "tema": "sekolah & belajar",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "goukakuhappyou"
+ },
+ {
+  "id": 1982,
+  "kata": "不合格",
+  "baca": "ふごうかく",
+  "arti": "tidak lulus",
+  "tema": "sekolah & belajar",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "fugoukaku"
+ },
+ {
+  "id": 1983,
+  "kata": "卒業生",
+  "baca": "そつぎょうせい",
+  "arti": "lulusan",
+  "tema": "sekolah & belajar",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "sotsugyousei"
+ },
+ {
+  "id": 1984,
+  "kata": "知恵",
+  "baca": "ちえ",
+  "arti": "kebijaksanaan; akal",
+  "tema": "sekolah & belajar",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "chie"
+ },
+ {
+  "id": 1985,
+  "kata": "才能",
+  "baca": "さいのう",
+  "arti": "bakat",
+  "tema": "sekolah & belajar",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "sainou"
+ },
+ {
+  "id": 1986,
+  "kata": "天才",
+  "baca": "てんさい",
+  "arti": "jenius",
+  "tema": "sekolah & belajar",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "tensai"
+ },
+ {
+  "id": 1987,
+  "kata": "苦手",
+  "baca": "にがて",
+  "arti": "tidak mahir; tidak suka",
+  "tema": "sekolah & belajar",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "nigate"
+ },
+ {
+  "id": 1988,
+  "kata": "集中",
+  "baca": "しゅうちゅう",
+  "arti": "konsentrasi",
+  "tema": "sekolah & belajar",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "shuuchuu"
+ },
+ {
+  "id": 1989,
+  "kata": "夢中",
+  "baca": "むちゅう",
+  "arti": "asyik; tergila-gila",
+  "tema": "sekolah & belajar",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "muchuu"
+ },
+ {
+  "id": 1990,
+  "kata": "熱中",
+  "baca": "ねっちゅう",
+  "arti": "tekun; keranjingan",
+  "tema": "sekolah & belajar",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "necchuu"
+ },
+ {
+  "id": 1991,
+  "kata": "目次",
+  "baca": "もくじ",
+  "arti": "daftar isi",
+  "tema": "sekolah & belajar",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "mokuji"
+ },
+ {
+  "id": 1992,
+  "kata": "章",
+  "baca": "しょう",
+  "arti": "bab",
+  "tema": "sekolah & belajar",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "shou"
+ },
+ {
+  "id": 1993,
+  "kata": "例文",
+  "baca": "れいぶん",
+  "arti": "contoh kalimat",
+  "tema": "sekolah & belajar",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "reibun"
+ },
+ {
+  "id": 1994,
+  "kata": "単語",
+  "baca": "たんご",
+  "arti": "kosakata",
+  "tema": "sekolah & belajar",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "tango"
+ },
+ {
+  "id": 1995,
+  "kata": "文字",
+  "baca": "もじ",
+  "arti": "huruf",
+  "tema": "sekolah & belajar",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "moji"
+ },
+ {
+  "id": 1996,
+  "kata": "表現",
+  "baca": "ひょうげん",
+  "arti": "ungkapan",
+  "tema": "sekolah & belajar",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "hyougen"
+ },
+ {
+  "id": 1997,
+  "kata": "会話",
+  "baca": "かいわ",
+  "arti": "percakapan",
+  "tema": "sekolah & belajar",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kaiwa"
+ },
+ {
+  "id": 1998,
+  "kata": "発言",
+  "baca": "はつげん",
+  "arti": "pernyataan; angkat bicara",
+  "tema": "sekolah & belajar",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "hatsugen"
+ },
+ {
+  "id": 1999,
+  "kata": "議論",
+  "baca": "ぎろん",
+  "arti": "perdebatan; diskusi",
+  "tema": "sekolah & belajar",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "giron"
+ },
+ {
+  "id": 2000,
+  "kata": "討論",
+  "baca": "とうろん",
+  "arti": "debat",
+  "tema": "sekolah & belajar",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "touron"
+ },
+ {
+  "id": 2001,
+  "kata": "実験",
+  "baca": "じっけん",
+  "arti": "eksperimen",
+  "tema": "sekolah & belajar",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "jikken"
+ },
+ {
+  "id": 2002,
+  "kata": "調査",
+  "baca": "ちょうさ",
+  "arti": "survei; penelitian",
+  "tema": "sekolah & belajar",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "chousa"
+ },
+ {
+  "id": 2003,
+  "kata": "図表",
+  "baca": "ずひょう",
+  "arti": "tabel dan grafik",
+  "tema": "sekolah & belajar",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "zuhyou"
+ },
+ {
+  "id": 2004,
+  "kata": "グラフ",
+  "baca": "ぐらふ",
+  "arti": "grafik",
+  "tema": "sekolah & belajar",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "gurafu"
+ },
+ {
+  "id": 2005,
+  "kata": "データ",
+  "baca": "でーた",
+  "arti": "data",
+  "tema": "sekolah & belajar",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "deeta"
+ },
+ {
+  "id": 2006,
+  "kata": "パーセント",
+  "baca": "ぱーせんと",
+  "arti": "persen",
+  "tema": "sekolah & belajar",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "paasento"
+ },
+ {
+  "id": 2007,
+  "kata": "割合",
+  "baca": "わりあい",
+  "arti": "proporsi; persentase",
+  "tema": "sekolah & belajar",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "wariai"
+ },
+ {
+  "id": 2008,
+  "kata": "統計",
+  "baca": "とうけい",
+  "arti": "statistik",
+  "tema": "sekolah & belajar",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "toukei"
+ },
+ {
+  "id": 2009,
+  "kata": "基礎",
+  "baca": "きそ",
+  "arti": "dasar",
+  "tema": "sekolah & belajar",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kiso"
+ },
+ {
+  "id": 2010,
+  "kata": "基本",
+  "baca": "きほん",
+  "arti": "pokok; dasar",
+  "tema": "sekolah & belajar",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kihon"
+ },
+ {
+  "id": 2011,
+  "kata": "応用",
+  "baca": "おうよう",
+  "arti": "penerapan",
+  "tema": "sekolah & belajar",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "ouyou"
+ },
+ {
+  "id": 2012,
+  "kata": "理論",
+  "baca": "りろん",
+  "arti": "teori",
+  "tema": "sekolah & belajar",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "riron"
+ },
+ {
+  "id": 2013,
+  "kata": "方針",
+  "baca": "ほうしん",
+  "arti": "kebijakan; arah",
+  "tema": "sekolah & belajar",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "houshin"
+ },
+ {
+  "id": 2014,
+  "kata": "教材",
+  "baca": "きょうざい",
+  "arti": "bahan ajar",
+  "tema": "sekolah & belajar",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kyouzai"
+ },
+ {
+  "id": 2015,
+  "kata": "参考書",
+  "baca": "さんこうしょ",
+  "arti": "buku referensi",
+  "tema": "sekolah & belajar",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "sankousho"
+ },
+ {
+  "id": 2016,
+  "kata": "政府",
+  "baca": "せいふ",
+  "arti": "pemerintah",
+  "tema": "kota & dunia",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "seifu"
+ },
+ {
+  "id": 2017,
+  "kata": "政治家",
+  "baca": "せいじか",
+  "arti": "politisi",
+  "tema": "kota & dunia",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "seijika"
+ },
+ {
+  "id": 2018,
+  "kata": "大統領",
+  "baca": "だいとうりょう",
+  "arti": "presiden",
+  "tema": "kota & dunia",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "daitouryou"
+ },
+ {
+  "id": 2019,
+  "kata": "首相",
+  "baca": "しゅしょう",
+  "arti": "perdana menteri",
+  "tema": "kota & dunia",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "shushou"
+ },
+ {
+  "id": 2020,
+  "kata": "国王",
+  "baca": "こくおう",
+  "arti": "raja",
+  "tema": "kota & dunia",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kokuou"
+ },
+ {
+  "id": 2021,
+  "kata": "国家",
+  "baca": "こっか",
+  "arti": "negara (formal)",
+  "tema": "kota & dunia",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kokka"
+ },
+ {
+  "id": 2022,
+  "kata": "国民",
+  "baca": "こくみん",
+  "arti": "warga negara",
+  "tema": "kota & dunia",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kokumin"
+ },
+ {
+  "id": 2023,
+  "kata": "市民",
+  "baca": "しみん",
+  "arti": "warga kota",
+  "tema": "kota & dunia",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "shimin"
+ },
+ {
+  "id": 2024,
+  "kata": "住民",
+  "baca": "じゅうみん",
+  "arti": "penduduk",
+  "tema": "kota & dunia",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "juumin"
+ },
+ {
+  "id": 2025,
+  "kata": "人種",
+  "baca": "じんしゅ",
+  "arti": "ras",
+  "tema": "kota & dunia",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "jinshu"
+ },
+ {
+  "id": 2026,
+  "kata": "宗教",
+  "baca": "しゅうきょう",
+  "arti": "agama",
+  "tema": "kota & dunia",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "shuukyou"
+ },
+ {
+  "id": 2027,
+  "kata": "選挙",
+  "baca": "せんきょ",
+  "arti": "pemilu",
+  "tema": "kota & dunia",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "senkyo"
+ },
+ {
+  "id": 2028,
+  "kata": "投票",
+  "baca": "とうひょう",
+  "arti": "pemungutan suara",
+  "tema": "kota & dunia",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "touhyou"
+ },
+ {
+  "id": 2029,
+  "kata": "憲法",
+  "baca": "けんぽう",
+  "arti": "undang-undang dasar",
+  "tema": "kota & dunia",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kenpou"
+ },
+ {
+  "id": 2030,
+  "kata": "制度",
+  "baca": "せいど",
+  "arti": "sistem; tatanan",
+  "tema": "kota & dunia",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "seido"
+ },
+ {
+  "id": 2031,
+  "kata": "政策",
+  "baca": "せいさく",
+  "arti": "kebijakan",
+  "tema": "kota & dunia",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "seisaku"
+ },
+ {
+  "id": 2032,
+  "kata": "行政",
+  "baca": "ぎょうせい",
+  "arti": "administrasi pemerintahan",
+  "tema": "kota & dunia",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "gyousei"
+ },
+ {
+  "id": 2033,
+  "kata": "役所",
+  "baca": "やくしょ",
+  "arti": "kantor pemerintahan",
+  "tema": "kota & dunia",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "yakusho"
+ },
+ {
+  "id": 2034,
+  "kata": "大臣",
+  "baca": "だいじん",
+  "arti": "menteri",
+  "tema": "kota & dunia",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "daijin"
+ },
+ {
+  "id": 2035,
+  "kata": "軍隊",
+  "baca": "ぐんたい",
+  "arti": "militer",
+  "tema": "kota & dunia",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "guntai"
+ },
+ {
+  "id": 2036,
+  "kata": "事件",
+  "baca": "じけん",
+  "arti": "kasus; insiden",
+  "tema": "kota & dunia",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "jiken"
+ },
+ {
+  "id": 2037,
+  "kata": "犯罪",
+  "baca": "はんざい",
+  "arti": "kejahatan",
+  "tema": "kota & dunia",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "hanzai"
+ },
+ {
+  "id": 2038,
+  "kata": "犯人",
+  "baca": "はんにん",
+  "arti": "pelaku",
+  "tema": "kota & dunia",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "hannin"
+ },
+ {
+  "id": 2039,
+  "kata": "逮捕",
+  "baca": "たいほ",
+  "arti": "penangkapan",
+  "tema": "kota & dunia",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "taiho"
+ },
+ {
+  "id": 2040,
+  "kata": "裁判",
+  "baca": "さいばん",
+  "arti": "pengadilan",
+  "tema": "kota & dunia",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "saiban"
+ },
+ {
+  "id": 2041,
+  "kata": "罰",
+  "baca": "ばつ",
+  "arti": "hukuman",
+  "tema": "kota & dunia",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "batsu"
+ },
+ {
+  "id": 2042,
+  "kata": "罰金",
+  "baca": "ばっきん",
+  "arti": "denda",
+  "tema": "kota & dunia",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "bakkin"
+ },
+ {
+  "id": 2043,
+  "kata": "被害",
+  "baca": "ひがい",
+  "arti": "kerugian; korban",
+  "tema": "kota & dunia",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "higai"
+ },
+ {
+  "id": 2044,
+  "kata": "被害者",
+  "baca": "ひがいしゃ",
+  "arti": "korban",
+  "tema": "kota & dunia",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "higaisha"
+ },
+ {
+  "id": 2045,
+  "kata": "詐欺",
+  "baca": "さぎ",
+  "arti": "penipuan",
+  "tema": "kota & dunia",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "sagi"
+ },
+ {
+  "id": 2046,
+  "kata": "盗難",
+  "baca": "とうなん",
+  "arti": "pencurian",
+  "tema": "kota & dunia",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "tounan"
+ },
+ {
+  "id": 2047,
+  "kata": "火災",
+  "baca": "かさい",
+  "arti": "kebakaran",
+  "tema": "kota & dunia",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kasai"
+ },
+ {
+  "id": 2048,
+  "kata": "災害",
+  "baca": "さいがい",
+  "arti": "bencana",
+  "tema": "kota & dunia",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "saigai"
+ },
+ {
+  "id": 2049,
+  "kata": "津波",
+  "baca": "つなみ",
+  "arti": "tsunami",
+  "tema": "kota & dunia",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "tsunami"
+ },
+ {
+  "id": 2050,
+  "kata": "洪水",
+  "baca": "こうずい",
+  "arti": "banjir",
+  "tema": "kota & dunia",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kouzui"
+ },
+ {
+  "id": 2051,
+  "kata": "噴火",
+  "baca": "ふんか",
+  "arti": "letusan gunung",
+  "tema": "kota & dunia",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "funka"
+ },
+ {
+  "id": 2052,
+  "kata": "救急車",
+  "baca": "きゅうきゅうしゃ",
+  "arti": "ambulans",
+  "tema": "kota & dunia",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kyuukyuusha"
+ },
+ {
+  "id": 2053,
+  "kata": "消防車",
+  "baca": "しょうぼうしゃ",
+  "arti": "mobil pemadam",
+  "tema": "kota & dunia",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "shoubousha"
+ },
+ {
+  "id": 2054,
+  "kata": "消防士",
+  "baca": "しょうぼうし",
+  "arti": "pemadam kebakaran",
+  "tema": "kota & dunia",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "shouboushi"
+ },
+ {
+  "id": 2055,
+  "kata": "報道",
+  "baca": "ほうどう",
+  "arti": "pemberitaan",
+  "tema": "kota & dunia",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "houdou"
+ },
+ {
+  "id": 2056,
+  "kata": "記者",
+  "baca": "きしゃ",
+  "arti": "wartawan",
+  "tema": "kota & dunia",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kisha"
+ },
+ {
+  "id": 2057,
+  "kata": "記事",
+  "baca": "きじ",
+  "arti": "artikel berita",
+  "tema": "kota & dunia",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kiji"
+ },
+ {
+  "id": 2058,
+  "kata": "放送",
+  "baca": "ほうそう",
+  "arti": "siaran",
+  "tema": "kota & dunia",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "housou"
+ },
+ {
+  "id": 2059,
+  "kata": "番組",
+  "baca": "ばんぐみ",
+  "arti": "acara (TV/radio)",
+  "tema": "kota & dunia",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "bangumi"
+ },
+ {
+  "id": 2060,
+  "kata": "広告",
+  "baca": "こうこく",
+  "arti": "iklan",
+  "tema": "kota & dunia",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "koukoku"
+ },
+ {
+  "id": 2061,
+  "kata": "インターネット",
+  "baca": "いんたーねっと",
+  "arti": "internet",
+  "tema": "kota & dunia",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "intaanetto"
+ },
+ {
+  "id": 2062,
+  "kata": "ホームページ",
+  "baca": "ほーむぺーじ",
+  "arti": "situs web",
+  "tema": "kota & dunia",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "hoomupeeji"
+ },
+ {
+  "id": 2063,
+  "kata": "メール",
+  "baca": "めーる",
+  "arti": "surel",
+  "tema": "kota & dunia",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "meeru"
+ },
+ {
+  "id": 2064,
+  "kata": "スマートフォン",
+  "baca": "すまーとふぉん",
+  "arti": "ponsel pintar",
+  "tema": "kota & dunia",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "sumaatofon"
+ },
+ {
+  "id": 2065,
+  "kata": "アプリ",
+  "baca": "あぷり",
+  "arti": "aplikasi",
+  "tema": "kota & dunia",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "apuri"
+ },
+ {
+  "id": 2066,
+  "kata": "パスワード",
+  "baca": "ぱすわーど",
+  "arti": "kata sandi",
+  "tema": "kota & dunia",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "pasuwaado"
+ },
+ {
+  "id": 2067,
+  "kata": "登録",
+  "baca": "とうろく",
+  "arti": "registrasi",
+  "tema": "kota & dunia",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "touroku"
+ },
+ {
+  "id": 2068,
+  "kata": "検索",
+  "baca": "けんさく",
+  "arti": "pencarian",
+  "tema": "kota & dunia",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kensaku"
+ },
+ {
+  "id": 2069,
+  "kata": "国境",
+  "baca": "こっきょう",
+  "arti": "perbatasan negara",
+  "tema": "kota & dunia",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kokkyou"
+ },
+ {
+  "id": 2070,
+  "kata": "大陸",
+  "baca": "たいりく",
+  "arti": "benua",
+  "tema": "kota & dunia",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "tairiku"
+ },
+ {
+  "id": 2071,
+  "kata": "地球",
+  "baca": "ちきゅう",
+  "arti": "bumi",
+  "tema": "kota & dunia",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "chikyuu"
+ },
+ {
+  "id": 2072,
+  "kata": "宇宙",
+  "baca": "うちゅう",
+  "arti": "angkasa luar",
+  "tema": "kota & dunia",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "uchuu"
+ },
+ {
+  "id": 2073,
+  "kata": "環境",
+  "baca": "かんきょう",
+  "arti": "lingkungan",
+  "tema": "kota & dunia",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kankyou"
+ },
+ {
+  "id": 2074,
+  "kata": "公害",
+  "baca": "こうがい",
+  "arti": "pencemaran",
+  "tema": "kota & dunia",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kougai"
+ },
+ {
+  "id": 2075,
+  "kata": "汚染",
+  "baca": "おせん",
+  "arti": "polusi",
+  "tema": "kota & dunia",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "osen"
+ },
+ {
+  "id": 2076,
+  "kata": "温暖化",
+  "baca": "おんだんか",
+  "arti": "pemanasan global",
+  "tema": "kota & dunia",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "ondanka"
+ },
+ {
+  "id": 2077,
+  "kata": "資源",
+  "baca": "しげん",
+  "arti": "sumber daya",
+  "tema": "kota & dunia",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "shigen"
+ },
+ {
+  "id": 2078,
+  "kata": "エネルギー",
+  "baca": "えねるぎー",
+  "arti": "energi",
+  "tema": "kota & dunia",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "enerugii"
+ },
+ {
+  "id": 2079,
+  "kata": "電力",
+  "baca": "でんりょく",
+  "arti": "listrik; daya",
+  "tema": "kota & dunia",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "denryoku"
+ },
+ {
+  "id": 2080,
+  "kata": "石油",
+  "baca": "せきゆ",
+  "arti": "minyak bumi",
+  "tema": "kota & dunia",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "sekiyu"
+ },
+ {
+  "id": 2081,
+  "kata": "農業",
+  "baca": "のうぎょう",
+  "arti": "pertanian",
+  "tema": "kota & dunia",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "nougyou"
+ },
+ {
+  "id": 2082,
+  "kata": "漁業",
+  "baca": "ぎょぎょう",
+  "arti": "perikanan",
+  "tema": "kota & dunia",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "gyogyou"
+ },
+ {
+  "id": 2083,
+  "kata": "工業",
+  "baca": "こうぎょう",
+  "arti": "perindustrian",
+  "tema": "kota & dunia",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kougyou"
+ },
+ {
+  "id": 2084,
+  "kata": "商業",
+  "baca": "しょうぎょう",
+  "arti": "perdagangan",
+  "tema": "kota & dunia",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "shougyou"
+ },
+ {
+  "id": 2085,
+  "kata": "景気",
+  "baca": "けいき",
+  "arti": "kondisi ekonomi",
+  "tema": "kota & dunia",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "keiki"
+ },
+ {
+  "id": 2086,
+  "kata": "不景気",
+  "baca": "ふけいき",
+  "arti": "resesi; lesu",
+  "tema": "kota & dunia",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "fukeiki"
+ },
+ {
+  "id": 2087,
+  "kata": "物価",
+  "baca": "ぶっか",
+  "arti": "harga barang",
+  "tema": "kota & dunia",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "bukka"
+ },
+ {
+  "id": 2088,
+  "kata": "株",
+  "baca": "かぶ",
+  "arti": "saham",
+  "tema": "kota & dunia",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kabu"
+ },
+ {
+  "id": 2089,
+  "kata": "口座",
+  "baca": "こうざ",
+  "arti": "rekening",
+  "tema": "kota & dunia",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kouza"
+ },
+ {
+  "id": 2090,
+  "kata": "両替",
+  "baca": "りょうがえ",
+  "arti": "penukaran uang",
+  "tema": "kota & dunia",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "ryougae"
+ },
+ {
+  "id": 2091,
+  "kata": "送金",
+  "baca": "そうきん",
+  "arti": "pengiriman uang",
+  "tema": "kota & dunia",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "soukin"
+ },
+ {
+  "id": 2092,
+  "kata": "借金",
+  "baca": "しゃっきん",
+  "arti": "utang",
+  "tema": "kota & dunia",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "shakkin"
+ },
+ {
+  "id": 2093,
+  "kata": "都会",
+  "baca": "とかい",
+  "arti": "perkotaan",
+  "tema": "kota & dunia",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "tokai"
+ },
+ {
+  "id": 2094,
+  "kata": "都市",
+  "baca": "とし",
+  "arti": "kota (besar)",
+  "tema": "kota & dunia",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "toshi"
+ },
+ {
+  "id": 2095,
+  "kata": "地方",
+  "baca": "ちほう",
+  "arti": "daerah",
+  "tema": "kota & dunia",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "chihou"
+ },
+ {
+  "id": 2096,
+  "kata": "地域",
+  "baca": "ちいき",
+  "arti": "wilayah",
+  "tema": "kota & dunia",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "chiiki"
+ },
+ {
+  "id": 2097,
+  "kata": "故郷",
+  "baca": "ふるさと",
+  "arti": "kampung halaman",
+  "tema": "kota & dunia",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "furusato"
+ },
+ {
+  "id": 2098,
+  "kata": "首都",
+  "baca": "しゅと",
+  "arti": "ibu kota",
+  "tema": "kota & dunia",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "shuto"
+ },
+ {
+  "id": 2099,
+  "kata": "設備",
+  "baca": "せつび",
+  "arti": "perlengkapan; instalasi",
+  "tema": "kota & dunia",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "setsubi"
+ },
+ {
+  "id": 2100,
+  "kata": "建築",
+  "baca": "けんちく",
+  "arti": "arsitektur; pembangunan",
+  "tema": "kota & dunia",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kenchiku"
+ },
+ {
+  "id": 2101,
+  "kata": "建設",
+  "baca": "けんせつ",
+  "arti": "konstruksi",
+  "tema": "kota & dunia",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kensetsu"
+ },
+ {
+  "id": 2102,
+  "kata": "工事",
+  "baca": "こうじ",
+  "arti": "pekerjaan konstruksi",
+  "tema": "kota & dunia",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kouji"
+ },
+ {
+  "id": 2103,
+  "kata": "看板",
+  "baca": "かんばん",
+  "arti": "papan nama; plang",
+  "tema": "kota & dunia",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kanban"
+ },
+ {
+  "id": 2104,
+  "kata": "広場",
+  "baca": "ひろば",
+  "arti": "alun-alun",
+  "tema": "kota & dunia",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "hiroba"
+ },
+ {
+  "id": 2105,
+  "kata": "横断歩道",
+  "baca": "おうだんほどう",
+  "arti": "zebra cross",
+  "tema": "kota & dunia",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "oudanhodou"
+ },
+ {
+  "id": 2106,
+  "kata": "歩道",
+  "baca": "ほどう",
+  "arti": "trotoar",
+  "tema": "kota & dunia",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "hodou"
+ },
+ {
+  "id": 2107,
+  "kata": "車道",
+  "baca": "しゃどう",
+  "arti": "jalur kendaraan",
+  "tema": "kota & dunia",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "shadou"
+ },
+ {
+  "id": 2108,
+  "kata": "坂",
+  "baca": "さか",
+  "arti": "tanjakan",
+  "tema": "kota & dunia",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "saka"
+ },
+ {
+  "id": 2109,
+  "kata": "トンネル",
+  "baca": "とんねる",
+  "arti": "terowongan",
+  "tema": "kota & dunia",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "tonneru"
+ },
+ {
+  "id": 2110,
+  "kata": "地下",
+  "baca": "ちか",
+  "arti": "bawah tanah",
+  "tema": "kota & dunia",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "chika"
+ },
+ {
+  "id": 2111,
+  "kata": "屋上",
+  "baca": "おくじょう",
+  "arti": "atap gedung",
+  "tema": "kota & dunia",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "okujou"
+ },
+ {
+  "id": 2112,
+  "kata": "ビル",
+  "baca": "びる",
+  "arti": "gedung",
+  "tema": "kota & dunia",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "biru"
+ },
+ {
+  "id": 2113,
+  "kata": "マンション",
+  "baca": "まんしょん",
+  "arti": "apartemen (mewah)",
+  "tema": "kota & dunia",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "manshon"
+ },
+ {
+  "id": 2114,
+  "kata": "寮",
+  "baca": "りょう",
+  "arti": "asrama",
+  "tema": "kota & dunia",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "ryou"
+ },
+ {
+  "id": 2115,
+  "kata": "海外",
+  "baca": "かいがい",
+  "arti": "luar negeri",
+  "tema": "kota & dunia",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kaigai"
+ },
+ {
+  "id": 2116,
+  "kata": "国内",
+  "baca": "こくない",
+  "arti": "dalam negeri",
+  "tema": "kota & dunia",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kokunai"
+ },
+ {
+  "id": 2117,
+  "kata": "観光",
+  "baca": "かんこう",
+  "arti": "pariwisata",
+  "tema": "kota & dunia",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kankou"
+ },
+ {
+  "id": 2118,
+  "kata": "観光客",
+  "baca": "かんこうきゃく",
+  "arti": "wisatawan",
+  "tema": "kota & dunia",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kankoukyaku"
+ },
+ {
+  "id": 2119,
+  "kata": "名所",
+  "baca": "めいしょ",
+  "arti": "tempat terkenal",
+  "tema": "kota & dunia",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "meisho"
+ },
+ {
+  "id": 2120,
+  "kata": "温泉",
+  "baca": "おんせん",
+  "arti": "pemandian air panas",
+  "tema": "kota & dunia",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "onsen"
+ },
+ {
+  "id": 2121,
+  "kata": "自然",
+  "baca": "しぜん",
+  "arti": "alam",
+  "tema": "alam & musim",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "shizen"
+ },
+ {
+  "id": 2122,
+  "kata": "風景",
+  "baca": "ふうけい",
+  "arti": "pemandangan",
+  "tema": "alam & musim",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "fuukei"
+ },
+ {
+  "id": 2123,
+  "kata": "気候",
+  "baca": "きこう",
+  "arti": "iklim",
+  "tema": "alam & musim",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kikou"
+ },
+ {
+  "id": 2124,
+  "kata": "気圧",
+  "baca": "きあつ",
+  "arti": "tekanan udara",
+  "tema": "alam & musim",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kiatsu"
+ },
+ {
+  "id": 2125,
+  "kata": "湿度",
+  "baca": "しつど",
+  "arti": "kelembapan",
+  "tema": "alam & musim",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "shitsudo"
+ },
+ {
+  "id": 2126,
+  "kata": "梅雨",
+  "baca": "つゆ",
+  "arti": "musim hujan (Jepang)",
+  "tema": "alam & musim",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "tsuyu"
+ },
+ {
+  "id": 2127,
+  "kata": "夕立",
+  "baca": "ゆうだち",
+  "arti": "hujan deras sore",
+  "tema": "alam & musim",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "yuudachi"
+ },
+ {
+  "id": 2128,
+  "kata": "雷",
+  "baca": "かみなり",
+  "arti": "petir",
+  "tema": "alam & musim",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kaminari"
+ },
+ {
+  "id": 2129,
+  "kata": "虹",
+  "baca": "にじ",
+  "arti": "pelangi",
+  "tema": "alam & musim",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "niji"
+ },
+ {
+  "id": 2130,
+  "kata": "霧",
+  "baca": "きり",
+  "arti": "kabut",
+  "tema": "alam & musim",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kiri"
+ },
+ {
+  "id": 2131,
+  "kata": "霜",
+  "baca": "しも",
+  "arti": "embun beku",
+  "tema": "alam & musim",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "shimo"
+ },
+ {
+  "id": 2132,
+  "kata": "氷",
+  "baca": "こおり",
+  "arti": "es",
+  "tema": "alam & musim",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "koori"
+ },
+ {
+  "id": 2133,
+  "kata": "日の出",
+  "baca": "ひので",
+  "arti": "matahari terbit",
+  "tema": "alam & musim",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "hinode"
+ },
+ {
+  "id": 2134,
+  "kata": "日の入り",
+  "baca": "ひのいり",
+  "arti": "matahari terbenam",
+  "tema": "alam & musim",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "hinoiri"
+ },
+ {
+  "id": 2135,
+  "kata": "夕日",
+  "baca": "ゆうひ",
+  "arti": "matahari senja",
+  "tema": "alam & musim",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "yuuhi"
+ },
+ {
+  "id": 2136,
+  "kata": "満月",
+  "baca": "まんげつ",
+  "arti": "bulan purnama",
+  "tema": "alam & musim",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "mangetsu"
+ },
+ {
+  "id": 2137,
+  "kata": "太陽",
+  "baca": "たいよう",
+  "arti": "matahari",
+  "tema": "alam & musim",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "taiyou"
+ },
+ {
+  "id": 2138,
+  "kata": "地面",
+  "baca": "じめん",
+  "arti": "permukaan tanah",
+  "tema": "alam & musim",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "jimen"
+ },
+ {
+  "id": 2139,
+  "kata": "土",
+  "baca": "つち",
+  "arti": "tanah",
+  "tema": "alam & musim",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "tsuchi"
+ },
+ {
+  "id": 2140,
+  "kata": "岩",
+  "baca": "いわ",
+  "arti": "batu karang; cadas",
+  "tema": "alam & musim",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "iwa"
+ },
+ {
+  "id": 2141,
+  "kata": "谷",
+  "baca": "たに",
+  "arti": "lembah",
+  "tema": "alam & musim",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "tani"
+ },
+ {
+  "id": 2142,
+  "kata": "丘",
+  "baca": "おか",
+  "arti": "bukit",
+  "tema": "alam & musim",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "oka"
+ },
+ {
+  "id": 2143,
+  "kata": "野原",
+  "baca": "のはら",
+  "arti": "padang",
+  "tema": "alam & musim",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "nohara"
+ },
+ {
+  "id": 2144,
+  "kata": "畑",
+  "baca": "はたけ",
+  "arti": "ladang",
+  "tema": "alam & musim",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "hatake"
+ },
+ {
+  "id": 2145,
+  "kata": "田んぼ",
+  "baca": "たんぼ",
+  "arti": "sawah",
+  "tema": "alam & musim",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "tanbo"
+ },
+ {
+  "id": 2146,
+  "kata": "牧場",
+  "baca": "ぼくじょう",
+  "arti": "peternakan",
+  "tema": "alam & musim",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "bokujou"
+ },
+ {
+  "id": 2147,
+  "kata": "砂漠",
+  "baca": "さばく",
+  "arti": "gurun",
+  "tema": "alam & musim",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "sabaku"
+ },
+ {
+  "id": 2148,
+  "kata": "波",
+  "baca": "なみ",
+  "arti": "ombak",
+  "tema": "alam & musim",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "nami"
+ },
+ {
+  "id": 2149,
+  "kata": "岸",
+  "baca": "きし",
+  "arti": "tepi; pantai",
+  "tema": "alam & musim",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kishi"
+ },
+ {
+  "id": 2150,
+  "kata": "海岸",
+  "baca": "かいがん",
+  "arti": "pesisir",
+  "tema": "alam & musim",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kaigan"
+ },
+ {
+  "id": 2151,
+  "kata": "陸",
+  "baca": "りく",
+  "arti": "daratan",
+  "tema": "alam & musim",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "riku"
+ },
+ {
+  "id": 2152,
+  "kata": "根",
+  "baca": "ね",
+  "arti": "akar",
+  "tema": "alam & musim",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "ne"
+ },
+ {
+  "id": 2153,
+  "kata": "幹",
+  "baca": "みき",
+  "arti": "batang pohon",
+  "tema": "alam & musim",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "miki"
+ },
+ {
+  "id": 2154,
+  "kata": "芽",
+  "baca": "め",
+  "arti": "tunas",
+  "tema": "alam & musim",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "me"
+ },
+ {
+  "id": 2155,
+  "kata": "稲",
+  "baca": "いね",
+  "arti": "padi",
+  "tema": "alam & musim",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "ine"
+ },
+ {
+  "id": 2156,
+  "kata": "麦",
+  "baca": "むぎ",
+  "arti": "gandum",
+  "tema": "alam & musim",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "mugi"
+ },
+ {
+  "id": 2157,
+  "kata": "豆",
+  "baca": "まめ",
+  "arti": "kacang",
+  "tema": "alam & musim",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "mame"
+ },
+ {
+  "id": 2158,
+  "kata": "桜",
+  "baca": "さくら",
+  "arti": "sakura",
+  "tema": "alam & musim",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "sakura"
+ },
+ {
+  "id": 2159,
+  "kata": "梅",
+  "baca": "うめ",
+  "arti": "plum",
+  "tema": "alam & musim",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "ume"
+ },
+ {
+  "id": 2160,
+  "kata": "松",
+  "baca": "まつ",
+  "arti": "pinus",
+  "tema": "alam & musim",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "matsu"
+ },
+ {
+  "id": 2161,
+  "kata": "竹",
+  "baca": "たけ",
+  "arti": "bambu",
+  "tema": "alam & musim",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "take"
+ },
+ {
+  "id": 2162,
+  "kata": "昆虫",
+  "baca": "こんちゅう",
+  "arti": "serangga",
+  "tema": "alam & musim",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "konchuu"
+ },
+ {
+  "id": 2163,
+  "kata": "蚊",
+  "baca": "か",
+  "arti": "nyamuk",
+  "tema": "alam & musim",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "ka"
+ },
+ {
+  "id": 2164,
+  "kata": "蝶",
+  "baca": "ちょう",
+  "arti": "kupu-kupu",
+  "tema": "alam & musim",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "chou"
+ },
+ {
+  "id": 2165,
+  "kata": "蟻",
+  "baca": "あり",
+  "arti": "semut",
+  "tema": "alam & musim",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "ari"
+ },
+ {
+  "id": 2166,
+  "kata": "蜂",
+  "baca": "はち",
+  "arti": "lebah",
+  "tema": "alam & musim",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "hachi"
+ },
+ {
+  "id": 2167,
+  "kata": "兎",
+  "baca": "うさぎ",
+  "arti": "kelinci",
+  "tema": "alam & musim",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "usagi"
+ },
+ {
+  "id": 2168,
+  "kata": "鼠",
+  "baca": "ねずみ",
+  "arti": "tikus",
+  "tema": "alam & musim",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "nezumi"
+ },
+ {
+  "id": 2169,
+  "kata": "猿",
+  "baca": "さる",
+  "arti": "monyet",
+  "tema": "alam & musim",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "saru"
+ },
+ {
+  "id": 2170,
+  "kata": "熊",
+  "baca": "くま",
+  "arti": "beruang",
+  "tema": "alam & musim",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kuma"
+ },
+ {
+  "id": 2171,
+  "kata": "象",
+  "baca": "ぞう",
+  "arti": "gajah",
+  "tema": "alam & musim",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "zou"
+ },
+ {
+  "id": 2172,
+  "kata": "羊",
+  "baca": "ひつじ",
+  "arti": "domba",
+  "tema": "alam & musim",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "hitsuji"
+ },
+ {
+  "id": 2173,
+  "kata": "鶏",
+  "baca": "にわとり",
+  "arti": "ayam",
+  "tema": "alam & musim",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "niwatori"
+ },
+ {
+  "id": 2174,
+  "kata": "蛇",
+  "baca": "へび",
+  "arti": "ular",
+  "tema": "alam & musim",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "hebi"
+ },
+ {
+  "id": 2175,
+  "kata": "亀",
+  "baca": "かめ",
+  "arti": "kura-kura",
+  "tema": "alam & musim",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kame"
+ },
+ {
+  "id": 2176,
+  "kata": "交通",
+  "baca": "こうつう",
+  "arti": "lalu lintas",
+  "tema": "transportasi",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "koutsuu"
+ },
+ {
+  "id": 2177,
+  "kata": "交通事故",
+  "baca": "こうつうじこ",
+  "arti": "kecelakaan lalu lintas",
+  "tema": "transportasi",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "koutsuujiko"
+ },
+ {
+  "id": 2178,
+  "kata": "交通費",
+  "baca": "こうつうひ",
+  "arti": "ongkos transportasi",
+  "tema": "transportasi",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "koutsuuhi"
+ },
+ {
+  "id": 2179,
+  "kata": "運賃",
+  "baca": "うんちん",
+  "arti": "tarif (angkutan)",
+  "tema": "transportasi",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "unchin"
+ },
+ {
+  "id": 2180,
+  "kata": "定期券",
+  "baca": "ていきけん",
+  "arti": "tiket langganan",
+  "tema": "transportasi",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "teikiken"
+ },
+ {
+  "id": 2181,
+  "kata": "片道",
+  "baca": "かたみち",
+  "arti": "sekali jalan",
+  "tema": "transportasi",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "katamichi"
+ },
+ {
+  "id": 2182,
+  "kata": "往復",
+  "baca": "おうふく",
+  "arti": "pulang pergi",
+  "tema": "transportasi",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "oufuku"
+ },
+ {
+  "id": 2183,
+  "kata": "乗車",
+  "baca": "じょうしゃ",
+  "arti": "naik kendaraan",
+  "tema": "transportasi",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "jousha"
+ },
+ {
+  "id": 2184,
+  "kata": "下車",
+  "baca": "げしゃ",
+  "arti": "turun kendaraan",
+  "tema": "transportasi",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "gesha"
+ },
+ {
+  "id": 2185,
+  "kata": "乗客",
+  "baca": "じょうきゃく",
+  "arti": "penumpang",
+  "tema": "transportasi",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "joukyaku"
+ },
+ {
+  "id": 2186,
+  "kata": "満員",
+  "baca": "まんいん",
+  "arti": "penuh sesak",
+  "tema": "transportasi",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "man-in"
+ },
+ {
+  "id": 2187,
+  "kata": "満員電車",
+  "baca": "まんいんでんしゃ",
+  "arti": "kereta penuh sesak",
+  "tema": "transportasi",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "man-indensha"
+ },
+ {
+  "id": 2188,
+  "kata": "急行",
+  "baca": "きゅうこう",
+  "arti": "kereta ekspres",
+  "tema": "transportasi",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kyuukou"
+ },
+ {
+  "id": 2189,
+  "kata": "特急",
+  "baca": "とっきゅう",
+  "arti": "ekspres terbatas",
+  "tema": "transportasi",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "tokkyuu"
+ },
+ {
+  "id": 2190,
+  "kata": "各駅停車",
+  "baca": "かくえきていしゃ",
+  "arti": "kereta berhenti tiap stasiun",
+  "tema": "transportasi",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kakuekiteisha"
+ },
+ {
+  "id": 2191,
+  "kata": "終電",
+  "baca": "しゅうでん",
+  "arti": "kereta terakhir",
+  "tema": "transportasi",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "shuuden"
+ },
+ {
+  "id": 2192,
+  "kata": "始発",
+  "baca": "しはつ",
+  "arti": "keberangkatan pertama",
+  "tema": "transportasi",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "shihatsu"
+ },
+ {
+  "id": 2193,
+  "kata": "時刻表",
+  "baca": "じこくひょう",
+  "arti": "jadwal keberangkatan",
+  "tema": "transportasi",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "jikokuhyou"
+ },
+ {
+  "id": 2194,
+  "kata": "改札口",
+  "baca": "かいさつぐち",
+  "arti": "gerbang tiket",
+  "tema": "transportasi",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kaisatsuguchi"
+ },
+ {
+  "id": 2195,
+  "kata": "ホーム",
+  "baca": "ほーむ",
+  "arti": "peron",
+  "tema": "transportasi",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "hoomu"
+ },
+ {
+  "id": 2196,
+  "kata": "線路",
+  "baca": "せんろ",
+  "arti": "rel",
+  "tema": "transportasi",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "senro"
+ },
+ {
+  "id": 2197,
+  "kata": "路線",
+  "baca": "ろせん",
+  "arti": "jalur; rute",
+  "tema": "transportasi",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "rosen"
+ },
+ {
+  "id": 2198,
+  "kata": "遅延",
+  "baca": "ちえん",
+  "arti": "keterlambatan",
+  "tema": "transportasi",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "chien"
+ },
+ {
+  "id": 2199,
+  "kata": "運休",
+  "baca": "うんきゅう",
+  "arti": "tidak beroperasi",
+  "tema": "transportasi",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "unkyuu"
+ },
+ {
+  "id": 2200,
+  "kata": "渋滞",
+  "baca": "じゅうたい",
+  "arti": "kemacetan",
+  "tema": "transportasi",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "juutai"
+ },
+ {
+  "id": 2201,
+  "kata": "駐車",
+  "baca": "ちゅうしゃ",
+  "arti": "parkir",
+  "tema": "transportasi",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "chuusha"
+ },
+ {
+  "id": 2202,
+  "kata": "駐輪場",
+  "baca": "ちゅうりんじょう",
+  "arti": "parkiran sepeda",
+  "tema": "transportasi",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "chuurinjou"
+ },
+ {
+  "id": 2203,
+  "kata": "ガソリン",
+  "baca": "がそりん",
+  "arti": "bensin",
+  "tema": "transportasi",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "gasorin"
+ },
+ {
+  "id": 2204,
+  "kata": "運転免許",
+  "baca": "うんてんめんきょ",
+  "arti": "SIM",
+  "tema": "transportasi",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "untenmenkyo"
+ },
+ {
+  "id": 2205,
+  "kata": "横断",
+  "baca": "おうだん",
+  "arti": "menyeberang",
+  "tema": "transportasi",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "oudan"
+ },
+ {
+  "id": 2206,
+  "kata": "通行止め",
+  "baca": "つうこうどめ",
+  "arti": "jalan ditutup",
+  "tema": "transportasi",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "tsuukoudome"
+ },
+ {
+  "id": 2207,
+  "kata": "一方通行",
+  "baca": "いっぽうつうこう",
+  "arti": "satu arah",
+  "tema": "transportasi",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "ippoutsuukou"
+ },
+ {
+  "id": 2208,
+  "kata": "スピード",
+  "baca": "すぴーど",
+  "arti": "kecepatan",
+  "tema": "transportasi",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "supiido"
+ },
+ {
+  "id": 2209,
+  "kata": "ヘルメット",
+  "baca": "へるめっと",
+  "arti": "helm",
+  "tema": "transportasi",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "herumetto"
+ },
+ {
+  "id": 2210,
+  "kata": "シートベルト",
+  "baca": "しーとべると",
+  "arti": "sabuk pengaman",
+  "tema": "transportasi",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "shiitoberuto"
+ },
+ {
+  "id": 2211,
+  "kata": "オートバイ",
+  "baca": "おーとばい",
+  "arti": "sepeda motor",
+  "tema": "transportasi",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "ootobai"
+ },
+ {
+  "id": 2212,
+  "kata": "トラック",
+  "baca": "とらっく",
+  "arti": "truk",
+  "tema": "transportasi",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "torakku"
+ },
+ {
+  "id": 2213,
+  "kata": "フェリー",
+  "baca": "ふぇりー",
+  "arti": "feri",
+  "tema": "transportasi",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "ferii"
+ },
+ {
+  "id": 2214,
+  "kata": "健康",
+  "baca": "けんこう",
+  "arti": "kesehatan",
+  "tema": "tubuh & kesehatan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kenkou"
+ },
+ {
+  "id": 2215,
+  "kata": "健康診断",
+  "baca": "けんこうしんだん",
+  "arti": "pemeriksaan kesehatan",
+  "tema": "tubuh & kesehatan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kenkoushindan"
+ },
+ {
+  "id": 2216,
+  "kata": "診察",
+  "baca": "しんさつ",
+  "arti": "pemeriksaan dokter",
+  "tema": "tubuh & kesehatan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "shinsatsu"
+ },
+ {
+  "id": 2217,
+  "kata": "検査",
+  "baca": "けんさ",
+  "arti": "tes; pemeriksaan",
+  "tema": "tubuh & kesehatan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kensa"
+ },
+ {
+  "id": 2218,
+  "kata": "治療",
+  "baca": "ちりょう",
+  "arti": "pengobatan",
+  "tema": "tubuh & kesehatan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "chiryou"
+ },
+ {
+  "id": 2219,
+  "kata": "手術",
+  "baca": "しゅじゅつ",
+  "arti": "operasi",
+  "tema": "tubuh & kesehatan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "shujutsu"
+ },
+ {
+  "id": 2220,
+  "kata": "入院",
+  "baca": "にゅういん",
+  "arti": "rawat inap",
+  "tema": "tubuh & kesehatan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "nyuuin"
+ },
+ {
+  "id": 2221,
+  "kata": "退院",
+  "baca": "たいいん",
+  "arti": "keluar rumah sakit",
+  "tema": "tubuh & kesehatan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "taiin"
+ },
+ {
+  "id": 2222,
+  "kata": "通院",
+  "baca": "つういん",
+  "arti": "berobat jalan",
+  "tema": "tubuh & kesehatan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "tsuuin"
+ },
+ {
+  "id": 2223,
+  "kata": "診察券",
+  "baca": "しんさつけん",
+  "arti": "kartu berobat",
+  "tema": "tubuh & kesehatan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "shinsatsuken"
+ },
+ {
+  "id": 2224,
+  "kata": "保険証",
+  "baca": "ほけんしょう",
+  "arti": "kartu asuransi kesehatan",
+  "tema": "tubuh & kesehatan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "hokenshou"
+ },
+ {
+  "id": 2225,
+  "kata": "内科",
+  "baca": "ないか",
+  "arti": "penyakit dalam",
+  "tema": "tubuh & kesehatan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "naika"
+ },
+ {
+  "id": 2226,
+  "kata": "外科",
+  "baca": "げか",
+  "arti": "bedah",
+  "tema": "tubuh & kesehatan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "geka"
+ },
+ {
+  "id": 2227,
+  "kata": "歯科",
+  "baca": "しか",
+  "arti": "gigi (poli)",
+  "tema": "tubuh & kesehatan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "shika"
+ },
+ {
+  "id": 2228,
+  "kata": "小児科",
+  "baca": "しょうにか",
+  "arti": "anak (poli)",
+  "tema": "tubuh & kesehatan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "shounika"
+ },
+ {
+  "id": 2229,
+  "kata": "患者",
+  "baca": "かんじゃ",
+  "arti": "pasien",
+  "tema": "tubuh & kesehatan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kanja"
+ },
+ {
+  "id": 2230,
+  "kata": "症状",
+  "baca": "しょうじょう",
+  "arti": "gejala",
+  "tema": "tubuh & kesehatan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "shoujou"
+ },
+ {
+  "id": 2231,
+  "kata": "体温計",
+  "baca": "たいおんけい",
+  "arti": "termometer badan",
+  "tema": "tubuh & kesehatan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "taionkei"
+ },
+ {
+  "id": 2232,
+  "kata": "注射",
+  "baca": "ちゅうしゃ",
+  "arti": "suntikan",
+  "tema": "tubuh & kesehatan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "chuusha"
+ },
+ {
+  "id": 2233,
+  "kata": "予防",
+  "baca": "よぼう",
+  "arti": "pencegahan",
+  "tema": "tubuh & kesehatan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "yobou"
+ },
+ {
+  "id": 2234,
+  "kata": "予防接種",
+  "baca": "よぼうせっしゅ",
+  "arti": "vaksinasi",
+  "tema": "tubuh & kesehatan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "yobousesshu"
+ },
+ {
+  "id": 2235,
+  "kata": "インフルエンザ",
+  "baca": "いんふるえんざ",
+  "arti": "influenza",
+  "tema": "tubuh & kesehatan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "infuruenza"
+ },
+ {
+  "id": 2236,
+  "kata": "花粉症",
+  "baca": "かふんしょう",
+  "arti": "alergi serbuk sari",
+  "tema": "tubuh & kesehatan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kafunshou"
+ },
+ {
+  "id": 2237,
+  "kata": "アレルギー",
+  "baca": "あれるぎー",
+  "arti": "alergi",
+  "tema": "tubuh & kesehatan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "arerugii"
+ },
+ {
+  "id": 2238,
+  "kata": "頭痛",
+  "baca": "ずつう",
+  "arti": "sakit kepala",
+  "tema": "tubuh & kesehatan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "zutsuu"
+ },
+ {
+  "id": 2239,
+  "kata": "腹痛",
+  "baca": "ふくつう",
+  "arti": "sakit perut",
+  "tema": "tubuh & kesehatan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "fukutsuu"
+ },
+ {
+  "id": 2240,
+  "kata": "胃",
+  "baca": "い",
+  "arti": "lambung",
+  "tema": "tubuh & kesehatan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "i"
+ },
+ {
+  "id": 2241,
+  "kata": "腸",
+  "baca": "ちょう",
+  "arti": "usus",
+  "tema": "tubuh & kesehatan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "chou"
+ },
+ {
+  "id": 2242,
+  "kata": "肺",
+  "baca": "はい",
+  "arti": "paru-paru",
+  "tema": "tubuh & kesehatan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "hai"
+ },
+ {
+  "id": 2243,
+  "kata": "心臓",
+  "baca": "しんぞう",
+  "arti": "jantung",
+  "tema": "tubuh & kesehatan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "shinzou"
+ },
+ {
+  "id": 2244,
+  "kata": "血",
+  "baca": "ち",
+  "arti": "darah",
+  "tema": "tubuh & kesehatan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "chi"
+ },
+ {
+  "id": 2245,
+  "kata": "血液",
+  "baca": "けつえき",
+  "arti": "darah (medis)",
+  "tema": "tubuh & kesehatan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "ketsueki"
+ },
+ {
+  "id": 2246,
+  "kata": "息",
+  "baca": "いき",
+  "arti": "napas",
+  "tema": "tubuh & kesehatan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "iki"
+ },
+ {
+  "id": 2247,
+  "kata": "くしゃみ",
+  "baca": "くしゃみ",
+  "arti": "bersin",
+  "tema": "tubuh & kesehatan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kushami"
+ },
+ {
+  "id": 2248,
+  "kata": "鼻水",
+  "baca": "はなみず",
+  "arti": "ingus",
+  "tema": "tubuh & kesehatan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "hanamizu"
+ },
+ {
+  "id": 2249,
+  "kata": "汗",
+  "baca": "あせ",
+  "arti": "keringat",
+  "tema": "tubuh & kesehatan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "ase"
+ },
+ {
+  "id": 2250,
+  "kata": "涙",
+  "baca": "なみだ",
+  "arti": "air mata",
+  "tema": "tubuh & kesehatan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "namida"
+ },
+ {
+  "id": 2251,
+  "kata": "傷",
+  "baca": "きず",
+  "arti": "luka",
+  "tema": "tubuh & kesehatan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kizu"
+ },
+ {
+  "id": 2252,
+  "kata": "火傷",
+  "baca": "やけど",
+  "arti": "luka bakar",
+  "tema": "tubuh & kesehatan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "yakedo"
+ },
+ {
+  "id": 2253,
+  "kata": "捻挫",
+  "baca": "ねんざ",
+  "arti": "keseleo",
+  "tema": "tubuh & kesehatan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "nenza"
+ },
+ {
+  "id": 2254,
+  "kata": "湿布",
+  "baca": "しっぷ",
+  "arti": "koyo; kompres",
+  "tema": "tubuh & kesehatan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "shippu"
+ },
+ {
+  "id": 2255,
+  "kata": "包帯",
+  "baca": "ほうたい",
+  "arti": "perban",
+  "tema": "tubuh & kesehatan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "houtai"
+ },
+ {
+  "id": 2256,
+  "kata": "絆創膏",
+  "baca": "ばんそうこう",
+  "arti": "plester luka",
+  "tema": "tubuh & kesehatan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "bansoukou"
+ },
+ {
+  "id": 2257,
+  "kata": "錠剤",
+  "baca": "じょうざい",
+  "arti": "tablet",
+  "tema": "tubuh & kesehatan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "jouzai"
+ },
+ {
+  "id": 2258,
+  "kata": "粉薬",
+  "baca": "こなぐすり",
+  "arti": "obat bubuk",
+  "tema": "tubuh & kesehatan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "konagusuri"
+ },
+ {
+  "id": 2259,
+  "kata": "目薬",
+  "baca": "めぐすり",
+  "arti": "obat tetes mata",
+  "tema": "tubuh & kesehatan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "megusuri"
+ },
+ {
+  "id": 2260,
+  "kata": "副作用",
+  "baca": "ふくさよう",
+  "arti": "efek samping",
+  "tema": "tubuh & kesehatan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "fukusayou"
+ },
+ {
+  "id": 2261,
+  "kata": "処方箋",
+  "baca": "しょほうせん",
+  "arti": "resep dokter",
+  "tema": "tubuh & kesehatan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "shohousen"
+ },
+ {
+  "id": 2262,
+  "kata": "薬局",
+  "baca": "やっきょく",
+  "arti": "apotek",
+  "tema": "tubuh & kesehatan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "yakkyoku"
+ },
+ {
+  "id": 2263,
+  "kata": "ダイエット",
+  "baca": "だいえっと",
+  "arti": "diet",
+  "tema": "tubuh & kesehatan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "daietto"
+ },
+ {
+  "id": 2264,
+  "kata": "運動不足",
+  "baca": "うんどうぶそく",
+  "arti": "kurang gerak",
+  "tema": "tubuh & kesehatan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "undoubusoku"
+ },
+ {
+  "id": 2265,
+  "kata": "ストレス",
+  "baca": "すとれす",
+  "arti": "stres",
+  "tema": "tubuh & kesehatan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "sutoresu"
+ },
+ {
+  "id": 2266,
+  "kata": "疲労",
+  "baca": "ひろう",
+  "arti": "kelelahan",
+  "tema": "tubuh & kesehatan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "hirou"
+ },
+ {
+  "id": 2267,
+  "kata": "回復",
+  "baca": "かいふく",
+  "arti": "pemulihan",
+  "tema": "tubuh & kesehatan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kaifuku"
+ },
+ {
+  "id": 2268,
+  "kata": "休養",
+  "baca": "きゅうよう",
+  "arti": "beristirahat (pemulihan)",
+  "tema": "tubuh & kesehatan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kyuuyou"
+ },
+ {
+  "id": 2269,
+  "kata": "睡眠不足",
+  "baca": "すいみんぶそく",
+  "arti": "kurang tidur",
+  "tema": "tubuh & kesehatan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "suiminbusoku"
+ },
+ {
+  "id": 2270,
+  "kata": "禁煙",
+  "baca": "きんえん",
+  "arti": "dilarang merokok; berhenti merokok",
+  "tema": "tubuh & kesehatan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kin-en"
+ },
+ {
+  "id": 2271,
+  "kata": "二日酔い",
+  "baca": "ふつかよい",
+  "arti": "mabuk kemarin (hangover)",
+  "tema": "tubuh & kesehatan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "futsukayoi"
+ },
+ {
+  "id": 2272,
+  "kata": "命",
+  "baca": "いのち",
+  "arti": "nyawa",
+  "tema": "tubuh & kesehatan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "inochi"
+ },
+ {
+  "id": 2273,
+  "kata": "身体",
+  "baca": "しんたい",
+  "arti": "tubuh (formal)",
+  "tema": "tubuh & kesehatan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "shintai"
+ },
+ {
+  "id": 2274,
+  "kata": "姿勢",
+  "baca": "しせい",
+  "arti": "postur",
+  "tema": "tubuh & kesehatan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "shisei"
+ },
+ {
+  "id": 2275,
+  "kata": "身長",
+  "baca": "しんちょう",
+  "arti": "tinggi badan",
+  "tema": "tubuh & kesehatan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "shinchou"
+ },
+ {
+  "id": 2276,
+  "kata": "体重",
+  "baca": "たいじゅう",
+  "arti": "berat badan",
+  "tema": "tubuh & kesehatan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "taijuu"
+ },
+ {
+  "id": 2277,
+  "kata": "体力",
+  "baca": "たいりょく",
+  "arti": "stamina",
+  "tema": "tubuh & kesehatan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "tairyoku"
+ },
+ {
+  "id": 2278,
+  "kata": "額",
+  "baca": "ひたい",
+  "arti": "dahi",
+  "tema": "tubuh & kesehatan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "hitai"
+ },
+ {
+  "id": 2279,
+  "kata": "頬",
+  "baca": "ほお",
+  "arti": "pipi",
+  "tema": "tubuh & kesehatan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "hoo"
+ },
+ {
+  "id": 2280,
+  "kata": "顎",
+  "baca": "あご",
+  "arti": "dagu; rahang",
+  "tema": "tubuh & kesehatan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "ago"
+ },
+ {
+  "id": 2281,
+  "kata": "唇",
+  "baca": "くちびる",
+  "arti": "bibir",
+  "tema": "tubuh & kesehatan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kuchibiru"
+ },
+ {
+  "id": 2282,
+  "kata": "舌",
+  "baca": "した",
+  "arti": "lidah",
+  "tema": "tubuh & kesehatan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "shita"
+ },
+ {
+  "id": 2283,
+  "kata": "眉",
+  "baca": "まゆ",
+  "arti": "alis",
+  "tema": "tubuh & kesehatan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "mayu"
+ },
+ {
+  "id": 2284,
+  "kata": "腹",
+  "baca": "はら",
+  "arti": "perut",
+  "tema": "tubuh & kesehatan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "hara"
+ },
+ {
+  "id": 2285,
+  "kata": "尻",
+  "baca": "しり",
+  "arti": "pantat",
+  "tema": "tubuh & kesehatan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "shiri"
+ },
+ {
+  "id": 2286,
+  "kata": "太もも",
+  "baca": "ふともも",
+  "arti": "paha",
+  "tema": "tubuh & kesehatan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "futomomo"
+ },
+ {
+  "id": 2287,
+  "kata": "足首",
+  "baca": "あしくび",
+  "arti": "pergelangan kaki",
+  "tema": "tubuh & kesehatan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "ashikubi"
+ },
+ {
+  "id": 2288,
+  "kata": "手のひら",
+  "baca": "てのひら",
+  "arti": "telapak tangan",
+  "tema": "tubuh & kesehatan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "tenohira"
+ },
+ {
+  "id": 2289,
+  "kata": "糖尿病",
+  "baca": "とうにょうびょう",
+  "arti": "diabetes",
+  "tema": "tubuh & kesehatan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "tounyoubyou"
+ },
+ {
+  "id": 2290,
+  "kata": "癌",
+  "baca": "がん",
+  "arti": "kanker",
+  "tema": "tubuh & kesehatan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "gan"
+ },
+ {
+  "id": 2291,
+  "kata": "障害",
+  "baca": "しょうがい",
+  "arti": "disabilitas; gangguan",
+  "tema": "tubuh & kesehatan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "shougai"
+ },
+ {
+  "id": 2292,
+  "kata": "介護保険",
+  "baca": "かいごほけん",
+  "arti": "asuransi perawatan lansia",
+  "tema": "tubuh & kesehatan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kaigohoken"
+ },
+ {
+  "id": 2293,
+  "kata": "健康的",
+  "baca": "けんこうてき",
+  "arti": "sehat (gaya hidup)",
+  "tema": "tubuh & kesehatan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kenkouteki"
+ },
+ {
+  "id": 2294,
+  "kata": "食品",
+  "baca": "しょくひん",
+  "arti": "bahan makanan",
+  "tema": "makanan & minuman",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "shokuhin"
+ },
+ {
+  "id": 2295,
+  "kata": "食料品",
+  "baca": "しょくりょうひん",
+  "arti": "bahan pangan",
+  "tema": "makanan & minuman",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "shokuryouhin"
+ },
+ {
+  "id": 2296,
+  "kata": "食器",
+  "baca": "しょっき",
+  "arti": "peralatan makan",
+  "tema": "makanan & minuman",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "shokki"
+ },
+ {
+  "id": 2297,
+  "kata": "味噌",
+  "baca": "みそ",
+  "arti": "miso",
+  "tema": "makanan & minuman",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "miso"
+ },
+ {
+  "id": 2298,
+  "kata": "味噌汁",
+  "baca": "みそしる",
+  "arti": "sup miso",
+  "tema": "makanan & minuman",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "misoshiru"
+ },
+ {
+  "id": 2299,
+  "kata": "酢",
+  "baca": "す",
+  "arti": "cuka",
+  "tema": "makanan & minuman",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "su"
+ },
+ {
+  "id": 2300,
+  "kata": "胡椒",
+  "baca": "こしょう",
+  "arti": "merica",
+  "tema": "makanan & minuman",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "koshou"
+ },
+ {
+  "id": 2301,
+  "kata": "ソース",
+  "baca": "そーす",
+  "arti": "saus",
+  "tema": "makanan & minuman",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "soosu"
+ },
+ {
+  "id": 2302,
+  "kata": "揚げ物",
+  "baca": "あげもの",
+  "arti": "gorengan",
+  "tema": "makanan & minuman",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "agemono"
+ },
+ {
+  "id": 2303,
+  "kata": "刺身",
+  "baca": "さしみ",
+  "arti": "sashimi",
+  "tema": "makanan & minuman",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "sashimi"
+ },
+ {
+  "id": 2304,
+  "kata": "寿司",
+  "baca": "すし",
+  "arti": "sushi",
+  "tema": "makanan & minuman",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "sushi"
+ },
+ {
+  "id": 2305,
+  "kata": "丼",
+  "baca": "どんぶり",
+  "arti": "nasi mangkuk",
+  "tema": "makanan & minuman",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "donburi"
+ },
+ {
+  "id": 2306,
+  "kata": "うどん",
+  "baca": "うどん",
+  "arti": "udon",
+  "tema": "makanan & minuman",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "udon"
+ },
+ {
+  "id": 2307,
+  "kata": "そば",
+  "baca": "そば",
+  "arti": "soba",
+  "tema": "makanan & minuman",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "soba"
+ },
+ {
+  "id": 2308,
+  "kata": "餅",
+  "baca": "もち",
+  "arti": "mochi",
+  "tema": "makanan & minuman",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "mochi"
+ },
+ {
+  "id": 2309,
+  "kata": "豆腐",
+  "baca": "とうふ",
+  "arti": "tahu",
+  "tema": "makanan & minuman",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "toufu"
+ },
+ {
+  "id": 2310,
+  "kata": "納豆",
+  "baca": "なっとう",
+  "arti": "natto",
+  "tema": "makanan & minuman",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "nattou"
+ },
+ {
+  "id": 2311,
+  "kata": "漬物",
+  "baca": "つけもの",
+  "arti": "asinan",
+  "tema": "makanan & minuman",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "tsukemono"
+ },
+ {
+  "id": 2312,
+  "kata": "海苔",
+  "baca": "のり",
+  "arti": "nori; rumput laut",
+  "tema": "makanan & minuman",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "nori"
+ },
+ {
+  "id": 2313,
+  "kata": "おにぎり",
+  "baca": "おにぎり",
+  "arti": "nasi kepal",
+  "tema": "makanan & minuman",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "onigiri"
+ },
+ {
+  "id": 2314,
+  "kata": "おかず",
+  "baca": "おかず",
+  "arti": "lauk",
+  "tema": "makanan & minuman",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "okazu"
+ },
+ {
+  "id": 2315,
+  "kata": "材料",
+  "baca": "ざいりょう",
+  "arti": "bahan",
+  "tema": "makanan & minuman",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "zairyou"
+ },
+ {
+  "id": 2316,
+  "kata": "皮",
+  "baca": "かわ",
+  "arti": "kulit",
+  "tema": "makanan & minuman",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kawa"
+ },
+ {
+  "id": 2317,
+  "kata": "缶詰",
+  "baca": "かんづめ",
+  "arti": "makanan kaleng",
+  "tema": "makanan & minuman",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kanzume"
+ },
+ {
+  "id": 2318,
+  "kata": "瓶",
+  "baca": "びん",
+  "arti": "botol kaca",
+  "tema": "makanan & minuman",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "bin"
+ },
+ {
+  "id": 2319,
+  "kata": "缶",
+  "baca": "かん",
+  "arti": "kaleng",
+  "tema": "makanan & minuman",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kan"
+ },
+ {
+  "id": 2320,
+  "kata": "包丁",
+  "baca": "ほうちょう",
+  "arti": "pisau dapur",
+  "tema": "makanan & minuman",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "houchou"
+ },
+ {
+  "id": 2321,
+  "kata": "鍋",
+  "baca": "なべ",
+  "arti": "panci",
+  "tema": "makanan & minuman",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "nabe"
+ },
+ {
+  "id": 2322,
+  "kata": "フライパン",
+  "baca": "ふらいぱん",
+  "arti": "wajan",
+  "tema": "makanan & minuman",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "furaipan"
+ },
+ {
+  "id": 2323,
+  "kata": "炊飯器",
+  "baca": "すいはんき",
+  "arti": "penanak nasi",
+  "tema": "makanan & minuman",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "suihanki"
+ },
+ {
+  "id": 2324,
+  "kata": "電子レンジ",
+  "baca": "でんしれんじ",
+  "arti": "microwave",
+  "tema": "makanan & minuman",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "denshirenji"
+ },
+ {
+  "id": 2325,
+  "kata": "湯",
+  "baca": "ゆ",
+  "arti": "air panas",
+  "tema": "makanan & minuman",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "yu"
+ },
+ {
+  "id": 2326,
+  "kata": "香り",
+  "baca": "かおり",
+  "arti": "aroma",
+  "tema": "makanan & minuman",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kaori"
+ },
+ {
+  "id": 2327,
+  "kata": "味見",
+  "baca": "あじみ",
+  "arti": "mencicipi",
+  "tema": "makanan & minuman",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "ajimi"
+ },
+ {
+  "id": 2328,
+  "kata": "おかわり",
+  "baca": "おかわり",
+  "arti": "tambah (porsi)",
+  "tema": "makanan & minuman",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "okawari"
+ },
+ {
+  "id": 2329,
+  "kata": "ご馳走",
+  "baca": "ごちそう",
+  "arti": "hidangan istimewa; traktiran",
+  "tema": "makanan & minuman",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "gochisou"
+ },
+ {
+  "id": 2330,
+  "kata": "割り勘",
+  "baca": "わりかん",
+  "arti": "patungan",
+  "tema": "makanan & minuman",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "warikan"
+ },
+ {
+  "id": 2331,
+  "kata": "持ち帰り",
+  "baca": "もちかえり",
+  "arti": "bawa pulang",
+  "tema": "makanan & minuman",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "mochikaeri"
+ },
+ {
+  "id": 2332,
+  "kata": "乾杯",
+  "baca": "かんぱい",
+  "arti": "bersulang",
+  "tema": "makanan & minuman",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kanpai"
+ },
+ {
+  "id": 2333,
+  "kata": "住宅",
+  "baca": "じゅうたく",
+  "arti": "perumahan",
+  "tema": "rumah & benda",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "juutaku"
+ },
+ {
+  "id": 2334,
+  "kata": "住まい",
+  "baca": "すまい",
+  "arti": "tempat tinggal",
+  "tema": "rumah & benda",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "sumai"
+ },
+ {
+  "id": 2335,
+  "kata": "一軒家",
+  "baca": "いっけんや",
+  "arti": "rumah tapak",
+  "tema": "rumah & benda",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "ikkenya"
+ },
+ {
+  "id": 2336,
+  "kata": "和室",
+  "baca": "わしつ",
+  "arti": "kamar bergaya Jepang",
+  "tema": "rumah & benda",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "washitsu"
+ },
+ {
+  "id": 2337,
+  "kata": "洋室",
+  "baca": "ようしつ",
+  "arti": "kamar bergaya Barat",
+  "tema": "rumah & benda",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "youshitsu"
+ },
+ {
+  "id": 2338,
+  "kata": "居間",
+  "baca": "いま",
+  "arti": "ruang keluarga",
+  "tema": "rumah & benda",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "ima"
+ },
+ {
+  "id": 2339,
+  "kata": "寝室",
+  "baca": "しんしつ",
+  "arti": "kamar tidur",
+  "tema": "rumah & benda",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "shinshitsu"
+ },
+ {
+  "id": 2340,
+  "kata": "天井",
+  "baca": "てんじょう",
+  "arti": "langit-langit",
+  "tema": "rumah & benda",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "tenjou"
+ },
+ {
+  "id": 2341,
+  "kata": "柱",
+  "baca": "はしら",
+  "arti": "tiang",
+  "tema": "rumah & benda",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "hashira"
+ },
+ {
+  "id": 2342,
+  "kata": "廊下",
+  "baca": "ろうか",
+  "arti": "koridor",
+  "tema": "rumah & benda",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "rouka"
+ },
+ {
+  "id": 2343,
+  "kata": "物置",
+  "baca": "ものおき",
+  "arti": "gudang",
+  "tema": "rumah & benda",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "monooki"
+ },
+ {
+  "id": 2344,
+  "kata": "家具",
+  "baca": "かぐ",
+  "arti": "perabot",
+  "tema": "rumah & benda",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kagu"
+ },
+ {
+  "id": 2345,
+  "kata": "カーテン",
+  "baca": "かーてん",
+  "arti": "gorden",
+  "tema": "rumah & benda",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kaaten"
+ },
+ {
+  "id": 2346,
+  "kata": "絨毯",
+  "baca": "じゅうたん",
+  "arti": "karpet",
+  "tema": "rumah & benda",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "juutan"
+ },
+ {
+  "id": 2347,
+  "kata": "毛布",
+  "baca": "もうふ",
+  "arti": "selimut",
+  "tema": "rumah & benda",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "moufu"
+ },
+ {
+  "id": 2348,
+  "kata": "枕",
+  "baca": "まくら",
+  "arti": "bantal",
+  "tema": "rumah & benda",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "makura"
+ },
+ {
+  "id": 2349,
+  "kata": "座布団",
+  "baca": "ざぶとん",
+  "arti": "bantal duduk",
+  "tema": "rumah & benda",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "zabuton"
+ },
+ {
+  "id": 2350,
+  "kata": "扇風機",
+  "baca": "せんぷうき",
+  "arti": "kipas angin",
+  "tema": "rumah & benda",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "senpuuki"
+ },
+ {
+  "id": 2351,
+  "kata": "暖房",
+  "baca": "だんぼう",
+  "arti": "penghangat ruangan",
+  "tema": "rumah & benda",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "danbou"
+ },
+ {
+  "id": 2352,
+  "kata": "冷房",
+  "baca": "れいぼう",
+  "arti": "pendingin ruangan",
+  "tema": "rumah & benda",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "reibou"
+ },
+ {
+  "id": 2353,
+  "kata": "掃除機",
+  "baca": "そうじき",
+  "arti": "penyedot debu",
+  "tema": "rumah & benda",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "soujiki"
+ },
+ {
+  "id": 2354,
+  "kata": "洗剤",
+  "baca": "せんざい",
+  "arti": "deterjen",
+  "tema": "rumah & benda",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "senzai"
+ },
+ {
+  "id": 2355,
+  "kata": "雑巾",
+  "baca": "ぞうきん",
+  "arti": "kain pel/lap",
+  "tema": "rumah & benda",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "zoukin"
+ },
+ {
+  "id": 2356,
+  "kata": "箒",
+  "baca": "ほうき",
+  "arti": "sapu",
+  "tema": "rumah & benda",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "houki"
+ },
+ {
+  "id": 2357,
+  "kata": "バケツ",
+  "baca": "ばけつ",
+  "arti": "ember",
+  "tema": "rumah & benda",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "baketsu"
+ },
+ {
+  "id": 2358,
+  "kata": "梯子",
+  "baca": "はしご",
+  "arti": "tangga (portabel)",
+  "tema": "rumah & benda",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "hashigo"
+ },
+ {
+  "id": 2359,
+  "kata": "釘",
+  "baca": "くぎ",
+  "arti": "paku",
+  "tema": "rumah & benda",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kugi"
+ },
+ {
+  "id": 2360,
+  "kata": "紐",
+  "baca": "ひも",
+  "arti": "tali",
+  "tema": "rumah & benda",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "himo"
+ },
+ {
+  "id": 2361,
+  "kata": "糸",
+  "baca": "いと",
+  "arti": "benang",
+  "tema": "rumah & benda",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "ito"
+ },
+ {
+  "id": 2362,
+  "kata": "針",
+  "baca": "はり",
+  "arti": "jarum",
+  "tema": "rumah & benda",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "hari"
+ },
+ {
+  "id": 2363,
+  "kata": "鋏",
+  "baca": "はさみ",
+  "arti": "gunting",
+  "tema": "rumah & benda",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "hasami"
+ },
+ {
+  "id": 2364,
+  "kata": "糊",
+  "baca": "のり",
+  "arti": "lem",
+  "tema": "rumah & benda",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "nori"
+ },
+ {
+  "id": 2365,
+  "kata": "封筒",
+  "baca": "ふうとう",
+  "arti": "amplop",
+  "tema": "rumah & benda",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "fuutou"
+ },
+ {
+  "id": 2366,
+  "kata": "印刷",
+  "baca": "いんさつ",
+  "arti": "pencetakan",
+  "tema": "rumah & benda",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "insatsu"
+ },
+ {
+  "id": 2367,
+  "kata": "コピー",
+  "baca": "こぴー",
+  "arti": "fotokopi",
+  "tema": "rumah & benda",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kopii"
+ },
+ {
+  "id": 2368,
+  "kata": "電池",
+  "baca": "でんち",
+  "arti": "baterai",
+  "tema": "rumah & benda",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "denchi"
+ },
+ {
+  "id": 2369,
+  "kata": "充電",
+  "baca": "じゅうでん",
+  "arti": "pengisian daya",
+  "tema": "rumah & benda",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "juuden"
+ },
+ {
+  "id": 2370,
+  "kata": "コンセント",
+  "baca": "こんせんと",
+  "arti": "stopkontak",
+  "tema": "rumah & benda",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "konsento"
+ },
+ {
+  "id": 2371,
+  "kata": "スイッチ",
+  "baca": "すいっち",
+  "arti": "sakelar",
+  "tema": "rumah & benda",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "suicchi"
+ },
+ {
+  "id": 2372,
+  "kata": "蛇口",
+  "baca": "じゃぐち",
+  "arti": "keran",
+  "tema": "rumah & benda",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "jaguchi"
+ },
+ {
+  "id": 2373,
+  "kata": "ドライヤー",
+  "baca": "どらいやー",
+  "arti": "pengering rambut",
+  "tema": "rumah & benda",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "doraiyaa"
+ },
+ {
+  "id": 2374,
+  "kata": "歯ブラシ",
+  "baca": "はぶらし",
+  "arti": "sikat gigi",
+  "tema": "rumah & benda",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "haburashi"
+ },
+ {
+  "id": 2375,
+  "kata": "歯磨き粉",
+  "baca": "はみがきこ",
+  "arti": "pasta gigi",
+  "tema": "rumah & benda",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "hamigakiko"
+ },
+ {
+  "id": 2376,
+  "kata": "シャンプー",
+  "baca": "しゃんぷー",
+  "arti": "sampo",
+  "tema": "rumah & benda",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "shanpuu"
+ },
+ {
+  "id": 2377,
+  "kata": "日用品",
+  "baca": "にちようひん",
+  "arti": "kebutuhan sehari-hari",
+  "tema": "rumah & benda",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "nichiyouhin"
+ },
+ {
+  "id": 2378,
+  "kata": "中身",
+  "baca": "なかみ",
+  "arti": "isi (di dalam)",
+  "tema": "rumah & benda",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "nakami"
+ },
+ {
+  "id": 2379,
+  "kata": "表面",
+  "baca": "ひょうめん",
+  "arti": "permukaan",
+  "tema": "rumah & benda",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "hyoumen"
+ },
+ {
+  "id": 2380,
+  "kata": "裏",
+  "baca": "うら",
+  "arti": "belakang; balik",
+  "tema": "rumah & benda",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "ura"
+ },
+ {
+  "id": 2381,
+  "kata": "奥",
+  "baca": "おく",
+  "arti": "bagian dalam",
+  "tema": "rumah & benda",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "oku"
+ },
+ {
+  "id": 2382,
+  "kata": "端",
+  "baca": "はし",
+  "arti": "ujung; tepi",
+  "tema": "rumah & benda",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "hashi"
+ },
+ {
+  "id": 2383,
+  "kata": "正面",
+  "baca": "しょうめん",
+  "arti": "bagian depan",
+  "tema": "rumah & benda",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "shoumen"
+ },
+ {
+  "id": 2384,
+  "kata": "期間",
+  "baca": "きかん",
+  "arti": "jangka waktu",
+  "tema": "waktu & angka",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kikan"
+ },
+ {
+  "id": 2385,
+  "kata": "時期",
+  "baca": "じき",
+  "arti": "masa; musim",
+  "tema": "waktu & angka",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "jiki"
+ },
+ {
+  "id": 2386,
+  "kata": "時代",
+  "baca": "じだい",
+  "arti": "zaman",
+  "tema": "waktu & angka",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "jidai"
+ },
+ {
+  "id": 2387,
+  "kata": "世紀",
+  "baca": "せいき",
+  "arti": "abad",
+  "tema": "waktu & angka",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "seiki"
+ },
+ {
+  "id": 2388,
+  "kata": "年代",
+  "baca": "ねんだい",
+  "arti": "era; dekade",
+  "tema": "waktu & angka",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "nendai"
+ },
+ {
+  "id": 2389,
+  "kata": "年間",
+  "baca": "ねんかん",
+  "arti": "per tahun; setahun",
+  "tema": "waktu & angka",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "nenkan"
+ },
+ {
+  "id": 2390,
+  "kata": "月末",
+  "baca": "げつまつ",
+  "arti": "akhir bulan",
+  "tema": "waktu & angka",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "getsumatsu"
+ },
+ {
+  "id": 2391,
+  "kata": "年末",
+  "baca": "ねんまつ",
+  "arti": "akhir tahun",
+  "tema": "waktu & angka",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "nenmatsu"
+ },
+ {
+  "id": 2392,
+  "kata": "年始",
+  "baca": "ねんし",
+  "arti": "awal tahun",
+  "tema": "waktu & angka",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "nenshi"
+ },
+ {
+  "id": 2393,
+  "kata": "上旬",
+  "baca": "じょうじゅん",
+  "arti": "awal bulan (tgl 1-10)",
+  "tema": "waktu & angka",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "joujun"
+ },
+ {
+  "id": 2394,
+  "kata": "中旬",
+  "baca": "ちゅうじゅん",
+  "arti": "pertengahan bulan",
+  "tema": "waktu & angka",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "chuujun"
+ },
+ {
+  "id": 2395,
+  "kata": "下旬",
+  "baca": "げじゅん",
+  "arti": "akhir bulan (tgl 21-31)",
+  "tema": "waktu & angka",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "gejun"
+ },
+ {
+  "id": 2396,
+  "kata": "翌日",
+  "baca": "よくじつ",
+  "arti": "hari berikutnya",
+  "tema": "waktu & angka",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "yokujitsu"
+ },
+ {
+  "id": 2397,
+  "kata": "前日",
+  "baca": "ぜんじつ",
+  "arti": "sehari sebelumnya",
+  "tema": "waktu & angka",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "zenjitsu"
+ },
+ {
+  "id": 2398,
+  "kata": "当日",
+  "baca": "とうじつ",
+  "arti": "hari H",
+  "tema": "waktu & angka",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "toujitsu"
+ },
+ {
+  "id": 2399,
+  "kata": "平日",
+  "baca": "へいじつ",
+  "arti": "hari kerja",
+  "tema": "waktu & angka",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "heijitsu"
+ },
+ {
+  "id": 2400,
+  "kata": "休日",
+  "baca": "きゅうじつ",
+  "arti": "hari libur",
+  "tema": "waktu & angka",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kyuujitsu"
+ },
+ {
+  "id": 2401,
+  "kata": "祝日",
+  "baca": "しゅくじつ",
+  "arti": "hari libur nasional",
+  "tema": "waktu & angka",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "shukujitsu"
+ },
+ {
+  "id": 2402,
+  "kata": "連休",
+  "baca": "れんきゅう",
+  "arti": "libur panjang",
+  "tema": "waktu & angka",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "renkyuu"
+ },
+ {
+  "id": 2403,
+  "kata": "深夜",
+  "baca": "しんや",
+  "arti": "larut malam",
+  "tema": "waktu & angka",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "shinya"
+ },
+ {
+  "id": 2404,
+  "kata": "夜中",
+  "baca": "よなか",
+  "arti": "tengah malam",
+  "tema": "waktu & angka",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "yonaka"
+ },
+ {
+  "id": 2405,
+  "kata": "明け方",
+  "baca": "あけがた",
+  "arti": "dini hari",
+  "tema": "waktu & angka",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "akegata"
+ },
+ {
+  "id": 2406,
+  "kata": "昼間",
+  "baca": "ひるま",
+  "arti": "siang hari",
+  "tema": "waktu & angka",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "hiruma"
+ },
+ {
+  "id": 2407,
+  "kata": "日中",
+  "baca": "にっちゅう",
+  "arti": "siang hari (jam aktif)",
+  "tema": "waktu & angka",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "nicchuu"
+ },
+ {
+  "id": 2408,
+  "kata": "過去",
+  "baca": "かこ",
+  "arti": "masa lalu",
+  "tema": "waktu & angka",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kako"
+ },
+ {
+  "id": 2409,
+  "kata": "現代",
+  "baca": "げんだい",
+  "arti": "masa kini",
+  "tema": "waktu & angka",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "gendai"
+ },
+ {
+  "id": 2410,
+  "kata": "未来",
+  "baca": "みらい",
+  "arti": "masa depan",
+  "tema": "waktu & angka",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "mirai"
+ },
+ {
+  "id": 2411,
+  "kata": "最中",
+  "baca": "さいちゅう",
+  "arti": "tengah-tengah (kegiatan)",
+  "tema": "waktu & angka",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "saichuu"
+ },
+ {
+  "id": 2412,
+  "kata": "瞬間",
+  "baca": "しゅんかん",
+  "arti": "momen; sekejap",
+  "tema": "waktu & angka",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "shunkan"
+ },
+ {
+  "id": 2413,
+  "kata": "途端",
+  "baca": "とたん",
+  "arti": "begitu; seketika",
+  "tema": "waktu & angka",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "totan"
+ },
+ {
+  "id": 2414,
+  "kata": "順番",
+  "baca": "じゅんばん",
+  "arti": "urutan; giliran",
+  "tema": "waktu & angka",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "junban"
+ },
+ {
+  "id": 2415,
+  "kata": "順序",
+  "baca": "じゅんじょ",
+  "arti": "urutan",
+  "tema": "waktu & angka",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "junjo"
+ },
+ {
+  "id": 2416,
+  "kata": "合計",
+  "baca": "ごうけい",
+  "arti": "total",
+  "tema": "waktu & angka",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "goukei"
+ },
+ {
+  "id": 2417,
+  "kata": "計算",
+  "baca": "けいさん",
+  "arti": "perhitungan",
+  "tema": "waktu & angka",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "keisan"
+ },
+ {
+  "id": 2418,
+  "kata": "数字",
+  "baca": "すうじ",
+  "arti": "angka",
+  "tema": "waktu & angka",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "suuji"
+ },
+ {
+  "id": 2419,
+  "kata": "偶数",
+  "baca": "ぐうすう",
+  "arti": "bilangan genap",
+  "tema": "waktu & angka",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "guusuu"
+ },
+ {
+  "id": 2420,
+  "kata": "奇数",
+  "baca": "きすう",
+  "arti": "bilangan ganjil",
+  "tema": "waktu & angka",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kisuu"
+ },
+ {
+  "id": 2421,
+  "kata": "倍",
+  "baca": "ばい",
+  "arti": "kali lipat",
+  "tema": "waktu & angka",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "bai"
+ },
+ {
+  "id": 2422,
+  "kata": "半分",
+  "baca": "はんぶん",
+  "arti": "setengah",
+  "tema": "waktu & angka",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "hanbun"
+ },
+ {
+  "id": 2423,
+  "kata": "複数",
+  "baca": "ふくすう",
+  "arti": "jamak; lebih dari satu",
+  "tema": "waktu & angka",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "fukusuu"
+ },
+ {
+  "id": 2424,
+  "kata": "残り",
+  "baca": "のこり",
+  "arti": "sisa",
+  "tema": "waktu & angka",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "nokori"
+ },
+ {
+  "id": 2425,
+  "kata": "量",
+  "baca": "りょう",
+  "arti": "jumlah; kuantitas",
+  "tema": "waktu & angka",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "ryou"
+ },
+ {
+  "id": 2426,
+  "kata": "数量",
+  "baca": "すうりょう",
+  "arti": "kuantitas",
+  "tema": "waktu & angka",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "suuryou"
+ },
+ {
+  "id": 2427,
+  "kata": "距離",
+  "baca": "きょり",
+  "arti": "jarak",
+  "tema": "waktu & angka",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kyori"
+ },
+ {
+  "id": 2428,
+  "kata": "重さ",
+  "baca": "おもさ",
+  "arti": "berat",
+  "tema": "waktu & angka",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "omosa"
+ },
+ {
+  "id": 2429,
+  "kata": "深さ",
+  "baca": "ふかさ",
+  "arti": "kedalaman",
+  "tema": "waktu & angka",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "fukasa"
+ },
+ {
+  "id": 2430,
+  "kata": "高さ",
+  "baca": "たかさ",
+  "arti": "ketinggian",
+  "tema": "waktu & angka",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "takasa"
+ },
+ {
+  "id": 2431,
+  "kata": "長さ",
+  "baca": "ながさ",
+  "arti": "panjang",
+  "tema": "waktu & angka",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "nagasa"
+ },
+ {
+  "id": 2432,
+  "kata": "広さ",
+  "baca": "ひろさ",
+  "arti": "luas",
+  "tema": "waktu & angka",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "hirosa"
+ },
+ {
+  "id": 2433,
+  "kata": "大きさ",
+  "baca": "おおきさ",
+  "arti": "ukuran",
+  "tema": "waktu & angka",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "ookisa"
+ },
+ {
+  "id": 2434,
+  "kata": "娯楽",
+  "baca": "ごらく",
+  "arti": "hiburan",
+  "tema": "hobi & aktivitas",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "goraku"
+ },
+ {
+  "id": 2435,
+  "kata": "登山",
+  "baca": "とざん",
+  "arti": "mendaki gunung",
+  "tema": "hobi & aktivitas",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "tozan"
+ },
+ {
+  "id": 2436,
+  "kata": "釣り",
+  "baca": "つり",
+  "arti": "memancing",
+  "tema": "hobi & aktivitas",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "tsuri"
+ },
+ {
+  "id": 2437,
+  "kata": "キャンプ",
+  "baca": "きゃんぷ",
+  "arti": "berkemah",
+  "tema": "hobi & aktivitas",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kyanpu"
+ },
+ {
+  "id": 2438,
+  "kata": "花火",
+  "baca": "はなび",
+  "arti": "kembang api",
+  "tema": "hobi & aktivitas",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "hanabi"
+ },
+ {
+  "id": 2439,
+  "kata": "花火大会",
+  "baca": "はなびたいかい",
+  "arti": "festival kembang api",
+  "tema": "hobi & aktivitas",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "hanabitaikai"
+ },
+ {
+  "id": 2440,
+  "kata": "観客",
+  "baca": "かんきゃく",
+  "arti": "penonton",
+  "tema": "hobi & aktivitas",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kankyaku"
+ },
+ {
+  "id": 2441,
+  "kata": "優勝",
+  "baca": "ゆうしょう",
+  "arti": "juara",
+  "tema": "hobi & aktivitas",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "yuushou"
+ },
+ {
+  "id": 2442,
+  "kata": "水泳",
+  "baca": "すいえい",
+  "arti": "renang",
+  "tema": "hobi & aktivitas",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "suiei"
+ },
+ {
+  "id": 2443,
+  "kata": "卓球",
+  "baca": "たっきゅう",
+  "arti": "tenis meja",
+  "tema": "hobi & aktivitas",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "takkyuu"
+ },
+ {
+  "id": 2444,
+  "kata": "柔道",
+  "baca": "じゅうどう",
+  "arti": "judo",
+  "tema": "hobi & aktivitas",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "juudou"
+ },
+ {
+  "id": 2445,
+  "kata": "剣道",
+  "baca": "けんどう",
+  "arti": "kendo",
+  "tema": "hobi & aktivitas",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kendou"
+ },
+ {
+  "id": 2446,
+  "kata": "マラソン",
+  "baca": "まらそん",
+  "arti": "maraton",
+  "tema": "hobi & aktivitas",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "marason"
+ },
+ {
+  "id": 2447,
+  "kata": "体操",
+  "baca": "たいそう",
+  "arti": "senam",
+  "tema": "hobi & aktivitas",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "taisou"
+ },
+ {
+  "id": 2448,
+  "kata": "筋トレ",
+  "baca": "きんとれ",
+  "arti": "latihan otot",
+  "tema": "hobi & aktivitas",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kintore"
+ },
+ {
+  "id": 2449,
+  "kata": "小説",
+  "baca": "しょうせつ",
+  "arti": "novel",
+  "tema": "hobi & aktivitas",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "shousetsu"
+ },
+ {
+  "id": 2450,
+  "kata": "漫画",
+  "baca": "まんが",
+  "arti": "komik",
+  "tema": "hobi & aktivitas",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "manga"
+ },
+ {
+  "id": 2451,
+  "kata": "アニメ",
+  "baca": "あにめ",
+  "arti": "anime",
+  "tema": "hobi & aktivitas",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "anime"
+ },
+ {
+  "id": 2452,
+  "kata": "芝居",
+  "baca": "しばい",
+  "arti": "sandiwara",
+  "tema": "hobi & aktivitas",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "shibai"
+ },
+ {
+  "id": 2453,
+  "kata": "演劇",
+  "baca": "えんげき",
+  "arti": "teater",
+  "tema": "hobi & aktivitas",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "engeki"
+ },
+ {
+  "id": 2454,
+  "kata": "楽器",
+  "baca": "がっき",
+  "arti": "alat musik",
+  "tema": "hobi & aktivitas",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "gakki"
+ },
+ {
+  "id": 2455,
+  "kata": "演奏",
+  "baca": "えんそう",
+  "arti": "pertunjukan musik",
+  "tema": "hobi & aktivitas",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "ensou"
+ },
+ {
+  "id": 2456,
+  "kata": "撮影",
+  "baca": "さつえい",
+  "arti": "pemotretan; syuting",
+  "tema": "hobi & aktivitas",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "satsuei"
+ },
+ {
+  "id": 2457,
+  "kata": "録画",
+  "baca": "ろくが",
+  "arti": "perekaman video",
+  "tema": "hobi & aktivitas",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "rokuga"
+ },
+ {
+  "id": 2458,
+  "kata": "録音",
+  "baca": "ろくおん",
+  "arti": "perekaman suara",
+  "tema": "hobi & aktivitas",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "rokuon"
+ },
+ {
+  "id": 2459,
+  "kata": "占い",
+  "baca": "うらない",
+  "arti": "ramalan",
+  "tema": "hobi & aktivitas",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "uranai"
+ },
+ {
+  "id": 2460,
+  "kata": "宝くじ",
+  "baca": "たからくじ",
+  "arti": "lotre",
+  "tema": "hobi & aktivitas",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "takarakuji"
+ },
+ {
+  "id": 2461,
+  "kata": "人形",
+  "baca": "にんぎょう",
+  "arti": "boneka",
+  "tema": "hobi & aktivitas",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "ningyou"
+ },
+ {
+  "id": 2462,
+  "kata": "玩具",
+  "baca": "おもちゃ",
+  "arti": "mainan",
+  "tema": "hobi & aktivitas",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "omocha"
+ },
+ {
+  "id": 2463,
+  "kata": "お久しぶりです",
+  "baca": "おひさしぶりです",
+  "arti": "lama tidak berjumpa",
+  "tema": "salam & ungkapan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "ohisashiburidesu"
+ },
+ {
+  "id": 2464,
+  "kata": "ご無沙汰しております",
+  "baca": "ごぶさたしております",
+  "arti": "lama tak berkabar (formal)",
+  "tema": "salam & ungkapan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "gobusatashiteorimasu"
+ },
+ {
+  "id": 2465,
+  "kata": "お世話になっております",
+  "baca": "おせわになっております",
+  "arti": "terima kasih atas bantuannya (bisnis)",
+  "tema": "salam & ungkapan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "osewaninatteorimasu"
+ },
+ {
+  "id": 2466,
+  "kata": "恐れ入りますが",
+  "baca": "おそれいりますが",
+  "arti": "mohon maaf, permisi (sangat sopan)",
+  "tema": "salam & ungkapan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "osoreirimasuga"
+ },
+ {
+  "id": 2467,
+  "kata": "かしこまりました",
+  "baca": "かしこまりました",
+  "arti": "baik, dimengerti (sangat sopan)",
+  "tema": "salam & ungkapan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kashikomarimashita"
+ },
+ {
+  "id": 2468,
+  "kata": "承知しました",
+  "baca": "しょうちしました",
+  "arti": "dimengerti (sopan)",
+  "tema": "salam & ungkapan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "shouchishimashita"
+ },
+ {
+  "id": 2469,
+  "kata": "お待ちください",
+  "baca": "おまちください",
+  "arti": "mohon tunggu",
+  "tema": "salam & ungkapan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "omachikudasai"
+ },
+ {
+  "id": 2470,
+  "kata": "少々お待ちください",
+  "baca": "しょうしょうおまちください",
+  "arti": "mohon tunggu sebentar",
+  "tema": "salam & ungkapan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "shoushou omachikudasai"
+ },
+ {
+  "id": 2471,
+  "kata": "お先に失礼します",
+  "baca": "おさきにしつれいします",
+  "arti": "saya pamit duluan",
+  "tema": "salam & ungkapan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "osakini shitsureishimasu"
+ },
+ {
+  "id": 2472,
+  "kata": "ご遠慮なく",
+  "baca": "ごえんりょなく",
+  "arti": "jangan sungkan",
+  "tema": "salam & ungkapan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "goenryonaku"
+ },
+ {
+  "id": 2473,
+  "kata": "お大事に",
+  "baca": "おだいじに",
+  "arti": "semoga lekas sembuh",
+  "tema": "salam & ungkapan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "odaijini"
+ },
+ {
+  "id": 2474,
+  "kata": "お気をつけて",
+  "baca": "おきをつけて",
+  "arti": "hati-hati di jalan",
+  "tema": "salam & ungkapan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "okiwotsukete"
+ },
+ {
+  "id": 2475,
+  "kata": "ご存知ですか",
+  "baca": "ごぞんじですか",
+  "arti": "apakah Anda tahu?",
+  "tema": "salam & ungkapan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "gozonjidesuka"
+ },
+ {
+  "id": 2476,
+  "kata": "いらっしゃる",
+  "baca": "いらっしゃる",
+  "arti": "ada; datang; pergi (hormat)",
+  "tema": "salam & ungkapan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "irassharu"
+ },
+ {
+  "id": 2477,
+  "kata": "おっしゃる",
+  "baca": "おっしゃる",
+  "arti": "berkata (hormat)",
+  "tema": "salam & ungkapan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "ossharu"
+ },
+ {
+  "id": 2478,
+  "kata": "なさる",
+  "baca": "なさる",
+  "arti": "melakukan (hormat)",
+  "tema": "salam & ungkapan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "nasaru"
+ },
+ {
+  "id": 2479,
+  "kata": "召し上がる",
+  "baca": "めしあがる",
+  "arti": "makan (hormat)",
+  "tema": "salam & ungkapan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "meshiagaru"
+ },
+ {
+  "id": 2480,
+  "kata": "ご覧になる",
+  "baca": "ごらんになる",
+  "arti": "melihat (hormat)",
+  "tema": "salam & ungkapan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "goranninaru"
+ },
+ {
+  "id": 2481,
+  "kata": "拝見する",
+  "baca": "はいけんする",
+  "arti": "melihat (merendah)",
+  "tema": "salam & ungkapan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "haikensuru"
+ },
+ {
+  "id": 2482,
+  "kata": "お目にかかる",
+  "baca": "おめにかかる",
+  "arti": "bertemu (merendah)",
+  "tema": "salam & ungkapan",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "omenikakaru"
+ },
+ {
+  "id": 2483,
+  "kata": "衣服",
+  "baca": "いふく",
+  "arti": "pakaian",
+  "tema": "pakaian & warna",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "ifuku"
+ },
+ {
+  "id": 2484,
+  "kata": "制服",
+  "baca": "せいふく",
+  "arti": "seragam",
+  "tema": "pakaian & warna",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "seifuku"
+ },
+ {
+  "id": 2485,
+  "kata": "着物",
+  "baca": "きもの",
+  "arti": "kimono",
+  "tema": "pakaian & warna",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kimono"
+ },
+ {
+  "id": 2486,
+  "kata": "浴衣",
+  "baca": "ゆかた",
+  "arti": "yukata",
+  "tema": "pakaian & warna",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "yukata"
+ },
+ {
+  "id": 2487,
+  "kata": "上着",
+  "baca": "うわぎ",
+  "arti": "jaket; baju luar",
+  "tema": "pakaian & warna",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "uwagi"
+ },
+ {
+  "id": 2488,
+  "kata": "下着",
+  "baca": "したぎ",
+  "arti": "pakaian dalam",
+  "tema": "pakaian & warna",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "shitagi"
+ },
+ {
+  "id": 2489,
+  "kata": "袖",
+  "baca": "そで",
+  "arti": "lengan baju",
+  "tema": "pakaian & warna",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "sode"
+ },
+ {
+  "id": 2490,
+  "kata": "襟",
+  "baca": "えり",
+  "arti": "kerah",
+  "tema": "pakaian & warna",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "eri"
+ },
+ {
+  "id": 2491,
+  "kata": "ボタン",
+  "baca": "ぼたん",
+  "arti": "kancing",
+  "tema": "pakaian & warna",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "botan"
+ },
+ {
+  "id": 2492,
+  "kata": "ファスナー",
+  "baca": "ふぁすなー",
+  "arti": "ritsleting",
+  "tema": "pakaian & warna",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "fasunaa"
+ },
+ {
+  "id": 2493,
+  "kata": "手袋",
+  "baca": "てぶくろ",
+  "arti": "sarung tangan",
+  "tema": "pakaian & warna",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "tebukuro"
+ },
+ {
+  "id": 2494,
+  "kata": "マフラー",
+  "baca": "まふらー",
+  "arti": "syal",
+  "tema": "pakaian & warna",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "mafuraa"
+ },
+ {
+  "id": 2495,
+  "kata": "指輪",
+  "baca": "ゆびわ",
+  "arti": "cincin",
+  "tema": "pakaian & warna",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "yubiwa"
+ },
+ {
+  "id": 2496,
+  "kata": "アクセサリー",
+  "baca": "あくせさりー",
+  "arti": "aksesori",
+  "tema": "pakaian & warna",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "akusesarii"
+ },
+ {
+  "id": 2497,
+  "kata": "化粧品",
+  "baca": "けしょうひん",
+  "arti": "kosmetik",
+  "tema": "pakaian & warna",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "keshouhin"
+ },
+ {
+  "id": 2498,
+  "kata": "香水",
+  "baca": "こうすい",
+  "arti": "parfum",
+  "tema": "pakaian & warna",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kousui"
+ },
+ {
+  "id": 2499,
+  "kata": "サンダル",
+  "baca": "さんだる",
+  "arti": "sandal",
+  "tema": "pakaian & warna",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "sandaru"
+ },
+ {
+  "id": 2500,
+  "kata": "スニーカー",
+  "baca": "すにーかー",
+  "arti": "sepatu kets",
+  "tema": "pakaian & warna",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "suniikaa"
+ },
+ {
+  "id": 2501,
+  "kata": "ハイヒール",
+  "baca": "はいひーる",
+  "arti": "sepatu hak tinggi",
+  "tema": "pakaian & warna",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "haihiiru"
+ },
+ {
+  "id": 2502,
+  "kata": "サイズ",
+  "baca": "さいず",
+  "arti": "ukuran",
+  "tema": "pakaian & warna",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "saizu"
+ },
+ {
+  "id": 2503,
+  "kata": "試着",
+  "baca": "しちゃく",
+  "arti": "mencoba pakaian",
+  "tema": "pakaian & warna",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "shichaku"
+ },
+ {
+  "id": 2504,
+  "kata": "流行",
+  "baca": "りゅうこう",
+  "arti": "tren",
+  "tema": "pakaian & warna",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "ryuukou"
+ },
+ {
+  "id": 2505,
+  "kata": "模様",
+  "baca": "もよう",
+  "arti": "motif; corak",
+  "tema": "pakaian & warna",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "moyou"
+ },
+ {
+  "id": 2506,
+  "kata": "柄",
+  "baca": "がら",
+  "arti": "corak; perawakan",
+  "tema": "pakaian & warna",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "gara"
+ },
+ {
+  "id": 2507,
+  "kata": "縞",
+  "baca": "しま",
+  "arti": "garis-garis (motif)",
+  "tema": "pakaian & warna",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "shima"
+ },
+ {
+  "id": 2508,
+  "kata": "無地",
+  "baca": "むじ",
+  "arti": "polos",
+  "tema": "pakaian & warna",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "muji"
+ },
+ {
+  "id": 2509,
+  "kata": "金色",
+  "baca": "きんいろ",
+  "arti": "emas (warna)",
+  "tema": "pakaian & warna",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kin-iro"
+ },
+ {
+  "id": 2510,
+  "kata": "銀色",
+  "baca": "ぎんいろ",
+  "arti": "perak (warna)",
+  "tema": "pakaian & warna",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "gin-iro"
+ },
+ {
+  "id": 2511,
+  "kata": "灰色",
+  "baca": "はいいろ",
+  "arti": "abu-abu",
+  "tema": "pakaian & warna",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "haiiro"
+ },
+ {
+  "id": 2512,
+  "kata": "紫",
+  "baca": "むらさき",
+  "arti": "ungu",
+  "tema": "pakaian & warna",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "murasaki"
+ },
+ {
+  "id": 2513,
+  "kata": "ピンク",
+  "baca": "ぴんく",
+  "arti": "merah muda",
+  "tema": "pakaian & warna",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "pinku"
+ },
+ {
+  "id": 2514,
+  "kata": "オレンジ",
+  "baca": "おれんじ",
+  "arti": "oranye",
+  "tema": "pakaian & warna",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "orenji"
+ },
+ {
+  "id": 2515,
+  "kata": "濃い",
+  "baca": "こい",
+  "arti": "pekat; tua (warna)",
+  "tema": "pakaian & warna",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "koi"
+ },
+ {
+  "id": 2516,
+  "kata": "喜び",
+  "baca": "よろこび",
+  "arti": "kegembiraan",
+  "tema": "kehidupan sehari-hari",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "yorokobi"
+ },
+ {
+  "id": 2517,
+  "kata": "悲しみ",
+  "baca": "かなしみ",
+  "arti": "kesedihan",
+  "tema": "kehidupan sehari-hari",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kanashimi"
+ },
+ {
+  "id": 2518,
+  "kata": "怒り",
+  "baca": "いかり",
+  "arti": "kemarahan",
+  "tema": "kehidupan sehari-hari",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "ikari"
+ },
+ {
+  "id": 2519,
+  "kata": "恐怖",
+  "baca": "きょうふ",
+  "arti": "ketakutan",
+  "tema": "kehidupan sehari-hari",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kyoufu"
+ },
+ {
+  "id": 2520,
+  "kata": "不満",
+  "baca": "ふまん",
+  "arti": "ketidakpuasan",
+  "tema": "kehidupan sehari-hari",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "fuman"
+ },
+ {
+  "id": 2521,
+  "kata": "緊張",
+  "baca": "きんちょう",
+  "arti": "gugup; tegang",
+  "tema": "kehidupan sehari-hari",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kinchou"
+ },
+ {
+  "id": 2522,
+  "kata": "興奮",
+  "baca": "こうふん",
+  "arti": "bersemangat; terangsang emosi",
+  "tema": "kehidupan sehari-hari",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "koufun"
+ },
+ {
+  "id": 2523,
+  "kata": "感動",
+  "baca": "かんどう",
+  "arti": "terharu",
+  "tema": "kehidupan sehari-hari",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kandou"
+ },
+ {
+  "id": 2524,
+  "kata": "驚き",
+  "baca": "おどろき",
+  "arti": "keterkejutan",
+  "tema": "kehidupan sehari-hari",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "odoroki"
+ },
+ {
+  "id": 2525,
+  "kata": "ショック",
+  "baca": "しょっく",
+  "arti": "syok",
+  "tema": "kehidupan sehari-hari",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "shokku"
+ },
+ {
+  "id": 2526,
+  "kata": "悩み",
+  "baca": "なやみ",
+  "arti": "kegalauan",
+  "tema": "kehidupan sehari-hari",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "nayami"
+ },
+ {
+  "id": 2527,
+  "kata": "後悔",
+  "baca": "こうかい",
+  "arti": "penyesalan",
+  "tema": "kehidupan sehari-hari",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "koukai"
+ },
+ {
+  "id": 2528,
+  "kata": "反省",
+  "baca": "はんせい",
+  "arti": "introspeksi",
+  "tema": "kehidupan sehari-hari",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "hansei"
+ },
+ {
+  "id": 2529,
+  "kata": "自信",
+  "baca": "じしん",
+  "arti": "percaya diri",
+  "tema": "kehidupan sehari-hari",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "jishin"
+ },
+ {
+  "id": 2530,
+  "kata": "勇気",
+  "baca": "ゆうき",
+  "arti": "keberanian",
+  "tema": "kehidupan sehari-hari",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "yuuki"
+ },
+ {
+  "id": 2531,
+  "kata": "やる気",
+  "baca": "やるき",
+  "arti": "motivasi",
+  "tema": "kehidupan sehari-hari",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "yaruki"
+ },
+ {
+  "id": 2532,
+  "kata": "機嫌",
+  "baca": "きげん",
+  "arti": "suasana hati",
+  "tema": "kehidupan sehari-hari",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kigen"
+ },
+ {
+  "id": 2533,
+  "kata": "気に入る",
+  "baca": "きにいる",
+  "arti": "menyukai; berkenan",
+  "tema": "kehidupan sehari-hari",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kiniiru"
+ },
+ {
+  "id": 2534,
+  "kata": "気になる",
+  "baca": "きになる",
+  "arti": "mengganjal; penasaran",
+  "tema": "kehidupan sehari-hari",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kininaru"
+ },
+ {
+  "id": 2535,
+  "kata": "笑顔",
+  "baca": "えがお",
+  "arti": "wajah tersenyum",
+  "tema": "kehidupan sehari-hari",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "egao"
+ },
+ {
+  "id": 2536,
+  "kata": "溜め息",
+  "baca": "ためいき",
+  "arti": "helaan napas",
+  "tema": "kehidupan sehari-hari",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "tameiki"
+ },
+ {
+  "id": 2537,
+  "kata": "独り言",
+  "baca": "ひとりごと",
+  "arti": "bicara sendiri",
+  "tema": "kehidupan sehari-hari",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "hitorigoto"
+ },
+ {
+  "id": 2538,
+  "kata": "記念",
+  "baca": "きねん",
+  "arti": "peringatan; kenang-kenangan",
+  "tema": "kehidupan sehari-hari",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kinen"
+ },
+ {
+  "id": 2539,
+  "kata": "記念日",
+  "baca": "きねんび",
+  "arti": "hari peringatan",
+  "tema": "kehidupan sehari-hari",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kinenbi"
+ },
+ {
+  "id": 2540,
+  "kata": "行事",
+  "baca": "ぎょうじ",
+  "arti": "acara (rutin)",
+  "tema": "kehidupan sehari-hari",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "gyouji"
+ },
+ {
+  "id": 2541,
+  "kata": "イベント",
+  "baca": "いべんと",
+  "arti": "acara; event",
+  "tema": "kehidupan sehari-hari",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "ibento"
+ },
+ {
+  "id": 2542,
+  "kata": "成人式",
+  "baca": "せいじんしき",
+  "arti": "upacara kedewasaan",
+  "tema": "kehidupan sehari-hari",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "seijinshiki"
+ },
+ {
+  "id": 2543,
+  "kata": "葬式",
+  "baca": "そうしき",
+  "arti": "pemakaman",
+  "tema": "kehidupan sehari-hari",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "soushiki"
+ },
+ {
+  "id": 2544,
+  "kata": "墓",
+  "baca": "はか",
+  "arti": "makam",
+  "tema": "kehidupan sehari-hari",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "haka"
+ },
+ {
+  "id": 2545,
+  "kata": "仏教",
+  "baca": "ぶっきょう",
+  "arti": "agama Buddha",
+  "tema": "kehidupan sehari-hari",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "bukkyou"
+ },
+ {
+  "id": 2546,
+  "kata": "イスラム教",
+  "baca": "いすらむきょう",
+  "arti": "agama Islam",
+  "tema": "kehidupan sehari-hari",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "isuramukyou"
+ },
+ {
+  "id": 2547,
+  "kata": "礼拝",
+  "baca": "れいはい",
+  "arti": "ibadah",
+  "tema": "kehidupan sehari-hari",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "reihai"
+ },
+ {
+  "id": 2548,
+  "kata": "断食",
+  "baca": "だんじき",
+  "arti": "puasa",
+  "tema": "kehidupan sehari-hari",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "danjiki"
+ },
+ {
+  "id": 2549,
+  "kata": "伝統",
+  "baca": "でんとう",
+  "arti": "tradisi",
+  "tema": "kehidupan sehari-hari",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "dentou"
+ },
+ {
+  "id": 2550,
+  "kata": "風習",
+  "baca": "ふうしゅう",
+  "arti": "adat istiadat",
+  "tema": "kehidupan sehari-hari",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "fuushuu"
+ },
+ {
+  "id": 2551,
+  "kata": "社会人",
+  "baca": "しゃかいじん",
+  "arti": "orang yang sudah bekerja",
+  "tema": "kota & dunia",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "shakaijin"
+ },
+ {
+  "id": 2552,
+  "kata": "世間",
+  "baca": "せけん",
+  "arti": "masyarakat; khalayak",
+  "tema": "kota & dunia",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "seken"
+ },
+ {
+  "id": 2553,
+  "kata": "世の中",
+  "baca": "よのなか",
+  "arti": "dunia; zaman",
+  "tema": "kota & dunia",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "yononaka"
+ },
+ {
+  "id": 2554,
+  "kata": "国籍",
+  "baca": "こくせき",
+  "arti": "kewarganegaraan",
+  "tema": "kota & dunia",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kokuseki"
+ },
+ {
+  "id": 2555,
+  "kata": "移民",
+  "baca": "いみん",
+  "arti": "imigran",
+  "tema": "kota & dunia",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "imin"
+ },
+ {
+  "id": 2556,
+  "kata": "入国",
+  "baca": "にゅうこく",
+  "arti": "masuk negara",
+  "tema": "kota & dunia",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "nyuukoku"
+ },
+ {
+  "id": 2557,
+  "kata": "出国",
+  "baca": "しゅっこく",
+  "arti": "keluar negara",
+  "tema": "kota & dunia",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "shukkoku"
+ },
+ {
+  "id": 2558,
+  "kata": "入国管理局",
+  "baca": "にゅうこくかんりきょく",
+  "arti": "kantor imigrasi",
+  "tema": "kota & dunia",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "nyuukokukanrikyoku"
+ },
+ {
+  "id": 2559,
+  "kata": "税関",
+  "baca": "ぜいかん",
+  "arti": "bea cukai",
+  "tema": "kota & dunia",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "zeikan"
+ },
+ {
+  "id": 2560,
+  "kata": "大使",
+  "baca": "たいし",
+  "arti": "duta besar",
+  "tema": "kota & dunia",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "taishi"
+ },
+ {
+  "id": 2561,
+  "kata": "条件",
+  "baca": "じょうけん",
+  "arti": "syarat",
+  "tema": "kota & dunia",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "jouken"
+ },
+ {
+  "id": 2562,
+  "kata": "制限",
+  "baca": "せいげん",
+  "arti": "pembatasan",
+  "tema": "kota & dunia",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "seigen"
+ },
+ {
+  "id": 2563,
+  "kata": "基準",
+  "baca": "きじゅん",
+  "arti": "standar; kriteria",
+  "tema": "kota & dunia",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kijun"
+ },
+ {
+  "id": 2564,
+  "kata": "目印",
+  "baca": "めじるし",
+  "arti": "penanda",
+  "tema": "kota & dunia",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "mejirushi"
+ },
+ {
+  "id": 2565,
+  "kata": "案内所",
+  "baca": "あんないじょ",
+  "arti": "pusat informasi",
+  "tema": "kota & dunia",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "annaijo"
+ },
+ {
+  "id": 2566,
+  "kata": "営業時間",
+  "baca": "えいぎょうじかん",
+  "arti": "jam buka",
+  "tema": "kota & dunia",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "eigyoujikan"
+ },
+ {
+  "id": 2567,
+  "kata": "定休日",
+  "baca": "ていきゅうび",
+  "arti": "hari libur tetap (toko)",
+  "tema": "kota & dunia",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "teikyuubi"
+ },
+ {
+  "id": 2568,
+  "kata": "行列",
+  "baca": "ぎょうれつ",
+  "arti": "antrean",
+  "tema": "kota & dunia",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "gyouretsu"
+ },
+ {
+  "id": 2569,
+  "kata": "売り切れ",
+  "baca": "うりきれ",
+  "arti": "habis terjual",
+  "tema": "kota & dunia",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "urikire"
+ },
+ {
+  "id": 2570,
+  "kata": "品切れ",
+  "baca": "しなぎれ",
+  "arti": "stok habis",
+  "tema": "kota & dunia",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "shinagire"
+ },
+ {
+  "id": 2571,
+  "kata": "セール",
+  "baca": "せーる",
+  "arti": "obral",
+  "tema": "kota & dunia",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "seeru"
+ },
+ {
+  "id": 2572,
+  "kata": "バーゲン",
+  "baca": "ばーげん",
+  "arti": "bazar diskon",
+  "tema": "kota & dunia",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "baagen"
+ },
+ {
+  "id": 2573,
+  "kata": "店長",
+  "baca": "てんちょう",
+  "arti": "kepala toko",
+  "tema": "kota & dunia",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "tenchou"
+ },
+ {
+  "id": 2574,
+  "kata": "商店街",
+  "baca": "しょうてんがい",
+  "arti": "kawasan pertokoan",
+  "tema": "kota & dunia",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "shoutengai"
+ },
+ {
+  "id": 2575,
+  "kata": "自動販売機",
+  "baca": "じどうはんばいき",
+  "arti": "mesin penjual otomatis",
+  "tema": "kota & dunia",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "jidouhanbaiki"
+ },
+ {
+  "id": 2576,
+  "kata": "喫煙所",
+  "baca": "きつえんじょ",
+  "arti": "area merokok",
+  "tema": "kota & dunia",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kitsuenjo"
+ },
+ {
+  "id": 2577,
+  "kata": "禁煙席",
+  "baca": "きんえんせき",
+  "arti": "kursi bebas rokok",
+  "tema": "kota & dunia",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kin-enseki"
+ },
+ {
+  "id": 2578,
+  "kata": "満席",
+  "baca": "まんせき",
+  "arti": "penuh (kursi)",
+  "tema": "kota & dunia",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "manseki"
+ },
+ {
+  "id": 2579,
+  "kata": "空席",
+  "baca": "くうせき",
+  "arti": "kursi kosong",
+  "tema": "kota & dunia",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "kuuseki"
+ },
+ {
+  "id": 2580,
+  "kata": "入場料",
+  "baca": "にゅうじょうりょう",
+  "arti": "tiket masuk",
+  "tema": "kota & dunia",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "nyuujouryou"
+ },
+ {
+  "id": 2581,
+  "kata": "掲示板",
+  "baca": "けいじばん",
+  "arti": "papan pengumuman",
+  "tema": "kota & dunia",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "keijiban"
+ },
+ {
+  "id": 2582,
+  "kata": "張り紙",
+  "baca": "はりがみ",
+  "arti": "tempelan pengumuman",
+  "tema": "kota & dunia",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "harigami"
+ },
+ {
+  "id": 2583,
+  "kata": "標識",
+  "baca": "ひょうしき",
+  "arti": "rambu",
+  "tema": "kota & dunia",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "hyoushiki"
+ },
+ {
+  "id": 2584,
+  "kata": "防犯カメラ",
+  "baca": "ぼうはんカメラ",
+  "arti": "kamera pengawas",
+  "tema": "kota & dunia",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "bouhankamera"
+ },
+ {
+  "id": 2585,
+  "kata": "落書き",
+  "baca": "らくがき",
+  "arti": "coretan liar",
+  "tema": "kota & dunia",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "rakugaki"
+ },
+ {
+  "id": 2586,
+  "kata": "騒音",
+  "baca": "そうおん",
+  "arti": "kebisingan",
+  "tema": "kota & dunia",
+  "level": "N3",
+  "contoh": "",
+  "romaji": "souon"
  }
 ];

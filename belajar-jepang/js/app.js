@@ -32,7 +32,7 @@ function esc(s) {
   return String(s == null ? "" : s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 }
 function pillLevel(lv) {
-  const cls = lv === "N5" ? "n5" : "n4";
+  const cls = lv === "N5" ? "n5" : lv === "N3" ? "n3" : "n4";
   return '<span class="pill ' + cls + '">' + esc(lv === "KAIGO" ? "Kaigo" : lv) + "</span>";
 }
 
@@ -69,6 +69,9 @@ function fcBunyi() {
 
 // Kotoba utama (untuk soal ujian): tanpa kaigo
 const KOTOBA_UTAMA = KOTOBA_DATA.filter(v => v.level === "N5" || v.level === "N4");
+const KOTOBA_BELAJAR = KOTOBA_DATA.filter(v => v.level === "N5" || v.level === "N4" || v.level === "N3");
+const KANJI_UJIAN = KANJI_DATA.filter(k => k.level !== "N3");
+const BUNPOU_UJIAN = BUNPOU_DATA.filter(b => b.level !== "N3");
 const KOTOBA_KAIGO = KOTOBA_DATA.filter(v => v.level === "KAIGO");
 
 // ---------- Navigasi ----------
@@ -211,7 +214,7 @@ function renderKonjugasi() {
 // ---------- Flashcard ----------
 function deckInfo(nama) {
   if (nama === "kanji") return { data: KANJI_DATA, hafal: P.kanjiHafal, salah: P.salahK };
-  if (nama === "kotoba") return { data: KOTOBA_UTAMA, hafal: P.kotobaHafal, salah: P.salahV };
+  if (nama === "kotoba") return { data: KOTOBA_BELAJAR, hafal: P.kotobaHafal, salah: P.salahV };
   if (nama === "kaigo") return { data: KOTOBA_KAIGO, hafal: P.kotobaHafal, salah: P.salahV };
   return { data: BUNPOU_DATA, hafal: P.bunpouHafal, salah: P.salahB };
 }
@@ -361,9 +364,9 @@ function ujianMulai(mode) {
   if (mode === "JFT") { nK = 12; nV = 16; nB = 12; menit = 40; }
   else { nK = 10; nV = 10; nB = 10; menit = 30; }
   const soal = [];
-  ambilN(KANJI_DATA, nK).forEach(k => soal.push(buatSoalKanji(k, KANJI_DATA)));
+  ambilN(KANJI_UJIAN, nK).forEach(k => soal.push(buatSoalKanji(k, KANJI_UJIAN)));
   ambilN(KOTOBA_UTAMA, nV).forEach(v => soal.push(buatSoalKotoba(v, KOTOBA_UTAMA)));
-  ambilN(BUNPOU_DATA, nB).forEach(b => soal.push(buatSoalBunpou(b, BUNPOU_DATA)));
+  ambilN(BUNPOU_UJIAN, nB).forEach(b => soal.push(buatSoalBunpou(b, BUNPOU_UJIAN)));
   U = { soal: soal, jawab: new Array(soal.length).fill(null), i: 0, sisaDetik: menit * 60, mode: mode };
   $("u-setup").style.display = "none";
   $("u-hasil").style.display = "none";

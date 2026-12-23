@@ -3,13 +3,13 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Belajar Jepang N5–N4 · Belajar Bersama Wahid</title>
+<title>Belajar Jepang N5–N3 · Belajar Bersama Wahid</title>
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
 <header>
-  <h1>日本語 Belajar Jepang <small>Belajar Bersama Wahid · N5–N4 · JLPT / JFT-Basic · Tokutei Ginou</small></h1>
+  <h1>日本語 Belajar Jepang <small>Belajar Bersama Wahid · N5–N3 · JLPT / JFT-Basic · Tokutei Ginou</small></h1>
   <nav>
     <button id="nav-beranda" onclick="buka('beranda')">Beranda</button>
     <button id="nav-kanji" onclick="buka('kanji')">Kanji</button>
@@ -54,7 +54,7 @@
   <div class="kontrol">
     <input type="text" id="k-cari" placeholder="Cari kanji / arti / bacaan..." oninput="renderKanji()">
     <select id="k-level" onchange="renderKanji()">
-      <option value="semua">Semua level</option><option value="N5">N5</option><option value="N4">N4</option>
+      <option value="semua">Semua level</option><option value="N5">N5</option><option value="N4">N4</option><option value="N3">N3</option>
     </select>
     <select id="k-hafal" onchange="renderKanji()">
       <option value="semua">Semua status</option><option value="belum">Belum hafal</option><option value="hafal">Sudah hafal</option>
@@ -69,11 +69,11 @@
 
 <!-- ======== KOTOBA ======== -->
 <section id="sec-kotoba">
-  <h2>Gudang Kotoba (N5+N4 & Kaigo)</h2>
+  <h2>Gudang Kotoba (N5–N3 & Kaigo)</h2>
   <div class="kontrol">
     <input type="text" id="v-cari" placeholder="Cari kata / arti / bacaan..." oninput="renderKotoba()">
     <select id="v-level" onchange="renderKotoba()">
-      <option value="semua">Semua level</option><option value="N5">N5</option><option value="N4">N4</option><option value="KAIGO">Kaigo</option>
+      <option value="semua">Semua level</option><option value="N5">N5</option><option value="N4">N4</option><option value="N3">N3</option><option value="KAIGO">Kaigo</option>
     </select>
     <select id="v-tema" onchange="renderKotoba()">
       <option value="semua">Semua tema</option>
@@ -96,7 +96,7 @@
   <div class="kontrol">
     <input type="text" id="b-cari" placeholder="Cari pola / arti..." oninput="renderBunpou()">
     <select id="b-level" onchange="renderBunpou()">
-      <option value="semua">Semua level</option><option value="N5">N5</option><option value="N4">N4</option>
+      <option value="semua">Semua level</option><option value="N5">N5</option><option value="N4">N4</option><option value="N3">N3</option>
     </select>
     <select id="b-hafal" onchange="renderBunpou()">
       <option value="semua">Semua status</option><option value="belum">Belum hafal</option><option value="hafal">Sudah hafal</option>
@@ -126,7 +126,7 @@
     <div class="kontrol">
       <select id="fc-deck">
         <option value="kanji">Deck: Kanji</option>
-        <option value="kotoba">Deck: Kotoba (N5+N4)</option>
+        <option value="kotoba">Deck: Kotoba (N5–N3)</option>
         <option value="kaigo">Deck: Kotoba Kaigo</option>
         <option value="bunpou">Deck: Bunpou</option>
       </select>
